@@ -1,0 +1,248 @@
+{
+  "days": [
+    {
+      "n": 5,
+      "label": "يوم 5",
+      "note": "آخر يوم B1 مع بداية B2: شغل وسفر وعادات",
+      "passages": [
+        {
+          "id": "d5p1",
+          "title": "شكوى",
+          "topic": "الشغل",
+          "text": "Last Monday a client sent a complaint about a late delivery. My manager did not ignore it; he called the staff into the office. The pressure was high, because our standard of work is usually good. He did not bother to explain the reason; he only asked us to fix the issue. I advise him to write a short letter and to say sorry. The real problem was a lack of time, not a lack of people.",
+          "targets": [
+            { "w": "client", "ar": "عميل", "alt": { "w": "customer", "ar": "زبون", "s": "Last Monday a customer sent a complaint about a late delivery." } },
+            { "w": "complaint", "ar": "شكوى", "alt": { "w": "problem", "ar": "مشكلة", "s": "Last Monday a client sent a problem about a late delivery." } },
+            { "w": "ignore", "ar": "يتجاهل", "alt": { "w": "forget", "ar": "ينسى", "s": "My manager did not forget it; he called the staff into the office." } },
+            { "w": "staff", "ar": "الموظفين", "alt": { "w": "team", "ar": "الفريق", "s": "My manager did not ignore it; he called the team into the office." } },
+            { "w": "pressure", "ar": "ضغط", "alt": { "w": "stress", "ar": "توتر", "s": "The stress was high, because our standard of work is usually good." } },
+            { "w": "standard", "ar": "مستوى / معيار", "alt": { "w": "level", "ar": "مستوى", "s": "The pressure was high, because our level of work is usually good." } },
+            { "w": "bother", "ar": "يتعب نفسه", "alt": { "w": "try", "ar": "يحاول", "s": "He did not try to explain the reason; he only asked us to fix the issue." } },
+            { "w": "issue", "ar": "مشكلة", "alt": { "w": "problem", "ar": "مشكلة", "s": "He did not bother to explain the reason; he only asked us to fix the problem." } },
+            { "w": "advise", "ar": "ينصح", "alt": { "w": "ask", "ar": "يطلب", "s": "I asked him to write a short letter and to say sorry." } },
+            { "w": "lack", "ar": "نقص", "alt": { "w": "need", "ar": "احتياج", "s": "The real problem was a need for time, not people." } }
+          ]
+        },
+        {
+          "id": "d5p2",
+          "title": "في الفندق",
+          "topic": "السفر",
+          "text": "We had a reservation at a hotel near the border. The entrance was small, but the room was clean. At the desk I asked about the destination of the tour and about the price of the package. The woman gave me a receipt and explained the exchange rate: the local currency is different, so I must pay in cash or by card. My payment was in euros, and she showed me one famous sight on a map.",
+          "targets": [
+            { "w": "reservation", "ar": "حجز", "alt": { "w": "room", "ar": "أوضة", "s": "We had a room at a hotel near the border." } },
+            { "w": "border", "ar": "حدود", "alt": { "w": "sea", "ar": "بحر", "s": "We had a reservation at a hotel near the sea." } },
+            { "w": "entrance", "ar": "مدخل", "alt": { "w": "door", "ar": "باب", "s": "The door was small, but the room was clean." } },
+            { "w": "destination", "ar": "مكان الوصول", "alt": { "w": "place", "ar": "مكان", "s": "At the desk I asked about the place of the tour and about the price of the package." } },
+            { "w": "package", "ar": "باكدج / عرض", "alt": { "w": "trip", "ar": "رحلة", "s": "At the desk I asked about the destination of the tour and about the price of the trip." } },
+            { "w": "receipt", "ar": "إيصال", "alt": { "w": "paper", "ar": "ورقة", "s": "The woman gave me a paper and explained the exchange rate." } },
+            { "w": "exchange", "ar": "تحويل / تبديل", "alt": { "w": "rate", "ar": "سعر", "s": "The woman gave me a receipt and explained the rate: the local currency is different." } },
+            { "w": "currency", "ar": "عملة", "alt": { "w": "money", "ar": "فلوس", "s": "The woman gave me a receipt and explained the exchange rate: the local money is different." } },
+            { "w": "payment", "ar": "دفعة", "alt": { "w": "money", "ar": "فلوس", "s": "My money was in euros, and she showed me one famous sight on a map." } },
+            { "w": "sight", "ar": "مكان مشهور", "alt": { "w": "place", "ar": "مكان", "s": "My payment was in euros, and she showed me one famous place on a map." } }
+          ]
+        },
+        {
+          "id": "d5p3",
+          "title": "عادة",
+          "topic": "الصحة",
+          "text": "To maintain a good level of fitness, I try to keep a simple discipline. My plan is flexible: I can walk in the morning or in the evening, and I occasionally go to the club. I do not rush my exercise, because a steady habit is better than a hard week. Sometimes I struggle to find time, but I do not let that harm my health. I take one vitamin a day, and I sleep well. For me, this is real well-being, not a fashion.",
+          "targets": [
+            { "w": "maintain", "ar": "يحافظ على", "alt": { "w": "keep", "ar": "يحافظ", "s": "To keep a good level of fitness, I try to keep a simple discipline." } },
+            { "w": "discipline", "ar": "انتظام / التزام", "alt": { "w": "plan", "ar": "خطة", "s": "To maintain a good level of fitness, I try to keep a simple plan." } },
+            { "w": "flexible", "ar": "مرن", "alt": { "w": "easy", "ar": "سهل", "s": "My plan is easy: I can walk in the morning or in the evening." } },
+            { "w": "occasionally", "ar": "أحيانًا", "alt": { "w": "sometimes", "ar": "ساعات", "s": "My plan is flexible: I can walk in the morning or in the evening, and I sometimes go to the club." } },
+            { "w": "rush", "ar": "يستعجل", "alt": { "w": "hurry", "ar": "يستعجل", "s": "I do not hurry my exercise, because a steady habit is better than a hard week." } },
+            { "w": "steady", "ar": "ثابت / منتظم", "alt": { "w": "regular", "ar": "منتظم", "s": "I do not rush my exercise, because a regular habit is better than a hard week." } },
+            { "w": "struggle", "ar": "يتعبه الأمر", "alt": { "w": "fail", "ar": "يفشل", "s": "Sometimes I fail to find time, but I do not let that harm my health." } },
+            { "w": "harm", "ar": "يضر", "alt": { "w": "hurt", "ar": "يأذي", "s": "Sometimes I struggle to find time, but I do not let that hurt my health." } },
+            { "w": "vitamin", "ar": "فيتامين", "alt": { "w": "tablet", "ar": "حبوب", "s": "I take one tablet a day, and I sleep well." } },
+            { "w": "well-being", "ar": "صحة وراحة", "alt": { "w": "health", "ar": "صحة", "s": "For me, this is real health, not a fashion." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "label": "يوم 6",
+      "note": "B1 مع B2 أكتر: امتحان وشرا وطبيعة",
+      "passages": [
+        {
+          "id": "d6p1",
+          "title": "الامتحان",
+          "topic": "الدراسة",
+          "text": "Before the exam my concentration was poor. I could not recall the formula, and the questions began to confuse me. My performance in the first test was weak. I was not confident, and I could not take a deep breath. So I changed my plan: I studied in the morning, when I am calm, and I set a realistic expectation for each day. I was better prepared for the second test.",
+          "targets": [
+            { "w": "concentration", "ar": "تركيز", "alt": { "w": "attention", "ar": "انتباه", "s": "Before the exam my attention was poor." } },
+            { "w": "recall", "ar": "يفتكر", "alt": { "w": "remember", "ar": "يفتكر", "s": "I could not remember the formula, and the questions began to confuse me." } },
+            { "w": "confuse", "ar": "يلخبط", "alt": { "w": "worry", "ar": "يقلّق", "s": "I could not recall the formula, and the questions began to worry me." } },
+            { "w": "performance", "ar": "أداء", "alt": { "w": "result", "ar": "نتيجة", "s": "My result in the first test was weak." } },
+            { "w": "confident", "ar": "واثق", "alt": { "w": "sure", "ar": "متأكد", "s": "I was not sure, and I could not take a deep breath." } },
+            { "w": "breath", "ar": "نفس", "alt": { "w": "rest", "ar": "راحة", "s": "I was not confident, and I could not take a deep rest." } },
+            { "w": "calm", "ar": "هادي", "alt": { "w": "quiet", "ar": "هادي", "s": "So I changed my plan: I studied in the morning, when I am quiet." } },
+            { "w": "realistic", "ar": "واقعي", "alt": { "w": "clear", "ar": "واضح", "s": "So I changed my plan: I studied in the morning, when I am calm, and I set a clear expectation for each day." } },
+            { "w": "expectation", "ar": "توقّع", "alt": { "w": "plan", "ar": "خطة", "s": "So I changed my plan: I studied in the morning, when I am calm, and I set a realistic plan for each day." } },
+            { "w": "prepared", "ar": "متجهّز", "alt": { "w": "ready", "ar": "جاهز", "s": "I was better ready for the second test." } }
+          ]
+        },
+        {
+          "id": "d6p2",
+          "title": "قرار شرا",
+          "topic": "الشرا",
+          "text": "Last month I bought a new phone, and the choice was complicated. The price was high, so I made a comparison between three shops. One shop offered a guarantee for two years, and the other two gave only insurance. The consumer has a right to a full reduction if the phone is broken, but the rules are different in each shop. I chose the middle price, because it was reasonable and worth the money. In the end I made a real saving of fifty pounds, and the brand was the same.",
+          "targets": [
+            { "w": "complicated", "ar": "معقّد", "alt": { "w": "hard", "ar": "صعب", "s": "Last month I bought a new phone, and the choice was hard." } },
+            { "w": "comparison", "ar": "مقارنة", "alt": { "w": "choice", "ar": "اختيار", "s": "The price was high, so I made a choice between three shops." } },
+            { "w": "guarantee", "ar": "ضمان", "alt": { "w": "promise", "ar": "وعد", "s": "One shop offered a promise for two years, and the other two gave only insurance." } },
+            { "w": "insurance", "ar": "تأمين", "alt": { "w": "service", "ar": "خدمة", "s": "One shop offered a guarantee for two years, and the other two gave only service." } },
+            { "w": "consumer", "ar": "مستهلك", "alt": { "w": "customer", "ar": "زبون", "s": "The customer has a right to a full reduction if the phone is broken, but the rules are different in each shop." } },
+            { "w": "reduction", "ar": "تخفيض", "alt": { "w": "discount", "ar": "خصم", "s": "The consumer has a right to a full discount if the phone is broken, but the rules are different in each shop." } },
+            { "w": "reasonable", "ar": "معقول", "alt": { "w": "fair", "ar": "عادل", "s": "I chose the middle price, because it was fair and worth the money." } },
+            { "w": "worth", "ar": "يستاهل", "alt": { "w": "good", "ar": "كويس", "s": "I chose the middle price, because it was reasonable and good for the money." } },
+            { "w": "saving", "ar": "توفير", "alt": { "w": "profit", "ar": "مكسب", "s": "In the end I made a real profit of fifty pounds, and the brand was the same." } },
+            { "w": "brand", "ar": "ماركة", "alt": { "w": "name", "ar": "اسم", "s": "In the end I made a real saving of fifty pounds, and the name was the same." } }
+          ]
+        },
+        {
+          "id": "d6p3",
+          "title": "الطبيعة",
+          "topic": "السفر والطبيعة",
+          "text": "Last summer we travelled through a rural area in the north. The landscape was different from our urban life: the fields were vast, and a small stream ran down the hill. The slope was steep, so we walked slowly on a narrow path. We stayed in a remote village for three nights, and the air was cool and clean. From the top we could see a tropical valley on one side and the dry land on the other.",
+          "targets": [
+            { "w": "rural", "ar": "ريفي", "alt": { "w": "quiet", "ar": "هادي", "s": "Last summer we travelled through a quiet area in the north." } },
+            { "w": "landscape", "ar": "منظر طبيعي", "alt": { "w": "view", "ar": "منظر", "s": "The view was different from our urban life: the fields were vast." } },
+            { "w": "urban", "ar": "مدني", "alt": { "w": "city", "ar": "مدينة", "s": "The landscape was different from our city life: the fields were vast." } },
+            { "w": "vast", "ar": "واسع جدًا", "alt": { "w": "big", "ar": "كبير", "s": "The landscape was different from our urban life: the fields were big." } },
+            { "w": "stream", "ar": "جدول مية", "alt": { "w": "river", "ar": "نهر", "s": "The fields were vast, and a small river ran down the hill." } },
+            { "w": "slope", "ar": "منحدر", "alt": { "w": "hill", "ar": "تلة", "s": "The hill was steep, so we walked slowly on a narrow path." } },
+            { "w": "steep", "ar": "عالٍ شديد الانحدار", "alt": { "w": "high", "ar": "عالي", "s": "The slope was high, so we walked slowly on a narrow path." } },
+            { "w": "path", "ar": "ممر / طريق ضيق", "alt": { "w": "road", "ar": "طريق", "s": "The slope was steep, so we walked slowly on a narrow road." } },
+            { "w": "remote", "ar": "بعيد ومعزول", "alt": { "w": "small", "ar": "صغير", "s": "We stayed in a small village for three nights, and the air was cool and clean." } },
+            { "w": "tropical", "ar": "استوائي", "alt": { "w": "hot", "ar": "حرّ", "s": "From the top we could see a hot valley on one side and the dry land on the other." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "label": "يوم 7",
+      "note": "من هنا B2: صحة وقانون ومدينة",
+      "passages": [
+        {
+          "id": "d7p1",
+          "title": "المستشفى",
+          "topic": "الصحة",
+          "text": "My uncle had a bad infection in his lung, and the doctor gave him a vaccine against the bacteria. The cure was slow, and he needed therapy for three weeks. The wound on his leg was severe, so they decided on surgery. He had to recover in bed, and he could not walk far. Now he is stronger, and he says the hospital was good.",
+          "targets": [
+            { "w": "infection", "ar": "عدوى", "alt": { "w": "problem", "ar": "مشكلة", "s": "My uncle had a bad problem in his lung, and the doctor gave him a vaccine against the bacteria." } },
+            { "w": "lung", "ar": "رئة", "alt": { "w": "chest", "ar": "صدر", "s": "My uncle had a bad infection in his chest, and the doctor gave him a vaccine against the bacteria." } },
+            { "w": "vaccine", "ar": "تطعيم", "alt": { "w": "medicine", "ar": "دوا", "s": "My uncle had a bad infection in his lung, and the doctor gave him medicine against the bacteria." } },
+            { "w": "bacteria", "ar": "بكتيريا", "alt": { "w": "virus", "ar": "فيروس", "s": "My uncle had a bad infection in his lung, and the doctor gave him a vaccine against the virus." } },
+            { "w": "cure", "ar": "شفاء / علاج", "alt": { "w": "help", "ar": "مساعدة", "s": "The help was slow, and he needed therapy for three weeks." } },
+            { "w": "therapy", "ar": "علاج تأهيلي", "alt": { "w": "treatment", "ar": "علاج", "s": "The cure was slow, and he needed treatment for three weeks." } },
+            { "w": "wound", "ar": "جرح", "alt": { "w": "cut", "ar": "قطع", "s": "The cut on his leg was severe, so they decided on surgery." } },
+            { "w": "severe", "ar": "شديد", "alt": { "w": "bad", "ar": "وحش", "s": "The wound on his leg was bad, so they decided on surgery." } },
+            { "w": "surgery", "ar": "عملية جراحية", "alt": { "w": "operation", "ar": "عملية", "s": "The wound on his leg was severe, so they decided on an operation." } },
+            { "w": "recover", "ar": "يتعافى", "alt": { "w": "rest", "ar": "يرتاح", "s": "He had to rest in bed, and he could not walk far." } }
+          ]
+        },
+        {
+          "id": "d7p2",
+          "title": "في الحي",
+          "topic": "القانون",
+          "text": "The police started an investigation after a serious offence in our street. A neighbour is a suspect, but the police have no proof yet. His family says he is innocent, and they blame the newspaper for the story. Some people accuse him before the trial, and that is not fair. The trial will start in March, and a judge will listen to every witness. My father says justice takes time, and that violence never solves a problem. I hope the victim finds peace.",
+          "targets": [
+            { "w": "investigation", "ar": "تحقيق", "alt": { "w": "search", "ar": "بحث", "s": "The police started a search after a serious offence in our street." } },
+            { "w": "offence", "ar": "جريمة / مخالفة", "alt": { "w": "crime", "ar": "جريمة", "s": "The police started an investigation after a serious crime in our street." } },
+            { "w": "suspect", "ar": "مشتبه فيه", "alt": { "w": "criminal", "ar": "مجرم", "s": "A neighbour is a criminal, but the police have no proof yet." } },
+            { "w": "proof", "ar": "دليل", "alt": { "w": "evidence", "ar": "أدلة", "s": "A neighbour is a suspect, but the police have no evidence yet." } },
+            { "w": "blame", "ar": "يلوم", "alt": { "w": "criticize", "ar": "ينتقد", "s": "His family says he is innocent, and they criticize the newspaper for the story." } },
+            { "w": "accuse", "ar": "يتهم", "alt": { "w": "name", "ar": "يسمّي", "s": "Some people name him before the trial, and that is not fair." } },
+            { "w": "trial", "ar": "محاكمة", "alt": { "w": "test", "ar": "اختبار", "s": "Some people accuse him before the test, and that is not fair." } },
+            { "w": "justice", "ar": "عدالة", "alt": { "w": "truth", "ar": "حقيقة", "s": "My father says the truth takes time, and that violence never solves a problem." } },
+            { "w": "violence", "ar": "عنف", "alt": { "w": "fighting", "ar": "خناق", "s": "My father says justice takes time, and that fighting never solves a problem." } },
+            { "w": "victim", "ar": "ضحية", "alt": { "w": "person", "ar": "شخص", "s": "I hope the person finds peace." } }
+          ]
+        },
+        {
+          "id": "d7p3",
+          "title": "مشروع جديد",
+          "topic": "المدينة",
+          "text": "The council wants to construct a new facility in our district. The construction will take two years, and the zone near the river will change. The plan includes housing for young families and a small estate of shops. Every resident in the household received a letter about the work. The labour comes from a local company, so new jobs will appear.",
+          "targets": [
+            { "w": "construct", "ar": "يبني", "alt": { "w": "build", "ar": "يبني", "s": "The council wants to build a new facility in our district." } },
+            { "w": "construction", "ar": "أعمال بناء", "alt": { "w": "work", "ar": "شغل", "s": "The work will take two years, and the zone near the river will change." } },
+            { "w": "facility", "ar": "منشأة", "alt": { "w": "building", "ar": "مبنى", "s": "The council wants to construct a new building in our district." } },
+            { "w": "district", "ar": "منطقة / حي", "alt": { "w": "area", "ar": "منطقة", "s": "The council wants to construct a new facility in our area." } },
+            { "w": "zone", "ar": "منطقة مخصصة", "alt": { "w": "place", "ar": "مكان", "s": "The construction will take two years, and the place near the river will change." } },
+            { "w": "housing", "ar": "إسكان", "alt": { "w": "homes", "ar": "بيوت", "s": "The plan includes homes for young families and a small estate of shops." } },
+            { "w": "estate", "ar": "مجموعة مباني", "alt": { "w": "group", "ar": "مجموعة", "s": "The plan includes housing for young families and a small group of shops." } },
+            { "w": "resident", "ar": "ساكن", "alt": { "w": "person", "ar": "شخص", "s": "Every person in the household received a letter about the work." } },
+            { "w": "household", "ar": "أهل البيت", "alt": { "w": "family", "ar": "عيلة", "s": "Every resident in the family received a letter about the work." } },
+            { "w": "labour", "ar": "عمالة", "alt": { "w": "people", "ar": "ناس", "s": "The people come from a local company, so new jobs will appear." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "label": "يوم 8",
+      "note": "B2: اجتماعات وفلوس وبيئة",
+      "passages": [
+        {
+          "id": "d8p1",
+          "title": "الاجتماع",
+          "topic": "الشغل",
+          "text": "Before the meeting, our manager sent a short agenda with three points. My colleague will submit a proposal for a new system, and he must justify the cost with clear numbers. Two people oppose the idea, and they explain their perspective. We try to resolve the difference before the end of the day. The manager will approve the plan only if we accept a clear commitment and a date. For me, the first obligation is to finish the report.",
+          "targets": [
+            { "w": "agenda", "ar": "جدول أعمال", "alt": { "w": "plan", "ar": "خطة", "s": "Before the meeting, our manager sent a short plan with three points." } },
+            { "w": "submit", "ar": "يقدّم (ورق)", "alt": { "w": "send", "ar": "يبعت", "s": "My colleague will send a proposal for a new system." } },
+            { "w": "proposal", "ar": "اقتراح / عرض", "alt": { "w": "idea", "ar": "فكرة", "s": "My colleague will submit an idea for a new system." } },
+            { "w": "justify", "ar": "يبرّر", "alt": { "w": "explain", "ar": "يشرح", "s": "My colleague will submit a proposal for a new system, and he must explain the cost with clear numbers." } },
+            { "w": "oppose", "ar": "يعارض", "alt": { "w": "refuse", "ar": "يرفض", "s": "Two people refuse the idea, and they explain their perspective." } },
+            { "w": "perspective", "ar": "وجهة نظر", "alt": { "w": "opinion", "ar": "رأي", "s": "Two people oppose the idea, and they explain their opinion." } },
+            { "w": "resolve", "ar": "يحلّ", "alt": { "w": "end", "ar": "ينهي", "s": "We try to end the difference before the end of the day." } },
+            { "w": "approve", "ar": "يوافق على", "alt": { "w": "accept", "ar": "يقبل", "s": "The manager will accept the plan only if we accept a clear commitment and a date." } },
+            { "w": "commitment", "ar": "التزام", "alt": { "w": "promise", "ar": "وعد", "s": "The manager will approve the plan only if we accept a clear promise and a date." } },
+            { "w": "obligation", "ar": "واجب / التزام", "alt": { "w": "duty", "ar": "واجب", "s": "For me, the first duty is to finish the report." } }
+          ]
+        },
+        {
+          "id": "d8p2",
+          "title": "مصاري البيت",
+          "topic": "الفلوس",
+          "text": "Every month my family writes a simple budget. Our income is not high, so we watch every expense. Last year my father took a loan from the bank to buy a car, and he still has a small debt. He does not want to owe money again, so he pays a little every month. He says a car is an investment for his work, not a luxury. My mother keeps the papers for every purchase. Her wage is small, but she saves a little. For them, wealth means no debt, not a big house.",
+          "targets": [
+            { "w": "budget", "ar": "ميزانية", "alt": { "w": "plan", "ar": "خطة", "s": "Every month my family writes a simple plan." } },
+            { "w": "income", "ar": "دخل", "alt": { "w": "money", "ar": "فلوس", "s": "Our money is not high, so we watch every expense." } },
+            { "w": "expense", "ar": "مصروف", "alt": { "w": "cost", "ar": "تكلفة", "s": "Our income is not high, so we watch every cost." } },
+            { "w": "loan", "ar": "قرض", "alt": { "w": "credit", "ar": "ائتمان", "s": "Last year my father took credit from the bank to buy a car, and he still has a small debt." } },
+            { "w": "debt", "ar": "دين", "alt": { "w": "money", "ar": "فلوس", "s": "Last year my father took a loan from the bank to buy a car, and he still has a small amount of money to pay." } },
+            { "w": "owe", "ar": "مديون بـ", "alt": { "w": "pay", "ar": "يدفع", "s": "He pays about two thousand pounds." } },
+            { "w": "investment", "ar": "استثمار", "alt": { "w": "choice", "ar": "اختيار", "s": "He says a car is a choice for his work, not a luxury." } },
+            { "w": "purchase", "ar": "عملية شرا", "alt": { "w": "buy", "ar": "شرا", "s": "My mother keeps the papers for every buy." } },
+            { "w": "wage", "ar": "أجر", "alt": { "w": "salary", "ar": "مرتب", "s": "Her salary is small, but she saves a little." } },
+            { "w": "wealth", "ar": "ثروة", "alt": { "w": "success", "ar": "نجاح", "s": "For them, success means no debt, not a big house." } }
+          ]
+        },
+        {
+          "id": "d8p3",
+          "title": "النهر",
+          "topic": "البيئة",
+          "text": "The river near our town is dirty, and this is a threat to the wildlife. Many species of fish cannot survive in warm, dirty water, and their number is in decline. The plastic in the water is harmful to birds that drink there. Last year a flood covered the fields and washed away the mineral from the soil, and the crop was lost. Some old houses began to collapse after the rain. Our school started a small group to preserve the trees and to give shelter to the birds.",
+          "targets": [
+            { "w": "threat", "ar": "تهديد", "alt": { "w": "danger", "ar": "خطر", "s": "The river near our town is dirty, and this is a danger to the wildlife." } },
+            { "w": "wildlife", "ar": "حياة برية", "alt": { "w": "animals", "ar": "حيوانات", "s": "The river near our town is dirty, and this is a threat to the animals." } },
+            { "w": "species", "ar": "فصيلة / نوع", "alt": { "w": "kind", "ar": "نوع", "s": "Many kind of fish cannot survive in warm, dirty water, and their number is in decline." } },
+            { "w": "decline", "ar": "انخفاض", "alt": { "w": "drop", "ar": "نزول", "s": "Many species of fish cannot survive in warm, dirty water, and their number is in a drop." } },
+            { "w": "harmful", "ar": "ضار", "alt": { "w": "bad", "ar": "وحش", "s": "The plastic in the water is bad for birds that drink there." } },
+            { "w": "mineral", "ar": "معادن", "alt": { "w": "food", "ar": "أكل", "s": "Last year a flood covered the fields and washed away the food from the soil, and the crop was lost." } },
+            { "w": "crop", "ar": "محصول", "alt": { "w": "plant", "ar": "نبات", "s": "Last year a flood covered the fields and washed away the mineral from the soil, and the plant was lost." } },
+            { "w": "collapse", "ar": "ينهار", "alt": { "w": "fall", "ar": "يقع", "s": "Some old houses began to fall after the rain." } },
+            { "w": "preserve", "ar": "يحافظ على", "alt": { "w": "save", "ar": "ينقذ", "s": "Our school started a small group to save the trees and to give shelter to the birds." } },
+            { "w": "shelter", "ar": "مأوى", "alt": { "w": "home", "ar": "بيت", "s": "Our school started a small group to preserve the trees and to give a home to the birds." } }
+          ]
+        }
+      ]
+    }
+  ]
+}

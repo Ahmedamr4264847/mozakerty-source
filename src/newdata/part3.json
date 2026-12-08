@@ -1,0 +1,187 @@
+{
+  "days": [
+    {
+      "n": 9,
+      "label": "يوم 9",
+      "note": "B2: بحث وتكنولوجيا وشخصية",
+      "passages": [
+        {
+          "id": "d9p1",
+          "title": "المشروع",
+          "topic": "الدراسة",
+          "text": "For my final project I must acquire the data myself and then assess the results. My teacher gave one clear criterion: the numbers must be new, not copied from a book. I evaluate each answer with a simple table. It is not easy to interpret the graphs, so I read the notes again. I need two relevant examples from our city. The difference is significant, and the concept is easier to see in a picture. I hope to obtain more data next week, and I will demonstrate the result to the class.",
+          "targets": [
+            { "w": "acquire", "ar": "يحصل على", "alt": { "w": "get", "ar": "يجيب", "s": "For my final project I must get the data myself and then assess the results." } },
+            { "w": "assess", "ar": "يقيّم", "alt": { "w": "check", "ar": "يتأكد", "s": "For my final project I must acquire the data myself and then check the results." } },
+            { "w": "criterion", "ar": "معيار", "alt": { "w": "rule", "ar": "قاعدة", "s": "My teacher gave one clear rule: the numbers must be new, not copied from a book." } },
+            { "w": "evaluate", "ar": "يقيّم / يحسب", "alt": { "w": "measure", "ar": "يقيس", "s": "I measure each answer with a simple table." } },
+            { "w": "interpret", "ar": "يفسّر", "alt": { "w": "understand", "ar": "يفهم", "s": "It is not easy to understand the graphs, so I read the notes again." } },
+            { "w": "relevant", "ar": "متعلّق بالموضوع", "alt": { "w": "useful", "ar": "مفيد", "s": "I need two useful examples from our city." } },
+            { "w": "significant", "ar": "كبير المعنى", "alt": { "w": "big", "ar": "كبير", "s": "The difference is big, and the concept is easier to see in a picture." } },
+            { "w": "concept", "ar": "فكرة / مفهوم", "alt": { "w": "idea", "ar": "فكرة", "s": "The difference is significant, and the idea is easier to see in a picture." } },
+            { "w": "obtain", "ar": "يحصل على", "alt": { "w": "collect", "ar": "يجمع", "s": "I hope to collect more data next week, and I will demonstrate the result to the class." } },
+            { "w": "demonstrate", "ar": "يعرض / يوضّح", "alt": { "w": "show", "ar": "يوري", "s": "I hope to obtain more data next week, and I will show the result to the class." } }
+          ]
+        },
+        {
+          "id": "d9p2",
+          "title": "اللابتوب",
+          "topic": "التكنولوجيا",
+          "text": "My new laptop is fast and efficient. I charge it once a day, and the battery is still full at night. I must install two programs for my course. The small size is convenient for travel, and the password keeps my files secure. This program will enable me to join a virtual class from home, and it can transform the way I study. One component in the screen was broken, but the shop repaired it. Now I monitor my time on the computer, and the cable for the internet is new. A satellite dish on the roof gives a better connection, and the picture is clear.",
+          "targets": [
+            { "w": "efficient", "ar": "سريع وشغّال", "alt": { "w": "quick", "ar": "سريع", "s": "My new laptop is fast and quick." } },
+            { "w": "install", "ar": "يثبّت", "alt": { "w": "put", "ar": "يحط", "s": "I must put two programs for my course." } },
+            { "w": "secure", "ar": "آمن", "alt": { "w": "safe", "ar": "آمن", "s": "The small size is convenient for travel, and the password keeps my files safe." } },
+            { "w": "enable", "ar": "يخلّي / يمكّن", "alt": { "w": "let", "ar": "يخلّي", "s": "This program will let me join a virtual class from home, and it can transform the way I study." } },
+            { "w": "virtual", "ar": "أونلاين / افتراضي", "alt": { "w": "online", "ar": "أونلاين", "s": "This program will enable me to join an online class from home, and it can transform the way I study." } },
+            { "w": "transform", "ar": "يغيّر تمامًا", "alt": { "w": "change", "ar": "يغيّر", "s": "This program will enable me to join a virtual class from home, and it can change the way I study." } },
+            { "w": "component", "ar": "جزء / مكوّن", "alt": { "w": "part", "ar": "جزء", "s": "One part in the screen was broken, but the shop repaired it." } },
+            { "w": "monitor", "ar": "يتابع / يراقب", "alt": { "w": "watch", "ar": "يراقب", "s": "Now I watch my time on the computer, and the cable for the internet is new." } },
+            { "w": "cable", "ar": "سلك", "alt": { "w": "wire", "ar": "سلك", "s": "Now I monitor my time on the computer, and the wire for the internet is new." } },
+            { "w": "satellite", "ar": "قمر صناعي / دش", "alt": { "w": "radio", "ar": "راديو", "s": "A radio dish on the roof gives a better connection, and the picture is clear." } }
+          ]
+        },
+        {
+          "id": "d9p3",
+          "title": "زميلي",
+          "topic": "الشخصية",
+          "text": "My friend Omar is a capable worker, and he is always willing to help. He is also humorous, so the office is never quiet. But before a big exam he becomes anxious and cannot sleep. He is sensitive to criticism, and sometimes he is impatient with slow people. He is conscious of his weakness, and he is not ashamed of it. When he needs help, he is sincere about it. Last year he was in a desperate situation with money, but he asked his family and they helped him.",
+          "targets": [
+            { "w": "capable", "ar": "قادر / شاطر", "alt": { "w": "good", "ar": "كويس", "s": "My friend Omar is a good worker, and he is always willing to help." } },
+            { "w": "willing", "ar": "مستعد", "alt": { "w": "ready", "ar": "جاهز", "s": "My friend Omar is a capable worker, and he is always ready to help." } },
+            { "w": "humorous", "ar": "دمه خفيف", "alt": { "w": "funny", "ar": "مضحك", "s": "He is also funny, so the office is never quiet." } },
+            { "w": "anxious", "ar": "قَلِق", "alt": { "w": "nervous", "ar": "متوتر", "s": "But before a big exam he becomes nervous and cannot sleep." } },
+            { "w": "sensitive", "ar": "حسّاس", "alt": { "w": "soft", "ar": "طري", "s": "He is soft about criticism, and sometimes he is impatient with slow people." } },
+            { "w": "impatient", "ar": "ما عندوش صبر", "alt": { "w": "angry", "ar": "متضايق", "s": "He is sensitive to criticism, and sometimes he is angry with slow people." } },
+            { "w": "conscious", "ar": "واعي بـ", "alt": { "w": "aware", "ar": "عارف", "s": "He is aware of his weakness, and he is not ashamed of it." } },
+            { "w": "ashamed", "ar": "مكسوف", "alt": { "w": "shy", "ar": "مكسوف", "s": "He is conscious of his weakness, and he is not shy of it." } },
+            { "w": "sincere", "ar": "صادق النية", "alt": { "w": "honest", "ar": "صادق", "s": "When he needs help, he is honest about it." } },
+            { "w": "desperate", "ar": "في حالة صعبة جدًا", "alt": { "w": "bad", "ar": "وحش", "s": "Last year he was in a bad situation with money, but he asked his family and they helped him." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "label": "يوم 10",
+      "note": "B2: شركات وأفكار ومجتمع",
+      "passages": [
+        {
+          "id": "d10p1",
+          "title": "شركة كبيرة",
+          "topic": "الشغل",
+          "text": "Our company has a new executive director, and he comes from a large agency. He has a senior team and a junior team, and each one has a clear role. The sales division works with a small commission for every deal, and the corporate office checks the numbers. Our sector is strong this year, and a specialist from another city will join the administration next month.",
+          "targets": [
+            { "w": "executive", "ar": "تنفيذي / كبير", "alt": { "w": "top", "ar": "كبير", "s": "Our company has a new top director, and he comes from a large agency." } },
+            { "w": "agency", "ar": "وكالة", "alt": { "w": "company", "ar": "شركة", "s": "Our company has a new executive director, and he comes from a large company." } },
+            { "w": "senior", "ar": "أقدم / أعلى", "alt": { "w": "main", "ar": "أساسي", "s": "He has a main team and a junior team, and each one has a clear role." } },
+            { "w": "junior", "ar": "أصغر / مبتدئ", "alt": { "w": "young", "ar": "صغير", "s": "He has a senior team and a young team, and each one has a clear role." } },
+            { "w": "division", "ar": "قسم", "alt": { "w": "team", "ar": "فريق", "s": "The sales team works with a small commission for every deal." } },
+            { "w": "commission", "ar": "عمولة", "alt": { "w": "share", "ar": "نصيب", "s": "The sales division works with a small share for every deal." } },
+            { "w": "corporate", "ar": "خاص بالشركة", "alt": { "w": "central", "ar": "مركزي", "s": "The central office checks the numbers." } },
+            { "w": "sector", "ar": "قطاع", "alt": { "w": "area", "ar": "مجال", "s": "Our area is strong this year, and a specialist from another city will join the administration next month." } },
+            { "w": "specialist", "ar": "متخصص", "alt": { "w": "expert", "ar": "خبير", "s": "Our sector is strong this year, and an expert from another city will join the administration next month." } },
+            { "w": "administration", "ar": "إدارة", "alt": { "w": "office", "ar": "مكتب", "s": "Our sector is strong this year, and a specialist from another city will join the office next month." } }
+          ]
+        },
+        {
+          "id": "d10p2",
+          "title": "فكرة",
+          "topic": "أفكار",
+          "text": "The main notion in his talk was simple: a good plan needs one clear objective. The first principle is that the work must be small enough to finish. He used a different approach from other speakers, and he put the emphasis on small steps. He wanted to emphasize that the cost is not the only aspect. His results imply that the team works better with a short list. The outcome was strong, and the idea is fundamental for any new project.",
+          "targets": [
+            { "w": "notion", "ar": "فكرة / تصوّر", "alt": { "w": "idea", "ar": "فكرة", "s": "The main idea in his talk was simple: a good plan needs one clear objective." } },
+            { "w": "objective", "ar": "هدف", "alt": { "w": "aim", "ar": "هدف", "s": "The main notion in his talk was simple: a good plan needs one clear aim." } },
+            { "w": "principle", "ar": "مبدأ", "alt": { "w": "rule", "ar": "قاعدة", "s": "The first rule is that the work must be small enough to finish." } },
+            { "w": "approach", "ar": "طريقة / مدخل", "alt": { "w": "way", "ar": "طريقة", "s": "He used a different way from other speakers, and he put the emphasis on small steps." } },
+            { "w": "emphasis", "ar": "تشديد / تركيز", "alt": { "w": "focus", "ar": "تركيز", "s": "He used a different approach from other speakers, and he put the focus on small steps." } },
+            { "w": "emphasize", "ar": "يشدّد على", "alt": { "w": "stress", "ar": "يشدّد", "s": "He wanted to stress that the cost is not the only aspect." } },
+            { "w": "aspect", "ar": "جانب", "alt": { "w": "part", "ar": "جزء", "s": "He wanted to emphasize that the cost is not the only part." } },
+            { "w": "imply", "ar": "يعني ضِمنًا", "alt": { "w": "suggest", "ar": "يوضّح", "s": "His results suggest that the team works better with a short list." } },
+            { "w": "outcome", "ar": "نتيجة", "alt": { "w": "result", "ar": "نتيجة", "s": "The result was strong, and the idea is fundamental for any new project." } },
+            { "w": "fundamental", "ar": "أساسي", "alt": { "w": "basic", "ar": "أساسي", "s": "The outcome was strong, and the idea is basic for any new project." } }
+          ]
+        },
+        {
+          "id": "d10p3",
+          "title": "البلد",
+          "topic": "المجتمع",
+          "text": "Every citizen can vote in the election, and the council meets in the town hall. The parliament has a new minister for education, and he promised more freedom for teachers. Last year a peaceful revolution changed the civil law, and this is a public affair now. A committee of parents wrote a report about the schools, and the opposition asked for more time.",
+          "targets": [
+            { "w": "citizen", "ar": "مواطن", "alt": { "w": "person", "ar": "شخص", "s": "Every person can vote in the election, and the council meets in the town hall." } },
+            { "w": "council", "ar": "مجلس محلي", "alt": { "w": "group", "ar": "مجموعة", "s": "Every citizen can vote in the election, and the group meets in the town hall." } },
+            { "w": "parliament", "ar": "البرلمان", "alt": { "w": "government", "ar": "الحكومة", "s": "The government has a new minister for education, and he promised more freedom for teachers." } },
+            { "w": "minister", "ar": "وزير", "alt": { "w": "leader", "ar": "قائد", "s": "The parliament has a new leader for education, and he promised more freedom for teachers." } },
+            { "w": "freedom", "ar": "حرية", "alt": { "w": "right", "ar": "حق", "s": "The parliament has a new minister for education, and he promised more rights for teachers." } },
+            { "w": "revolution", "ar": "ثورة", "alt": { "w": "change", "ar": "تغيير", "s": "Last year a peaceful change changed the civil law, and this is a public affair now." } },
+            { "w": "civil", "ar": "مدني", "alt": { "w": "public", "ar": "عام", "s": "Last year a peaceful revolution changed the public law, and this is a public affair now." } },
+            { "w": "affair", "ar": "أمر / مسألة", "alt": { "w": "matter", "ar": "موضوع", "s": "Last year a peaceful revolution changed the civil law, and this is a public matter now." } },
+            { "w": "committee", "ar": "لجنة", "alt": { "w": "team", "ar": "فريق", "s": "A team of parents wrote a report about the schools, and the opposition asked for more time." } },
+            { "w": "opposition", "ar": "المعارضة", "alt": { "w": "party", "ar": "حزب", "s": "A committee of parents wrote a report about the schools, and the party asked for more time." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "label": "يوم 11",
+      "note": "B2: إعلام ورياضة وتغيير",
+      "passages": [
+        {
+          "id": "d11p1",
+          "title": "الخبر",
+          "topic": "الإعلام",
+          "text": "The channel will broadcast the interview tonight. It became apparent that the numbers in the first report were old. The reporter had to cite two documents, and the editor did not acknowledge the mistake at once. The manager will declare his plan on Sunday, but he did not deny the story. He promised to reveal the real numbers, and the publication will print them on Monday. A witness gave a brief statement to the police.",
+          "targets": [
+            { "w": "broadcast", "ar": "يبثّ", "alt": { "w": "show", "ar": "يوري", "s": "The channel will show the interview tonight." } },
+            { "w": "apparent", "ar": "واضح", "alt": { "w": "clear", "ar": "واضح", "s": "It became clear that the numbers in the first report were old." } },
+            { "w": "cite", "ar": "يستشهد بـ", "alt": { "w": "name", "ar": "يسمّي", "s": "The reporter had to name two documents, and the editor did not acknowledge the mistake at once." } },
+            { "w": "acknowledge", "ar": "يعترف بـ", "alt": { "w": "accept", "ar": "يقبل", "s": "The reporter had to cite two documents, and the editor did not accept the mistake at once." } },
+            { "w": "declare", "ar": "يعلن", "alt": { "w": "announce", "ar": "يعلن", "s": "The manager will announce his plan on Sunday, but he did not deny the story." } },
+            { "w": "deny", "ar": "ينكر", "alt": { "w": "refuse", "ar": "يرفض", "s": "The manager will declare his plan on Sunday, but he did not refuse the story." } },
+            { "w": "reveal", "ar": "يكشف", "alt": { "w": "print", "ar": "يطبع", "s": "He promised to print the real numbers, and the publication will print them on Monday." } },
+            { "w": "publication", "ar": "مطبوع / جريدة", "alt": { "w": "paper", "ar": "جورنال", "s": "He promised to reveal the real numbers, and the paper will print them on Monday." } },
+            { "w": "witness", "ar": "شاهد", "alt": { "w": "person", "ar": "شخص", "s": "A person gave a brief statement to the police." } },
+            { "w": "brief", "ar": "قصير", "alt": { "w": "short", "ar": "قصير", "s": "A witness gave a short statement to the police." } }
+          ]
+        },
+        {
+          "id": "d11p2",
+          "title": "الماتش",
+          "topic": "الرياضة",
+          "text": "Our team had a bad defeat last month, but the victory on Friday was a real change. We are now second in the league, and the next contest is in a big stadium. Our opponent is strong, and their rank is high. The coach says our enthusiasm is good, and he gave us praise after the match. We must stay consistent in every game, and I was satisfied with my own play.",
+          "targets": [
+            { "w": "defeat", "ar": "خسارة", "alt": { "w": "loss", "ar": "خسارة", "s": "Our team had a bad loss last month, but the victory on Friday was a real change." } },
+            { "w": "victory", "ar": "فوز", "alt": { "w": "win", "ar": "فوز", "s": "Our team had a bad defeat last month, but the win on Friday was a real change." } },
+            { "w": "league", "ar": "دوري", "alt": { "w": "group", "ar": "مجموعة", "s": "We are now second in the group, and the next contest is in a big stadium." } },
+            { "w": "contest", "ar": "منافسة", "alt": { "w": "game", "ar": "ماتش", "s": "We are now second in the league, and the next game is in a big stadium." } },
+            { "w": "opponent", "ar": "الفريق المنافس", "alt": { "w": "team", "ar": "فريق", "s": "Our team is strong, and their rank is high." } },
+            { "w": "rank", "ar": "ترتيب", "alt": { "w": "place", "ar": "مكان", "s": "Our opponent is strong, and their place is high." } },
+            { "w": "enthusiasm", "ar": "حماس", "alt": { "w": "energy", "ar": "طاقة", "s": "The coach says our energy is good, and he gave us praise after the match." } },
+            { "w": "praise", "ar": "مدح", "alt": { "w": "thanks", "ar": "شكر", "s": "The coach says our enthusiasm is good, and he gave us thanks after the match." } },
+            { "w": "consistent", "ar": "ثابت المستوى", "alt": { "w": "steady", "ar": "ثابت", "s": "We must stay steady in every game, and I was satisfied with my own play." } },
+            { "w": "satisfied", "ar": "راضي", "alt": { "w": "happy", "ar": "مبسوط", "s": "We must stay consistent in every game, and I was happy with my own play." } }
+          ]
+        },
+        {
+          "id": "d11p3",
+          "title": "المدينة بتتغير",
+          "topic": "التغيير",
+          "text": "Cities adapt to new needs, and the old market had to alter its plan. The owners will convert the empty floor into small offices. The number of cars will decrease, and the bus route will extend to the new district. This transition will not be easy, and the price of land will vary from street to street. The change will come gradually, and the area is increasingly popular. The growth is rapid, but the plan is careful.",
+          "targets": [
+            { "w": "adapt", "ar": "يتكيّف", "alt": { "w": "change", "ar": "يتغيّر", "s": "Cities change with new needs, and the old market had to alter its plan." } },
+            { "w": "alter", "ar": "يعدّل", "alt": { "w": "shift", "ar": "يغيّر", "s": "Cities adapt to new needs, and the old market had to shift its plan." } },
+            { "w": "convert", "ar": "يحوّل", "alt": { "w": "turn", "ar": "يحوّل", "s": "The owners will turn the empty floor into small offices." } },
+            { "w": "decrease", "ar": "يقلّ", "alt": { "w": "drop", "ar": "ينزل", "s": "The number of cars will drop, and the bus route will extend to the new district." } },
+            { "w": "extend", "ar": "يمدّد", "alt": { "w": "grow", "ar": "يكبر", "s": "The number of cars will decrease, and the bus route will grow to the new district." } },
+            { "w": "transition", "ar": "انتقال", "alt": { "w": "change", "ar": "تغيير", "s": "This change will not be easy, and the price of land will vary from street to street." } },
+            { "w": "vary", "ar": "يختلف", "alt": { "w": "move", "ar": "يتحرك", "s": "This transition will not be easy, and the price of land will move from street to street." } },
+            { "w": "gradually", "ar": "بالراحة / تدريجيًا", "alt": { "w": "slowly", "ar": "ببطء", "s": "The change will come slowly, and the area is increasingly popular." } },
+            { "w": "increasingly", "ar": "أكتر وأكتر", "alt": { "w": "more", "ar": "أكتر", "s": "The change will come gradually, and the area is more popular." } },
+            { "w": "rapid", "ar": "سريع", "alt": { "w": "fast", "ar": "سريع", "s": "The growth is fast, but the plan is careful." } }
+          ]
+        }
+      ]
+    }
+  ]
+}

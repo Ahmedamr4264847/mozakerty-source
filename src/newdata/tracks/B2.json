@@ -1,0 +1,6008 @@
+{
+ "level": "B2",
+ "days": [
+  {
+   "n": 1,
+   "label": "يوم 1",
+   "note": "B2: قرار وشغل وخطة",
+   "passages": [
+    {
+     "id": "b2d1p1",
+     "title": "قرار وشغل",
+     "topic": "",
+     "text": "They had to abandon the plan after the storm. I have absolute trust in her. The price is acceptable for this quality. I will accompany you to the station. The report is accurate and short. Do not accuse him without proof. He will acknowledge his mistake tomorrow. The company wants to acquire two small shops. The actual cost was higher than we thought. Children adapt quickly to a new school.",
+     "targets": [
+      {
+       "w": "abandon",
+       "ar": "يتخلى عن",
+       "alt": {
+        "w": "drop",
+        "ar": "يسيب",
+        "s": "They had to drop the plan after the storm."
+       }
+      },
+      {
+       "w": "absolute",
+       "ar": "مطلق",
+       "alt": {
+        "w": "complete",
+        "ar": "كامل",
+        "s": "I have complete trust in her."
+       }
+      },
+      {
+       "w": "acceptable",
+       "ar": "مقبول",
+       "alt": {
+        "w": "fine",
+        "ar": "مقبول",
+        "s": "The price is fine for this quality."
+       }
+      },
+      {
+       "w": "accompany",
+       "ar": "يرافق",
+       "alt": {
+        "w": "join",
+        "ar": "ينضم",
+        "s": "I will join you to the station."
+       }
+      },
+      {
+       "w": "accurate",
+       "ar": "دقيق",
+       "alt": {
+        "w": "correct",
+        "ar": "صح",
+        "s": "The report is correct and short."
+       }
+      },
+      {
+       "w": "accuse",
+       "ar": "يتهم",
+       "alt": {
+        "w": "blame",
+        "ar": "يلوم",
+        "s": "Do not blame him without proof."
+       }
+      },
+      {
+       "w": "acknowledge",
+       "ar": "يعترف بـ",
+       "alt": {
+        "w": "admit",
+        "ar": "يعترف",
+        "s": "He will admit his mistake tomorrow."
+       }
+      },
+      {
+       "w": "acquire",
+       "ar": "يحصل على",
+       "alt": {
+        "w": "buy",
+        "ar": "يشتري",
+        "s": "The company wants to buy two small shops."
+       }
+      },
+      {
+       "w": "actual",
+       "ar": "فعلي",
+       "alt": {
+        "w": "real",
+        "ar": "حقيقي",
+        "s": "The real cost was higher than we thought."
+       }
+      },
+      {
+       "w": "adapt",
+       "ar": "يتكيف",
+       "alt": {
+        "w": "fit",
+        "ar": "يتأقلم",
+        "s": "Children fit quickly to a new school."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d1p2",
+     "title": "إدارة وخطة",
+     "topic": "",
+     "text": "We need additional time for the last part. The administration will meet on Monday. They adopt a new method every year. Technology can advance faster than the law. The whole affair was a mistake. We ate, and afterwards we walked. The agency found her a job. The agenda of the meeting is short. His aggressive answer surprised the class. The country will aid the small farmers.",
+     "targets": [
+      {
+       "w": "additional",
+       "ar": "إضافي",
+       "alt": {
+        "w": "extra",
+        "ar": "زيادة",
+        "s": "We need extra time for the last part."
+       }
+      },
+      {
+       "w": "administration",
+       "ar": "إدارة",
+       "alt": {
+        "w": "management",
+        "ar": "إدارة",
+        "s": "The management will meet on Monday."
+       }
+      },
+      {
+       "w": "adopt",
+       "ar": "يتبنى",
+       "alt": {
+        "w": "use",
+        "ar": "يستخدم",
+        "s": "They use a new method every year."
+       }
+      },
+      {
+       "w": "advance",
+       "ar": "يتقدم",
+       "alt": {
+        "w": "grow",
+        "ar": "ينمو",
+        "s": "Technology can grow faster than the law."
+       }
+      },
+      {
+       "w": "affair",
+       "ar": "أمر",
+       "alt": {
+        "w": "issue",
+        "ar": "مسألة",
+        "s": "The whole issue was a mistake."
+       }
+      },
+      {
+       "w": "afterwards",
+       "ar": "بعد ذلك",
+       "alt": {
+        "w": "later",
+        "ar": "بعدين",
+        "s": "We ate, and later we walked."
+       }
+      },
+      {
+       "w": "agency",
+       "ar": "وكالة",
+       "alt": {
+        "w": "office",
+        "ar": "مكتب",
+        "s": "The office found her a job."
+       }
+      },
+      {
+       "w": "agenda",
+       "ar": "جدول أعمال",
+       "alt": {
+        "w": "plan",
+        "ar": "خطة",
+        "s": "The plan of the meeting is short."
+       }
+      },
+      {
+       "w": "aggressive",
+       "ar": "عنيف",
+       "alt": {
+        "w": "violent",
+        "ar": "عنيف",
+        "s": "His violent answer surprised the class."
+       }
+      },
+      {
+       "w": "aid",
+       "ar": "يساعد",
+       "alt": {
+        "w": "help",
+        "ar": "يساعد",
+        "s": "The country will help the small farmers."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d1p3",
+     "title": "طيران وذكرى",
+     "topic": "",
+     "text": "The aircraft landed safely at dawn. Nothing can alter the facts. His anger passed after an hour. Look at the photo from this angle. Today is their tenth anniversary. The annual report is ready. She was anxious about the results. The reason is apparent to everyone. Apparently the shop is closed today. The court will hear the appeal next week.",
+     "targets": [
+      {
+       "w": "aircraft",
+       "ar": "طائرة",
+       "alt": {
+        "w": "plane",
+        "ar": "طيارة",
+        "s": "The plane landed safely at dawn."
+       }
+      },
+      {
+       "w": "alter",
+       "ar": "يعدل",
+       "alt": {
+        "w": "change",
+        "ar": "يغير",
+        "s": "Nothing can change the facts."
+       }
+      },
+      {
+       "w": "anger",
+       "ar": "غضب",
+       "alt": {
+        "w": "temper",
+        "ar": "عصبية",
+        "s": "His temper passed after an hour."
+       }
+      },
+      {
+       "w": "angle",
+       "ar": "زاوية",
+       "alt": {
+        "w": "side",
+        "ar": "جنب",
+        "s": "Look at the photo from this side."
+       }
+      },
+      {
+       "w": "anniversary",
+       "ar": "عيد سنوي",
+       "alt": {
+        "w": "birthday",
+        "ar": "عيد ميلاد",
+        "s": "Today is their tenth birthday."
+       }
+      },
+      {
+       "w": "annual",
+       "ar": "سنوي",
+       "alt": {
+        "w": "yearly",
+        "ar": "سنوي",
+        "s": "The yearly report is ready."
+       }
+      },
+      {
+       "w": "anxious",
+       "ar": "قَلِق",
+       "alt": {
+        "w": "worried",
+        "ar": "قَلِق",
+        "s": "She was worried about the results."
+       }
+      },
+      {
+       "w": "apparent",
+       "ar": "واضح",
+       "alt": {
+        "w": "clear",
+        "ar": "واضح",
+        "s": "The reason is clear to everyone."
+       }
+      },
+      {
+       "w": "apparently",
+       "ar": "على ما يبدو",
+       "alt": {
+        "w": "clearly",
+        "ar": "بوضوح",
+        "s": "Clearly the shop is closed today."
+       }
+      },
+      {
+       "w": "appeal",
+       "ar": "استئناف",
+       "alt": {
+        "w": "request",
+        "ar": "طلب",
+        "s": "The court will hear the request next week."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "label": "يوم 2",
+   "note": "B2: تقييم وسياسة ومشاعر",
+   "passages": [
+    {
+     "id": "b2d2p1",
+     "title": "قرار وسياسة",
+     "topic": "",
+     "text": "We need a new approach to this problem. That shirt is not appropriate for the interview. The plan needs the manager approval. The bank will approve the loan. Problems can arise when the plan is not clear. Two armed men entered the bank. The country bought new arms. This flower is artificial, not real. She has an artistic family. He was ashamed of his answer.",
+     "targets": [
+      {
+       "w": "approach",
+       "ar": "طريقة",
+       "alt": {
+        "w": "way",
+        "ar": "طريقة",
+        "s": "We need a new way to this problem."
+       }
+      },
+      {
+       "w": "appropriate",
+       "ar": "ملائم",
+       "alt": {
+        "w": "right",
+        "ar": "مناسب",
+        "s": "That shirt is not right for the interview."
+       }
+      },
+      {
+       "w": "approval",
+       "ar": "موافقة",
+       "alt": {
+        "w": "agreement",
+        "ar": "موافقة",
+        "s": "The plan needs the manager agreement."
+       }
+      },
+      {
+       "w": "approve",
+       "ar": "يوافق على",
+       "alt": {
+        "w": "accept",
+        "ar": "يقبل",
+        "s": "The bank will accept the loan."
+       }
+      },
+      {
+       "w": "arise",
+       "ar": "ينشأ",
+       "alt": {
+        "w": "appear",
+        "ar": "تظهر",
+        "s": "Problems can appear when the plan is not clear."
+       }
+      },
+      {
+       "w": "armed",
+       "ar": "مسلح",
+       "alt": {
+        "w": "dangerous",
+        "ar": "خطير",
+        "s": "Two dangerous men entered the bank."
+       }
+      },
+      {
+       "w": "arms",
+       "ar": "أسلحة",
+       "alt": {
+        "w": "guns",
+        "ar": "أسلحة",
+        "s": "The country bought new guns."
+       }
+      },
+      {
+       "w": "artificial",
+       "ar": "صناعي",
+       "alt": {
+        "w": "fake",
+        "ar": "مزيف",
+        "s": "This flower is fake, not real."
+       }
+      },
+      {
+       "w": "artistic",
+       "ar": "فني",
+       "alt": {
+        "w": "creative",
+        "ar": "مبدع",
+        "s": "She has a creative family."
+       }
+      },
+      {
+       "w": "ashamed",
+       "ar": "مكسوف",
+       "alt": {
+        "w": "embarrassed",
+        "ar": "مكسوف",
+        "s": "He was embarrassed of his answer."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d2p2",
+     "title": "تقييم ومحاولة",
+     "topic": "",
+     "text": "Money is only one aspect of the problem. The teacher will assess our writing. The assessment takes one week. He is a business associate of my father. These costs are associated with the new road. She works for a health association. Do not assume that he agrees. His first attempt was not good. Bacteria grow fast in warm water. Language can be a barrier at work.",
+     "targets": [
+      {
+       "w": "aspect",
+       "ar": "جانب",
+       "alt": {
+        "w": "side",
+        "ar": "جنب",
+        "s": "Money is only one side of the problem."
+       }
+      },
+      {
+       "w": "assess",
+       "ar": "يقيّم",
+       "alt": {
+        "w": "judge",
+        "ar": "يحكم",
+        "s": "The teacher will judge our writing."
+       }
+      },
+      {
+       "w": "assessment",
+       "ar": "تقدير",
+       "alt": {
+        "w": "test",
+        "ar": "اختبار",
+        "s": "The test takes one week."
+       }
+      },
+      {
+       "w": "associate",
+       "ar": "شريك",
+       "alt": {
+        "w": "partner",
+        "ar": "شريك",
+        "s": "He is a business partner of my father."
+       }
+      },
+      {
+       "w": "associated",
+       "ar": "مرتبط",
+       "alt": {
+        "w": "connected",
+        "ar": "متصل",
+        "s": "These costs are connected with the new road."
+       }
+      },
+      {
+       "w": "association",
+       "ar": "منظمة",
+       "alt": {
+        "w": "organization",
+        "ar": "منظمة",
+        "s": "She works for a health organization."
+       }
+      },
+      {
+       "w": "assume",
+       "ar": "يفترض",
+       "alt": {
+        "w": "think",
+        "ar": "يفترض",
+        "s": "Do not think that he agrees."
+       }
+      },
+      {
+       "w": "attempt",
+       "ar": "محاولة",
+       "alt": {
+        "w": "try",
+        "ar": "محاولة",
+        "s": "His first try was not good."
+       }
+      },
+      {
+       "w": "bacteria",
+       "ar": "بكتيريا",
+       "alt": {
+        "w": "germs",
+        "ar": "جراثيم",
+        "s": "Germs grow fast in warm water."
+       }
+      },
+      {
+       "w": "barrier",
+       "ar": "حاجز",
+       "alt": {
+        "w": "wall",
+        "ar": "سد",
+        "s": "Language can be a wall at work."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d2p3",
+     "title": "أساس ومشاعر",
+     "topic": "",
+     "text": "The two plans are basically the same. He had to beg for more time. A human being needs sleep. The door is bent and will not close. I bet he will arrive late. The village is beyond those hills. The coffee is too bitter for me. Do not blame the driver for the delay. My grandfather is blind in one eye. There is a strong bond between the two brothers.",
+     "targets": [
+      {
+       "w": "basically",
+       "ar": "في الأساس",
+       "alt": {
+        "w": "mostly",
+        "ar": "أغلبه",
+        "s": "The two plans are mostly the same."
+       }
+      },
+      {
+       "w": "beg",
+       "ar": "يترجى",
+       "alt": {
+        "w": "ask",
+        "ar": "يطلب",
+        "s": "He had to ask for more time."
+       }
+      },
+      {
+       "w": "being",
+       "ar": "كائن",
+       "alt": {
+        "w": "person",
+        "ar": "شخص",
+        "s": "A human person needs sleep."
+       }
+      },
+      {
+       "w": "bent",
+       "ar": "منحني",
+       "alt": {
+        "w": "broken",
+        "ar": "مكسور",
+        "s": "The door is broken and will not close."
+       }
+      },
+      {
+       "w": "bet",
+       "ar": "يراهن",
+       "alt": {
+        "w": "guess",
+        "ar": "يخمن",
+        "s": "I guess he will arrive late."
+       }
+      },
+      {
+       "w": "beyond",
+       "ar": "وراء",
+       "alt": {
+        "w": "behind",
+        "ar": "ورا",
+        "s": "The village is behind those hills."
+       }
+      },
+      {
+       "w": "bitter",
+       "ar": "مر",
+       "alt": {
+        "w": "strong",
+        "ar": "قوي",
+        "s": "The coffee is too strong for me."
+       }
+      },
+      {
+       "w": "blame",
+       "ar": "يلوم",
+       "alt": {
+        "w": "accuse",
+        "ar": "يتهم",
+        "s": "Do not accuse the driver for the delay."
+       }
+      },
+      {
+       "w": "blind",
+       "ar": "أعمى",
+       "alt": {
+        "w": "weak",
+        "ar": "ضعيف",
+        "s": "My grandfather is weak in one eye."
+       }
+      },
+      {
+       "w": "bond",
+       "ar": "رابطة",
+       "alt": {
+        "w": "link",
+        "ar": "رابط",
+        "s": "There is a strong link between the two brothers."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "label": "يوم 3",
+   "note": "B2: صحة وحساب ومواطن",
+   "passages": [
+    {
+     "id": "b2d3p1",
+     "title": "صحة وأخبار",
+     "topic": "",
+     "text": "The pain is in his breast. Take a deep breath and wait. He gave a brief answer. The road is broad enough for two cars. They will broadcast the match tonight. The family budget is tight this month. The police found a bullet in the wall. He bought a bunch of flowers. A small bird sat in the bush. The cable of the lamp is broken.",
+     "targets": [
+      {
+       "w": "breast",
+       "ar": "صدر",
+       "alt": {
+        "w": "chest",
+        "ar": "صدر",
+        "s": "The pain is in his chest."
+       }
+      },
+      {
+       "w": "breath",
+       "ar": "نفس",
+       "alt": {
+        "w": "air",
+        "ar": "هوا",
+        "s": "Take a deep air and wait."
+       }
+      },
+      {
+       "w": "brief",
+       "ar": "قصير",
+       "alt": {
+        "w": "short",
+        "ar": "قصير",
+        "s": "He gave a short answer."
+       }
+      },
+      {
+       "w": "broad",
+       "ar": "واسع",
+       "alt": {
+        "w": "wide",
+        "ar": "واسع",
+        "s": "The road is wide enough for two cars."
+       }
+      },
+      {
+       "w": "broadcast",
+       "ar": "يبث",
+       "alt": {
+        "w": "show",
+        "ar": "يبث",
+        "s": "They will show the match tonight."
+       }
+      },
+      {
+       "w": "budget",
+       "ar": "ميزانية",
+       "alt": {
+        "w": "money",
+        "ar": "فلوس",
+        "s": "The family money is tight this month."
+       }
+      },
+      {
+       "w": "bullet",
+       "ar": "رصاصة",
+       "alt": {
+        "w": "shot",
+        "ar": "طلقة",
+        "s": "The police found a shot in the wall."
+       }
+      },
+      {
+       "w": "bunch",
+       "ar": "حزمة",
+       "alt": {
+        "w": "group",
+        "ar": "مجموعة",
+        "s": "He bought a group of flowers."
+       }
+      },
+      {
+       "w": "bush",
+       "ar": "شجيرة",
+       "alt": {
+        "w": "tree",
+        "ar": "شجرة",
+        "s": "A small bird sat in the tree."
+       }
+      },
+      {
+       "w": "cable",
+       "ar": "سلك",
+       "alt": {
+        "w": "wire",
+        "ar": "سلك",
+        "s": "The wire of the lamp is broken."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d3p2",
+     "title": "حساب وإلغاء",
+     "topic": "",
+     "text": "Please calculate the total for me. They will cancel the meeting today. Her uncle is being treated for cancer. She is capable of running the office. The hall has a capacity of two hundred. The camera can capture the whole street. The film has a strong cast. Every cell in the body needs water. Patience is a good characteristic in a teacher. The chief of the department is in Cairo.",
+     "targets": [
+      {
+       "w": "calculate",
+       "ar": "يحسب",
+       "alt": {
+        "w": "count",
+        "ar": "يعد",
+        "s": "Please count the total for me."
+       }
+      },
+      {
+       "w": "cancel",
+       "ar": "يلغي",
+       "alt": {
+        "w": "stop",
+        "ar": "يوقف",
+        "s": "They will stop the meeting today."
+       }
+      },
+      {
+       "w": "cancer",
+       "ar": "سرطان",
+       "alt": {
+        "w": "illness",
+        "ar": "مرض",
+        "s": "Her uncle is being treated for illness."
+       }
+      },
+      {
+       "w": "capable",
+       "ar": "قادر",
+       "alt": {
+        "w": "able",
+        "ar": "قادر",
+        "s": "She is able of running the office."
+       }
+      },
+      {
+       "w": "capacity",
+       "ar": "سعة",
+       "alt": {
+        "w": "size",
+        "ar": "مقاس",
+        "s": "The hall has a size of two hundred."
+       }
+      },
+      {
+       "w": "capture",
+       "ar": "يلتقط",
+       "alt": {
+        "w": "record",
+        "ar": "يسجل",
+        "s": "The camera can record the whole street."
+       }
+      },
+      {
+       "w": "cast",
+       "ar": "طاقم تمثيل",
+       "alt": {
+        "w": "team",
+        "ar": "فريق",
+        "s": "The film has a strong team."
+       }
+      },
+      {
+       "w": "cell",
+       "ar": "خلية",
+       "alt": {
+        "w": "unit",
+        "ar": "وحدة",
+        "s": "Every unit in the body needs water."
+       }
+      },
+      {
+       "w": "characteristic",
+       "ar": "صفة",
+       "alt": {
+        "w": "quality",
+        "ar": "صفة",
+        "s": "Patience is a good quality in a teacher."
+       }
+      },
+      {
+       "w": "chief",
+       "ar": "رئيس",
+       "alt": {
+        "w": "head",
+        "ar": "رئيس",
+        "s": "The head of the department is in Cairo."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d3p3",
+     "title": "مواطن وانهيار",
+     "topic": "",
+     "text": "This circumstance made the plan harder. He will cite two studies in his report. Every citizen has the right to vote. The country went through a civil war. This is a classic example of bad planning. Watch the child closely near the water. The old wall can collapse in the rain. The success is a combination of work and luck. The chair gives good comfort. The officer will command the new unit.",
+     "targets": [
+      {
+       "w": "circumstance",
+       "ar": "ظرف",
+       "alt": {
+        "w": "situation",
+        "ar": "موقف",
+        "s": "This situation made the plan harder."
+       }
+      },
+      {
+       "w": "cite",
+       "ar": "يستشهد بـ",
+       "alt": {
+        "w": "mention",
+        "ar": "يذكر",
+        "s": "He will mention two studies in his report."
+       }
+      },
+      {
+       "w": "citizen",
+       "ar": "مواطن",
+       "alt": {
+        "w": "person",
+        "ar": "شخص",
+        "s": "Every person has the right to vote."
+       }
+      },
+      {
+       "w": "civil",
+       "ar": "مدني",
+       "alt": {
+        "w": "internal",
+        "ar": "داخلي",
+        "s": "The country went through an internal war."
+       }
+      },
+      {
+       "w": "classic",
+       "ar": "كلاسيكي",
+       "alt": {
+        "w": "typical",
+        "ar": "نموذجي",
+        "s": "This is a typical example of bad planning."
+       }
+      },
+      {
+       "w": "closely",
+       "ar": "عن كثب",
+       "alt": {
+        "w": "carefully",
+        "ar": "بتركيز",
+        "s": "Watch the child carefully near the water."
+       }
+      },
+      {
+       "w": "collapse",
+       "ar": "ينهار",
+       "alt": {
+        "w": "fall",
+        "ar": "يقع",
+        "s": "The old wall can fall in the rain."
+       }
+      },
+      {
+       "w": "combination",
+       "ar": "مزيج",
+       "alt": {
+        "w": "mix",
+        "ar": "مزيج",
+        "s": "The success is a mix of work and luck."
+       }
+      },
+      {
+       "w": "comfort",
+       "ar": "راحة",
+       "alt": {
+        "w": "rest",
+        "ar": "راحة",
+        "s": "The chair gives good rest."
+       }
+      },
+      {
+       "w": "command",
+       "ar": "يقود",
+       "alt": {
+        "w": "lead",
+        "ar": "يقود",
+        "s": "The officer will lead the new unit."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "label": "يوم 4",
+   "note": "B2: عمل ولجنة وبناء",
+   "passages": [
+    {
+     "id": "b2d4p1",
+     "title": "عمل ولجنة",
+     "topic": "",
+     "text": "The agent takes a small commission on every sale. This job needs a real commitment of time. The committee will meet on Thursday. This word is commonly used in news reports. The form is complicated and long. The battery is the main component of the phone. I lost my concentration after an hour. The concept of the plan is simple. My main concern is the price. The parents are concerned about the school.",
+     "targets": [
+      {
+       "w": "commission",
+       "ar": "عمولة",
+       "alt": {
+        "w": "fee",
+        "ar": "عمولة",
+        "s": "The agent takes a small fee on every sale."
+       }
+      },
+      {
+       "w": "commitment",
+       "ar": "التزام",
+       "alt": {
+        "w": "promise",
+        "ar": "وعد",
+        "s": "This job needs a real promise of time."
+       }
+      },
+      {
+       "w": "committee",
+       "ar": "لجنة",
+       "alt": {
+        "w": "group",
+        "ar": "مجموعة",
+        "s": "The group will meet on Thursday."
+       }
+      },
+      {
+       "w": "commonly",
+       "ar": "عادة",
+       "alt": {
+        "w": "often",
+        "ar": "كتير",
+        "s": "This word is often used in news reports."
+       }
+      },
+      {
+       "w": "complicated",
+       "ar": "معقد",
+       "alt": {
+        "w": "hard",
+        "ar": "صعب",
+        "s": "The form is hard and long."
+       }
+      },
+      {
+       "w": "component",
+       "ar": "مكوّن",
+       "alt": {
+        "w": "part",
+        "ar": "جزء",
+        "s": "The battery is the main part of the phone."
+       }
+      },
+      {
+       "w": "concentration",
+       "ar": "تركيز",
+       "alt": {
+        "w": "focus",
+        "ar": "تركيز",
+        "s": "I lost my focus after an hour."
+       }
+      },
+      {
+       "w": "concept",
+       "ar": "مفهوم",
+       "alt": {
+        "w": "idea",
+        "ar": "فكرة",
+        "s": "The idea of the plan is simple."
+       }
+      },
+      {
+       "w": "concern",
+       "ar": "هم",
+       "alt": {
+        "w": "worry",
+        "ar": "هم",
+        "s": "My main worry is the price."
+       }
+      },
+      {
+       "w": "concerned",
+       "ar": "قلقان",
+       "alt": {
+        "w": "worried",
+        "ar": "قلقان",
+        "s": "The parents are worried about the school."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d4p2",
+     "title": "ثقة وصراع",
+     "topic": "",
+     "text": "His conduct in the meeting was calm. She speaks with confidence. There is a conflict between the two plans. The instructions are confusing. He was conscious during the operation. The company takes a conservative view of risk. Please give the offer serious consideration. His work is consistent and careful. The constant noise gave me a headache. She constantly checks her phone.",
+     "targets": [
+      {
+       "w": "conduct",
+       "ar": "سلوك",
+       "alt": {
+        "w": "behaviour",
+        "ar": "سلوك",
+        "s": "His behaviour in the meeting was calm."
+       }
+      },
+      {
+       "w": "confidence",
+       "ar": "ثقة",
+       "alt": {
+        "w": "faith",
+        "ar": "ثقة",
+        "s": "She speaks with faith."
+       }
+      },
+      {
+       "w": "conflict",
+       "ar": "صراع",
+       "alt": {
+        "w": "fight",
+        "ar": "صراع",
+        "s": "There is a fight between the two plans."
+       }
+      },
+      {
+       "w": "confusing",
+       "ar": "مربك",
+       "alt": {
+        "w": "unclear",
+        "ar": "غير واضح",
+        "s": "The instructions are unclear."
+       }
+      },
+      {
+       "w": "conscious",
+       "ar": "واعي",
+       "alt": {
+        "w": "awake",
+        "ar": "صاحي",
+        "s": "He was awake during the operation."
+       }
+      },
+      {
+       "w": "conservative",
+       "ar": "محافظ",
+       "alt": {
+        "w": "careful",
+        "ar": "حذر",
+        "s": "The company takes a careful view of risk."
+       }
+      },
+      {
+       "w": "consideration",
+       "ar": "اعتبار",
+       "alt": {
+        "w": "thought",
+        "ar": "تفكير",
+        "s": "Please give the offer serious thought."
+       }
+      },
+      {
+       "w": "consistent",
+       "ar": "ثابت المستوى",
+       "alt": {
+        "w": "steady",
+        "ar": "ثابت",
+        "s": "His work is steady and careful."
+       }
+      },
+      {
+       "w": "constant",
+       "ar": "متواصل",
+       "alt": {
+        "w": "endless",
+        "ar": "متواصل",
+        "s": "The endless noise gave me a headache."
+       }
+      },
+      {
+       "w": "constantly",
+       "ar": "باستمرار",
+       "alt": {
+        "w": "always",
+        "ar": "دايماً",
+        "s": "She always checks her phone."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d4p3",
+     "title": "بناء وعقد",
+     "topic": "",
+     "text": "They will construct a new bridge here. The construction of the school takes a year. The museum shows contemporary art. He won the writing contest. I signed the contract yesterday. Everyone can contribute to the project. Her contribution to the team was huge. They want to convert the old shop into a cafe. I am convinced that he is right. Trust is the core of any team.",
+     "targets": [
+      {
+       "w": "construct",
+       "ar": "يبني",
+       "alt": {
+        "w": "build",
+        "ar": "يبني",
+        "s": "They will build a new bridge here."
+       }
+      },
+      {
+       "w": "construction",
+       "ar": "بناء",
+       "alt": {
+        "w": "building",
+        "ar": "بناء",
+        "s": "The building of the school takes a year."
+       }
+      },
+      {
+       "w": "contemporary",
+       "ar": "معاصر",
+       "alt": {
+        "w": "modern",
+        "ar": "حديث",
+        "s": "The museum shows modern art."
+       }
+      },
+      {
+       "w": "contest",
+       "ar": "منافسة",
+       "alt": {
+        "w": "competition",
+        "ar": "منافسة",
+        "s": "He won the writing competition."
+       }
+      },
+      {
+       "w": "contract",
+       "ar": "عقد",
+       "alt": {
+        "w": "agreement",
+        "ar": "اتفاق",
+        "s": "I signed the agreement yesterday."
+       }
+      },
+      {
+       "w": "contribute",
+       "ar": "يساهم",
+       "alt": {
+        "w": "add",
+        "ar": "يضيف",
+        "s": "Everyone can add to the project."
+       }
+      },
+      {
+       "w": "contribution",
+       "ar": "مساهمة",
+       "alt": {
+        "w": "help",
+        "ar": "مساعدة",
+        "s": "Her help to the team was huge."
+       }
+      },
+      {
+       "w": "convert",
+       "ar": "يحوّل",
+       "alt": {
+        "w": "change",
+        "ar": "يغير",
+        "s": "They want to change the old shop into a cafe."
+       }
+      },
+      {
+       "w": "convinced",
+       "ar": "مقتنع",
+       "alt": {
+        "w": "sure",
+        "ar": "متأكد",
+        "s": "I am sure that he is right."
+       }
+      },
+      {
+       "w": "core",
+       "ar": "جوهر",
+       "alt": {
+        "w": "heart",
+        "ar": "قلب",
+        "s": "Trust is the heart of any team."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "label": "يوم 5",
+   "note": "B2: مجلس وأزمة ونقد",
+   "passages": [
+    {
+     "id": "b2d5p1",
+     "title": "مجلس وشجاعة",
+     "topic": "",
+     "text": "The corporate offices are in the new tower. The local council will repair the road. He lives in a quiet county in the north. It takes courage to say no. The cars can crash on the wet road. The creation of the new park took two years. A small creature lives under the stones. The crew of the ship works day and night. The water crisis is getting worse. Price is not the only criterion for me.",
+     "targets": [
+      {
+       "w": "corporate",
+       "ar": "خاص بالشركة",
+       "alt": {
+        "w": "company",
+        "ar": "شركة",
+        "s": "The company offices are in the new tower."
+       }
+      },
+      {
+       "w": "council",
+       "ar": "مجلس محلي",
+       "alt": {
+        "w": "government",
+        "ar": "حكومة",
+        "s": "The local government will repair the road."
+       }
+      },
+      {
+       "w": "county",
+       "ar": "مقاطعة",
+       "alt": {
+        "w": "area",
+        "ar": "منطقة",
+        "s": "He lives in a quiet area in the north."
+       }
+      },
+      {
+       "w": "courage",
+       "ar": "شجاعة",
+       "alt": {
+        "w": "bravery",
+        "ar": "شجاعة",
+        "s": "It takes bravery to say no."
+       }
+      },
+      {
+       "w": "crash",
+       "ar": "يتحطم",
+       "alt": {
+        "w": "hit",
+        "ar": "يخبط",
+        "s": "The cars can hit on the wet road."
+       }
+      },
+      {
+       "w": "creation",
+       "ar": "إبداع",
+       "alt": {
+        "w": "making",
+        "ar": "صنع",
+        "s": "The making of the new park took two years."
+       }
+      },
+      {
+       "w": "creature",
+       "ar": "مخلوق",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "A small animal lives under the stones."
+       }
+      },
+      {
+       "w": "crew",
+       "ar": "طاقم",
+       "alt": {
+        "w": "team",
+        "ar": "فريق",
+        "s": "The team of the ship works day and night."
+       }
+      },
+      {
+       "w": "crisis",
+       "ar": "أزمة",
+       "alt": {
+        "w": "emergency",
+        "ar": "طارئ",
+        "s": "The water emergency is getting worse."
+       }
+      },
+      {
+       "w": "criterion",
+       "ar": "معيار",
+       "alt": {
+        "w": "standard",
+        "ar": "معيار",
+        "s": "Price is not the only standard for me."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d5p2",
+     "title": "نقد ومحصول",
+     "topic": "",
+     "text": "The critic wrote about the new film. Sleep is critical for young children. He accepts criticism without anger. Do not criticize the plan before you read it. The rice crop was good this year. The next two days are crucial. They found a cure for the illness. The road has a sharp curve near the school. The table has curved legs. The debate about the road lasted two hours.",
+     "targets": [
+      {
+       "w": "critic",
+       "ar": "ناقد",
+       "alt": {
+        "w": "writer",
+        "ar": "كاتب",
+        "s": "The writer wrote about the new film."
+       }
+      },
+      {
+       "w": "critical",
+       "ar": "شديد الأهمية",
+       "alt": {
+        "w": "essential",
+        "ar": "أساسي",
+        "s": "Sleep is essential for young children."
+       }
+      },
+      {
+       "w": "criticism",
+       "ar": "انتقاد",
+       "alt": {
+        "w": "attack",
+        "ar": "هجوم",
+        "s": "He accepts attack without anger."
+       }
+      },
+      {
+       "w": "criticize",
+       "ar": "ينتقد",
+       "alt": {
+        "w": "attack",
+        "ar": "يهاجم",
+        "s": "Do not attack the plan before you read it."
+       }
+      },
+      {
+       "w": "crop",
+       "ar": "محصول",
+       "alt": {
+        "w": "harvest",
+        "ar": "محصول",
+        "s": "The rice harvest was good this year."
+       }
+      },
+      {
+       "w": "crucial",
+       "ar": "حاسم",
+       "alt": {
+        "w": "important",
+        "ar": "مهم",
+        "s": "The next two days are important."
+       }
+      },
+      {
+       "w": "cure",
+       "ar": "علاج",
+       "alt": {
+        "w": "treatment",
+        "ar": "علاج",
+        "s": "They found a treatment for the illness."
+       }
+      },
+      {
+       "w": "curve",
+       "ar": "منحنى",
+       "alt": {
+        "w": "turn",
+        "ar": "منحنى",
+        "s": "The road has a sharp turn near the school."
+       }
+      },
+      {
+       "w": "curved",
+       "ar": "منحني",
+       "alt": {
+        "w": "bent",
+        "ar": "منحني",
+        "s": "The table has bent legs."
+       }
+      },
+      {
+       "w": "debate",
+       "ar": "مناظرة",
+       "alt": {
+        "w": "discussion",
+        "ar": "نقاش",
+        "s": "The discussion about the road lasted two hours."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d5p3",
+     "title": "دين ودفاع",
+     "topic": "",
+     "text": "He is trying to pay his debt. She found a decent job in the city. The government will declare the results tonight. Sales decline in the summer. The decoration of the hall takes a day. Prices decrease after the holiday. I deeply respect her work. The defeat was hard for the team. The country spends a lot on defence. He will defend his idea in the meeting.",
+     "targets": [
+      {
+       "w": "debt",
+       "ar": "دين",
+       "alt": {
+        "w": "loan",
+        "ar": "قرض",
+        "s": "He is trying to pay his loan."
+       }
+      },
+      {
+       "w": "decent",
+       "ar": "مقبول",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "She found a good job in the city."
+       }
+      },
+      {
+       "w": "declare",
+       "ar": "يعلن",
+       "alt": {
+        "w": "announce",
+        "ar": "يعلن",
+        "s": "The government will announce the results tonight."
+       }
+      },
+      {
+       "w": "decline",
+       "ar": "تراجع",
+       "alt": {
+        "w": "drop",
+        "ar": "يقل",
+        "s": "Sales drop in the summer."
+       }
+      },
+      {
+       "w": "decoration",
+       "ar": "زخرفة",
+       "alt": {
+        "w": "design",
+        "ar": "تصميم",
+        "s": "The design of the hall takes a day."
+       }
+      },
+      {
+       "w": "decrease",
+       "ar": "يقل",
+       "alt": {
+        "w": "fall",
+        "ar": "يقل",
+        "s": "Prices fall after the holiday."
+       }
+      },
+      {
+       "w": "deeply",
+       "ar": "بعمق",
+       "alt": {
+        "w": "really",
+        "ar": "بجد",
+        "s": "I really respect her work."
+       }
+      },
+      {
+       "w": "defeat",
+       "ar": "خسارة",
+       "alt": {
+        "w": "loss",
+        "ar": "خسارة",
+        "s": "The loss was hard for the team."
+       }
+      },
+      {
+       "w": "defence",
+       "ar": "دفاع",
+       "alt": {
+        "w": "protection",
+        "ar": "حماية",
+        "s": "The country spends a lot on protection."
+       }
+      },
+      {
+       "w": "defend",
+       "ar": "يدافع",
+       "alt": {
+        "w": "protect",
+        "ar": "يحمي",
+        "s": "He will protect his idea in the meeting."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "label": "يوم 6",
+   "note": "B2: تأخير وقرار وتوزيع",
+   "passages": [
+    {
+     "id": "b2d6p1",
+     "title": "تأخير وفرحة",
+     "topic": "",
+     "text": "The delay was caused by the rain. The mistake was deliberate, not by chance. He deliberately left the door open. The children shouted with delight. I am delighted to hear the news. The delivery will arrive on Monday. Customers demand better service. Let me demonstrate how the machine works. He will deny that he took the money. He felt depressed after the loss.",
+     "targets": [
+      {
+       "w": "delay",
+       "ar": "تأخير",
+       "alt": {
+        "w": "wait",
+        "ar": "انتظار",
+        "s": "The wait was caused by the rain."
+       }
+      },
+      {
+       "w": "deliberate",
+       "ar": "متعمد",
+       "alt": {
+        "w": "planned",
+        "ar": "مخطط",
+        "s": "The mistake was planned, not by chance."
+       }
+      },
+      {
+       "w": "deliberately",
+       "ar": "عمداً",
+       "alt": {
+        "w": "quietly",
+        "ar": "بهدوء",
+        "s": "He quietly left the door open."
+       }
+      },
+      {
+       "w": "delight",
+       "ar": "فرحة",
+       "alt": {
+        "w": "joy",
+        "ar": "فرحة",
+        "s": "The children shouted with joy."
+       }
+      },
+      {
+       "w": "delighted",
+       "ar": "مسرور",
+       "alt": {
+        "w": "glad",
+        "ar": "مبسوط",
+        "s": "I am glad to hear the news."
+       }
+      },
+      {
+       "w": "delivery",
+       "ar": "توصيل",
+       "alt": {
+        "w": "arrival",
+        "ar": "وصول",
+        "s": "The arrival will be on Monday."
+       }
+      },
+      {
+       "w": "demand",
+       "ar": "يطالب",
+       "alt": {
+        "w": "ask",
+        "ar": "يطلب",
+        "s": "Customers ask for better service."
+       }
+      },
+      {
+       "w": "demonstrate",
+       "ar": "يوضح",
+       "alt": {
+        "w": "show",
+        "ar": "يوضح",
+        "s": "Let me show how the machine works."
+       }
+      },
+      {
+       "w": "deny",
+       "ar": "ينكر",
+       "alt": {
+        "w": "say",
+        "ar": "يقول",
+        "s": "He will say that he did not take the money."
+       }
+      },
+      {
+       "w": "depressed",
+       "ar": "محبط",
+       "alt": {
+        "w": "sad",
+        "ar": "زعلان",
+        "s": "He felt sad after the loss."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d6p2",
+     "title": "صعوبة وقرار",
+     "topic": "",
+     "text": "The news was depressing for everyone. The depth of the river is four metres. You deserve a rest after this week. She has a strong desire to travel. He was desperate for a job. She wrote a detailed report. The machine can detect smoke early. They will dig a hole for the tree. Discipline is important in the army. It is dishonest to hide the price.",
+     "targets": [
+      {
+       "w": "depressing",
+       "ar": "محزن",
+       "alt": {
+        "w": "sad",
+        "ar": "محزن",
+        "s": "The news was sad for everyone."
+       }
+      },
+      {
+       "w": "depth",
+       "ar": "عمق",
+       "alt": {
+        "w": "bottom",
+        "ar": "قاع",
+        "s": "The bottom of the river is four metres."
+       }
+      },
+      {
+       "w": "deserve",
+       "ar": "يستحق",
+       "alt": {
+        "w": "earn",
+        "ar": "يستاهل",
+        "s": "You earn a rest after this week."
+       }
+      },
+      {
+       "w": "desire",
+       "ar": "رغبة",
+       "alt": {
+        "w": "wish",
+        "ar": "رغبة",
+        "s": "She has a strong wish to travel."
+       }
+      },
+      {
+       "w": "desperate",
+       "ar": "في حالة صعبة",
+       "alt": {
+        "w": "ready",
+        "ar": "مستعد",
+        "s": "He was ready for a job."
+       }
+      },
+      {
+       "w": "detailed",
+       "ar": "مفصل",
+       "alt": {
+        "w": "full",
+        "ar": "كامل",
+        "s": "She wrote a full report."
+       }
+      },
+      {
+       "w": "detect",
+       "ar": "يكتشف",
+       "alt": {
+        "w": "find",
+        "ar": "يلاقي",
+        "s": "The machine can find smoke early."
+       }
+      },
+      {
+       "w": "dig",
+       "ar": "يحفر",
+       "alt": {
+        "w": "cut",
+        "ar": "يقطع",
+        "s": "They will cut a hole for the tree."
+       }
+      },
+      {
+       "w": "discipline",
+       "ar": "انتظام",
+       "alt": {
+        "w": "order",
+        "ar": "نظام",
+        "s": "Order is important in the army."
+       }
+      },
+      {
+       "w": "dishonest",
+       "ar": "غير شريف",
+       "alt": {
+        "w": "false",
+        "ar": "كذاب",
+        "s": "It is false to hide the price."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d6p3",
+     "title": "توزيع ومنطقة",
+     "topic": "",
+     "text": "The manager can dismiss a worker who lies. The display of the phone is broken. They will distribute the books to the students. The distribution of the food took two days. Our district has a new school. He works in the sales division. The domestic market is growing. Two big shops dominate the market. The road goes downwards to the beach. She bought a dozen eggs.",
+     "targets": [
+      {
+       "w": "dismiss",
+       "ar": "يفصل",
+       "alt": {
+        "w": "fire",
+        "ar": "يفصل",
+        "s": "The manager can fire a worker who lies."
+       }
+      },
+      {
+       "w": "display",
+       "ar": "شاشة",
+       "alt": {
+        "w": "screen",
+        "ar": "شاشة",
+        "s": "The screen of the phone is broken."
+       }
+      },
+      {
+       "w": "distribute",
+       "ar": "يوزع",
+       "alt": {
+        "w": "share",
+        "ar": "يوزع",
+        "s": "They will share the books to the students."
+       }
+      },
+      {
+       "w": "distribution",
+       "ar": "توزيع",
+       "alt": {
+        "w": "sharing",
+        "ar": "توزيع",
+        "s": "The sharing of the food took two days."
+       }
+      },
+      {
+       "w": "district",
+       "ar": "منطقة",
+       "alt": {
+        "w": "area",
+        "ar": "منطقة",
+        "s": "Our area has a new school."
+       }
+      },
+      {
+       "w": "division",
+       "ar": "قسم",
+       "alt": {
+        "w": "section",
+        "ar": "قسم",
+        "s": "He works in the sales section."
+       }
+      },
+      {
+       "w": "domestic",
+       "ar": "محلي",
+       "alt": {
+        "w": "local",
+        "ar": "محلي",
+        "s": "The local market is growing."
+       }
+      },
+      {
+       "w": "dominate",
+       "ar": "يسيطر",
+       "alt": {
+        "w": "control",
+        "ar": "يسيطر",
+        "s": "Two big shops control the market."
+       }
+      },
+      {
+       "w": "downwards",
+       "ar": "إلى الأسفل",
+       "alt": {
+        "w": "down",
+        "ar": "تحت",
+        "s": "The road goes down to the beach."
+       }
+      },
+      {
+       "w": "dozen",
+       "ar": "دزينة",
+       "alt": {
+        "w": "twelve",
+        "ar": "اتناشر",
+        "s": "She bought twelve eggs."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "label": "يوم 7",
+   "note": "B2: مسودة وتأكيد وقانون",
+   "passages": [
+    {
+     "id": "b2d7p1",
+     "title": "مسودة وعمل",
+     "topic": "",
+     "text": "I wrote the first draft of the letter. Do not drag the box on the floor. There was a dramatic change in the weather. She will edit the report tonight. This is the second edition of the book. The new system is more efficient. An elderly woman asked for help. The members will elect a new chief. We looked elsewhere for a cheaper flat. New problems emerge every week.",
+     "targets": [
+      {
+       "w": "draft",
+       "ar": "مسودة",
+       "alt": {
+        "w": "plan",
+        "ar": "خطة",
+        "s": "I wrote the first plan of the letter."
+       }
+      },
+      {
+       "w": "drag",
+       "ar": "يجر",
+       "alt": {
+        "w": "pull",
+        "ar": "يجر",
+        "s": "Do not pull the box on the floor."
+       }
+      },
+      {
+       "w": "dramatic",
+       "ar": "دراماتيكي",
+       "alt": {
+        "w": "big",
+        "ar": "كبير",
+        "s": "There was a big change in the weather."
+       }
+      },
+      {
+       "w": "edit",
+       "ar": "يحرر",
+       "alt": {
+        "w": "check",
+        "ar": "يراجع",
+        "s": "She will check the report tonight."
+       }
+      },
+      {
+       "w": "edition",
+       "ar": "طبعة",
+       "alt": {
+        "w": "copy",
+        "ar": "نسخة",
+        "s": "This is the second copy of the book."
+       }
+      },
+      {
+       "w": "efficient",
+       "ar": "سريع وشغال",
+       "alt": {
+        "w": "useful",
+        "ar": "مفيد",
+        "s": "The new system is more useful."
+       }
+      },
+      {
+       "w": "elderly",
+       "ar": "كبير في السن",
+       "alt": {
+        "w": "old",
+        "ar": "كبير",
+        "s": "An old woman asked for help."
+       }
+      },
+      {
+       "w": "elect",
+       "ar": "ينتخب",
+       "alt": {
+        "w": "choose",
+        "ar": "يختار",
+        "s": "The members will choose a new chief."
+       }
+      },
+      {
+       "w": "elsewhere",
+       "ar": "في مكان آخر",
+       "alt": {
+        "w": "outside",
+        "ar": "بره",
+        "s": "We looked outside for a cheaper flat."
+       }
+      },
+      {
+       "w": "emerge",
+       "ar": "تظهر",
+       "alt": {
+        "w": "appear",
+        "ar": "تظهر",
+        "s": "New problems appear every week."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d7p2",
+     "title": "مشاعر وتأكيد",
+     "topic": "",
+     "text": "It was an emotional day for the family. The teacher puts emphasis on speaking. I must emphasize that this is urgent. This app can enable you to work from home. You can encounter problems with the old printer. They will engage a new driver next month. Good light can enhance the photo. I sent an enquiry about the price. Please ensure that the door is closed. The students showed real enthusiasm.",
+     "targets": [
+      {
+       "w": "emotional",
+       "ar": "عاطفي",
+       "alt": {
+        "w": "sad",
+        "ar": "محزن",
+        "s": "It was a sad day for the family."
+       }
+      },
+      {
+       "w": "emphasis",
+       "ar": "تشديد",
+       "alt": {
+        "w": "focus",
+        "ar": "تركيز",
+        "s": "The teacher puts focus on speaking."
+       }
+      },
+      {
+       "w": "emphasize",
+       "ar": "يشدد على",
+       "alt": {
+        "w": "repeat",
+        "ar": "يكرر",
+        "s": "I must repeat that this is urgent."
+       }
+      },
+      {
+       "w": "enable",
+       "ar": "يمكن",
+       "alt": {
+        "w": "let",
+        "ar": "يخلي",
+        "s": "This app can let you work from home."
+       }
+      },
+      {
+       "w": "encounter",
+       "ar": "يقابل",
+       "alt": {
+        "w": "meet",
+        "ar": "يقابل",
+        "s": "You can meet problems with the old printer."
+       }
+      },
+      {
+       "w": "engage",
+       "ar": "يوظف",
+       "alt": {
+        "w": "hire",
+        "ar": "يوظف",
+        "s": "They will hire a new driver next month."
+       }
+      },
+      {
+       "w": "enhance",
+       "ar": "يحسن",
+       "alt": {
+        "w": "improve",
+        "ar": "يحسن",
+        "s": "Good light can improve the photo."
+       }
+      },
+      {
+       "w": "enquiry",
+       "ar": "استفسار",
+       "alt": {
+        "w": "question",
+        "ar": "سؤال",
+        "s": "I sent a question about the price."
+       }
+      },
+      {
+       "w": "ensure",
+       "ar": "يضمن",
+       "alt": {
+        "w": "check",
+        "ar": "يتأكد",
+        "s": "Please check that the door is closed."
+       }
+      },
+      {
+       "w": "enthusiasm",
+       "ar": "حماس",
+       "alt": {
+        "w": "energy",
+        "ar": "طاقة",
+        "s": "The students showed real energy."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d7p3",
+     "title": "حماس وقانون",
+     "topic": "",
+     "text": "He is enthusiastic about the new plan. The entire street was without water. I entirely agree with your answer. They want to establish a small school. The estate has twenty houses. I estimate the cost at two hundred pounds. We need an ethical answer to this problem. The team will evaluate the results. The film shows evil people and good people. The examination takes two hours.",
+     "targets": [
+      {
+       "w": "enthusiastic",
+       "ar": "متحمس",
+       "alt": {
+        "w": "excited",
+        "ar": "متحمس",
+        "s": "He is excited about the new plan."
+       }
+      },
+      {
+       "w": "entire",
+       "ar": "كامل",
+       "alt": {
+        "w": "whole",
+        "ar": "كامل",
+        "s": "The whole street was without water."
+       }
+      },
+      {
+       "w": "entirely",
+       "ar": "تماماً",
+       "alt": {
+        "w": "totally",
+        "ar": "تماماً",
+        "s": "I totally agree with your answer."
+       }
+      },
+      {
+       "w": "establish",
+       "ar": "يؤسس",
+       "alt": {
+        "w": "start",
+        "ar": "يبدأ",
+        "s": "They want to start a small school."
+       }
+      },
+      {
+       "w": "estate",
+       "ar": "مجموعة مباني",
+       "alt": {
+        "w": "area",
+        "ar": "منطقة",
+        "s": "The area has twenty houses."
+       }
+      },
+      {
+       "w": "estimate",
+       "ar": "يقدّر",
+       "alt": {
+        "w": "guess",
+        "ar": "يخمن",
+        "s": "I guess the cost at two hundred pounds."
+       }
+      },
+      {
+       "w": "ethical",
+       "ar": "أخلاقي",
+       "alt": {
+        "w": "right",
+        "ar": "صح",
+        "s": "We need a right answer to this problem."
+       }
+      },
+      {
+       "w": "evaluate",
+       "ar": "يقيّم",
+       "alt": {
+        "w": "judge",
+        "ar": "يحكم",
+        "s": "The team will judge the results."
+       }
+      },
+      {
+       "w": "evil",
+       "ar": "شر",
+       "alt": {
+        "w": "bad",
+        "ar": "وحش",
+        "s": "The film shows bad people and good people."
+       }
+      },
+      {
+       "w": "examination",
+       "ar": "امتحان",
+       "alt": {
+        "w": "test",
+        "ar": "اختبار",
+        "s": "The test takes two hours."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "label": "يوم 8",
+   "note": "B2: إدارة وفشل واكتشاف",
+   "passages": [
+    {
+     "id": "b2d8p1",
+     "title": "عذر وإدارة",
+     "topic": "",
+     "text": "That is not a good excuse for being late. The executive will visit the factory. They believe in the existence of water there. The result was above my expectation. Travel is the biggest expense for us. The exploration of the desert took a month. The report will expose the real cost. They will extend the road to the village. I agree with you to some extent. We need an external opinion.",
+     "targets": [
+      {
+       "w": "excuse",
+       "ar": "عذر",
+       "alt": {
+        "w": "reason",
+        "ar": "سبب",
+        "s": "That is not a good reason for being late."
+       }
+      },
+      {
+       "w": "executive",
+       "ar": "تنفيذي",
+       "alt": {
+        "w": "boss",
+        "ar": "مدير",
+        "s": "The boss will visit the factory."
+       }
+      },
+      {
+       "w": "existence",
+       "ar": "وجود",
+       "alt": {
+        "w": "presence",
+        "ar": "وجود",
+        "s": "They believe in the presence of water there."
+       }
+      },
+      {
+       "w": "expectation",
+       "ar": "توقع",
+       "alt": {
+        "w": "hope",
+        "ar": "أمل",
+        "s": "The result was above my hope."
+       }
+      },
+      {
+       "w": "expense",
+       "ar": "مصروف",
+       "alt": {
+        "w": "cost",
+        "ar": "تكلفة",
+        "s": "Travel is the biggest cost for us."
+       }
+      },
+      {
+       "w": "exploration",
+       "ar": "استكشاف",
+       "alt": {
+        "w": "search",
+        "ar": "بحث",
+        "s": "The search of the desert took a month."
+       }
+      },
+      {
+       "w": "expose",
+       "ar": "يفضح",
+       "alt": {
+        "w": "show",
+        "ar": "يوضح",
+        "s": "The report will show the real cost."
+       }
+      },
+      {
+       "w": "extend",
+       "ar": "يمدد",
+       "alt": {
+        "w": "open",
+        "ar": "يفتح",
+        "s": "They will open the road to the village."
+       }
+      },
+      {
+       "w": "extent",
+       "ar": "مدى",
+       "alt": {
+        "w": "level",
+        "ar": "مستوى",
+        "s": "I agree with you to some level."
+       }
+      },
+      {
+       "w": "external",
+       "ar": "خارجي",
+       "alt": {
+        "w": "outside",
+        "ar": "خارجي",
+        "s": "We need an outside opinion."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d8p2",
+     "title": "فشل وتمويل",
+     "topic": "",
+     "text": "It was an extraordinary night. The hospital has a new facility for children. The failure of the plan was clear. She has faith in her team. The fault is in the old cable. A white feather fell on the grass. The school fee is paid every term. Please send your feedback about the app. A fellow from my office helped me. He works in finance at the bank.",
+     "targets": [
+      {
+       "w": "extraordinary",
+       "ar": "غير عادي",
+       "alt": {
+        "w": "amazing",
+        "ar": "مبهر",
+        "s": "It was an amazing night."
+       }
+      },
+      {
+       "w": "facility",
+       "ar": "منشأة",
+       "alt": {
+        "w": "building",
+        "ar": "مبنى",
+        "s": "The hospital has a new building for children."
+       }
+      },
+      {
+       "w": "failure",
+       "ar": "فشل",
+       "alt": {
+        "w": "loss",
+        "ar": "خسارة",
+        "s": "The loss of the plan was clear."
+       }
+      },
+      {
+       "w": "faith",
+       "ar": "إيمان",
+       "alt": {
+        "w": "trust",
+        "ar": "ثقة",
+        "s": "She has trust in her team."
+       }
+      },
+      {
+       "w": "fault",
+       "ar": "عيب",
+       "alt": {
+        "w": "problem",
+        "ar": "مشكلة",
+        "s": "The problem is in the old cable."
+       }
+      },
+      {
+       "w": "feather",
+       "ar": "ريشة",
+       "alt": {
+        "w": "hair",
+        "ar": "شعرة",
+        "s": "A white hair fell on the grass."
+       }
+      },
+      {
+       "w": "fee",
+       "ar": "مصاريف",
+       "alt": {
+        "w": "price",
+        "ar": "سعر",
+        "s": "The school price is paid every term."
+       }
+      },
+      {
+       "w": "feedback",
+       "ar": "تقييم",
+       "alt": {
+        "w": "opinion",
+        "ar": "رأي",
+        "s": "Please send your opinion about the app."
+       }
+      },
+      {
+       "w": "fellow",
+       "ar": "زميل",
+       "alt": {
+        "w": "colleague",
+        "ar": "زميل",
+        "s": "A colleague from my office helped me."
+       }
+      },
+      {
+       "w": "finance",
+       "ar": "تمويل",
+       "alt": {
+        "w": "banking",
+        "ar": "بنوك",
+        "s": "He works in banking at the bank."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d8p3",
+     "title": "اكتشاف ومزاج",
+     "topic": "",
+     "text": "The finding of the study surprised doctors. The manager was firm about the date. The flame of the candle moved in the wind. A flash came from the window. The hours here are flexible. The wood can float on the water. We bought a folding table for the kitchen. Please forgive me for the delay. The former manager lives in Aswan. He made a fortune from a small shop.",
+     "targets": [
+      {
+       "w": "finding",
+       "ar": "اكتشاف",
+       "alt": {
+        "w": "result",
+        "ar": "نتيجة",
+        "s": "The result of the study surprised doctors."
+       }
+      },
+      {
+       "w": "firm",
+       "ar": "حازم",
+       "alt": {
+        "w": "strict",
+        "ar": "حازم",
+        "s": "The manager was strict about the date."
+       }
+      },
+      {
+       "w": "flame",
+       "ar": "لهب",
+       "alt": {
+        "w": "fire",
+        "ar": "نار",
+        "s": "The fire of the candle moved in the wind."
+       }
+      },
+      {
+       "w": "flash",
+       "ar": "وميض",
+       "alt": {
+        "w": "light",
+        "ar": "نور",
+        "s": "A light came from the window."
+       }
+      },
+      {
+       "w": "flexible",
+       "ar": "مرن",
+       "alt": {
+        "w": "open",
+        "ar": "مفتوح",
+        "s": "The hours here are open."
+       }
+      },
+      {
+       "w": "float",
+       "ar": "يطفو",
+       "alt": {
+        "w": "stay",
+        "ar": "يفضل",
+        "s": "The wood can stay on the water."
+       }
+      },
+      {
+       "w": "folding",
+       "ar": "قابل للطي",
+       "alt": {
+        "w": "small",
+        "ar": "صغير",
+        "s": "We bought a small table for the kitchen."
+       }
+      },
+      {
+       "w": "forgive",
+       "ar": "يغفر",
+       "alt": {
+        "w": "excuse",
+        "ar": "يعذر",
+        "s": "Please excuse me for the delay."
+       }
+      },
+      {
+       "w": "former",
+       "ar": "سابق",
+       "alt": {
+        "w": "old",
+        "ar": "قديم",
+        "s": "The old manager lives in Aswan."
+       }
+      },
+      {
+       "w": "fortune",
+       "ar": "ثروة",
+       "alt": {
+        "w": "wealth",
+        "ar": "ثروة",
+        "s": "He made a wealth from a small shop."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "label": "يوم 9",
+   "note": "B2: حرية وتمويل وتردد",
+   "passages": [
+    {
+     "id": "b2d9p1",
+     "title": "حرية وتمويل",
+     "topic": "",
+     "text": "They found the key under the table. Freedom of speech is important. The frequency of the buses is low at night. The room is fully ready. They will fund the new library. Water is a fundamental need. The funding of the school comes from the city. The plan is late; furthermore, it is expensive. You can gain a lot from this course. A gang stole two cars last night.",
+     "targets": [
+      {
+       "w": "found",
+       "ar": "وجد",
+       "alt": {
+        "w": "discovered",
+        "ar": "اكتشف",
+        "s": "They discovered the key under the table."
+       }
+      },
+      {
+       "w": "freedom",
+       "ar": "حرية",
+       "alt": {
+        "w": "liberty",
+        "ar": "حرية",
+        "s": "Liberty of speech is important."
+       }
+      },
+      {
+       "w": "frequency",
+       "ar": "معدل التكرار",
+       "alt": {
+        "w": "rate",
+        "ar": "معدل",
+        "s": "The rate of the buses is low at night."
+       }
+      },
+      {
+       "w": "fully",
+       "ar": "بالكامل",
+       "alt": {
+        "w": "completely",
+        "ar": "بالكامل",
+        "s": "The room is completely ready."
+       }
+      },
+      {
+       "w": "fund",
+       "ar": "يموّل",
+       "alt": {
+        "w": "support",
+        "ar": "يدعم",
+        "s": "They will support the new library."
+       }
+      },
+      {
+       "w": "fundamental",
+       "ar": "أساسي",
+       "alt": {
+        "w": "basic",
+        "ar": "أساسي",
+        "s": "Water is a basic need."
+       }
+      },
+      {
+       "w": "funding",
+       "ar": "تمويل",
+       "alt": {
+        "w": "money",
+        "ar": "فلوس",
+        "s": "The money of the school comes from the city."
+       }
+      },
+      {
+       "w": "furthermore",
+       "ar": "وكمان",
+       "alt": {
+        "w": "also",
+        "ar": "برضه",
+        "s": "The plan is late; also, it is expensive."
+       }
+      },
+      {
+       "w": "gain",
+       "ar": "يكسب",
+       "alt": {
+        "w": "get",
+        "ar": "ياخد",
+        "s": "You can get a lot from this course."
+       }
+      },
+      {
+       "w": "gang",
+       "ar": "عصابة",
+       "alt": {
+        "w": "group",
+        "ar": "مجموعة",
+        "s": "A group stole two cars last night."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d9p2",
+     "title": "نوع وحكم",
+     "topic": "",
+     "text": "The form asks for your gender. The new road will generate more jobs. I like this genre of music. The city will govern the new district. Grab your coat; it is cold outside. The pain will gradually go away. They live in a grand old house. She received a grant for her studies. The shop gives a two-year guarantee. The handle of the door is broken.",
+     "targets": [
+      {
+       "w": "gender",
+       "ar": "نوع",
+       "alt": {
+        "w": "type",
+        "ar": "نوع",
+        "s": "The form asks for your type."
+       }
+      },
+      {
+       "w": "generate",
+       "ar": "يولّد",
+       "alt": {
+        "w": "create",
+        "ar": "يخلق",
+        "s": "The new road will create more jobs."
+       }
+      },
+      {
+       "w": "genre",
+       "ar": "نوع فني",
+       "alt": {
+        "w": "style",
+        "ar": "ستايل",
+        "s": "I like this style of music."
+       }
+      },
+      {
+       "w": "govern",
+       "ar": "يحكم",
+       "alt": {
+        "w": "run",
+        "ar": "يدير",
+        "s": "The city will run the new district."
+       }
+      },
+      {
+       "w": "grab",
+       "ar": "يمسك",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "Take your coat; it is cold outside."
+       }
+      },
+      {
+       "w": "gradually",
+       "ar": "تدريجياً",
+       "alt": {
+        "w": "slowly",
+        "ar": "بالتدريج",
+        "s": "The pain will slowly go away."
+       }
+      },
+      {
+       "w": "grand",
+       "ar": "فخم",
+       "alt": {
+        "w": "large",
+        "ar": "كبير",
+        "s": "They live in a large old house."
+       }
+      },
+      {
+       "w": "grant",
+       "ar": "منحة",
+       "alt": {
+        "w": "gift",
+        "ar": "هدية",
+        "s": "She received a gift for her studies."
+       }
+      },
+      {
+       "w": "guarantee",
+       "ar": "ضمان",
+       "alt": {
+        "w": "promise",
+        "ar": "وعد",
+        "s": "The shop gives a two-year promise."
+       }
+      },
+      {
+       "w": "handle",
+       "ar": "مقبض",
+       "alt": {
+        "w": "knob",
+        "ar": "مقبض",
+        "s": "The knob of the door is broken."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d9p3",
+     "title": "ضرر وإيمان",
+     "topic": "",
+     "text": "Too much sun can harm your skin. This smoke is harmful for children. The hearing will be next Tuesday. They believe in heaven. My heel hurts after the long walk. The heat was like hell. Do not hesitate to ask me. The tree is hollow inside. The mosque is a holy place. It is an honour to work with her.",
+     "targets": [
+      {
+       "w": "harm",
+       "ar": "يضر",
+       "alt": {
+        "w": "hurt",
+        "ar": "يأذي",
+        "s": "Too much sun can hurt your skin."
+       }
+      },
+      {
+       "w": "harmful",
+       "ar": "ضار",
+       "alt": {
+        "w": "dangerous",
+        "ar": "خطير",
+        "s": "This smoke is dangerous for children."
+       }
+      },
+      {
+       "w": "hearing",
+       "ar": "جلسة استماع",
+       "alt": {
+        "w": "trial",
+        "ar": "محاكمة",
+        "s": "The trial will be next Tuesday."
+       }
+      },
+      {
+       "w": "heaven",
+       "ar": "الجنة",
+       "alt": {
+        "w": "paradise",
+        "ar": "جنة",
+        "s": "They believe in paradise."
+       }
+      },
+      {
+       "w": "heel",
+       "ar": "كعب",
+       "alt": {
+        "w": "foot",
+        "ar": "قدم",
+        "s": "My foot hurts after the long walk."
+       }
+      },
+      {
+       "w": "hell",
+       "ar": "جحيم",
+       "alt": {
+        "w": "fire",
+        "ar": "نار",
+        "s": "The heat was like fire."
+       }
+      },
+      {
+       "w": "hesitate",
+       "ar": "يتردد",
+       "alt": {
+        "w": "wait",
+        "ar": "يستنى",
+        "s": "Do not wait to ask me."
+       }
+      },
+      {
+       "w": "hollow",
+       "ar": "أجوف",
+       "alt": {
+        "w": "empty",
+        "ar": "فاضي",
+        "s": "The tree is empty inside."
+       }
+      },
+      {
+       "w": "holy",
+       "ar": "مقدس",
+       "alt": {
+        "w": "sacred",
+        "ar": "مقدس",
+        "s": "The mosque is a sacred place."
+       }
+      },
+      {
+       "w": "honour",
+       "ar": "شرف",
+       "alt": {
+        "w": "pride",
+        "ar": "فخر",
+        "s": "It is a pride to work with her."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "label": "يوم 10",
+   "note": "B2: بيت وإصابة وخطة",
+   "passages": [
+    {
+     "id": "b2d10p1",
+     "title": "بيت وعمل",
+     "topic": "",
+     "text": "Every household pays for water. Housing in the city is expensive. He is a humorous speaker. She has a good sense of humour. Hunting is not allowed in this park. Let me illustrate the idea with a drawing. The book has a clear illustration on every page. Children have a strong imagination. He was impatient with the slow service. Do you imply that I am wrong?",
+     "targets": [
+      {
+       "w": "household",
+       "ar": "أهل البيت",
+       "alt": {
+        "w": "family",
+        "ar": "عيلة",
+        "s": "Every family pays for water."
+       }
+      },
+      {
+       "w": "housing",
+       "ar": "إسكان",
+       "alt": {
+        "w": "flats",
+        "ar": "شقق",
+        "s": "Flats in the city are expensive."
+       }
+      },
+      {
+       "w": "humorous",
+       "ar": "دمه خفيف",
+       "alt": {
+        "w": "funny",
+        "ar": "مضحك",
+        "s": "He is a funny speaker."
+       }
+      },
+      {
+       "w": "humour",
+       "ar": "مزاح",
+       "alt": {
+        "w": "fun",
+        "ar": "مزاح",
+        "s": "She has a good sense of fun."
+       }
+      },
+      {
+       "w": "hunting",
+       "ar": "صيد",
+       "alt": {
+        "w": "shooting",
+        "ar": "صيد",
+        "s": "Shooting is not allowed in this park."
+       }
+      },
+      {
+       "w": "illustrate",
+       "ar": "يوضح برسم",
+       "alt": {
+        "w": "explain",
+        "ar": "يشرح",
+        "s": "Let me explain the idea with a drawing."
+       }
+      },
+      {
+       "w": "illustration",
+       "ar": "رسمة توضيحية",
+       "alt": {
+        "w": "drawing",
+        "ar": "رسمة",
+        "s": "The book has a clear drawing on every page."
+       }
+      },
+      {
+       "w": "imagination",
+       "ar": "خيال",
+       "alt": {
+        "w": "mind",
+        "ar": "عقل",
+        "s": "Children have a strong mind."
+       }
+      },
+      {
+       "w": "impatient",
+       "ar": "ما عندوش صبر",
+       "alt": {
+        "w": "angry",
+        "ar": "متضايق",
+        "s": "He was angry with the slow service."
+       }
+      },
+      {
+       "w": "imply",
+       "ar": "يعني ضمناً",
+       "alt": {
+        "w": "mean",
+        "ar": "يعني",
+        "s": "Do you mean that I am wrong?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d10p2",
+     "title": "فرض وإصابة",
+     "topic": "",
+     "text": "The city will impose a new tax on cars. I want to impress the manager in the interview. She was impressed by the new school. The shelf is one inch too long. The incident happened near the market. His income grew last year. The weather is increasingly hot. The industrial area is outside the city. The infection is in his leg. Please inform me when the order arrives.",
+     "targets": [
+      {
+       "w": "impose",
+       "ar": "يفرض",
+       "alt": {
+        "w": "force",
+        "ar": "يفرض",
+        "s": "The city will force a new tax on cars."
+       }
+      },
+      {
+       "w": "impress",
+       "ar": "يبهر",
+       "alt": {
+        "w": "attract",
+        "ar": "يجذب",
+        "s": "I want to attract the manager in the interview."
+       }
+      },
+      {
+       "w": "impressed",
+       "ar": "معجب",
+       "alt": {
+        "w": "surprised",
+        "ar": "مبهر",
+        "s": "She was surprised by the new school."
+       }
+      },
+      {
+       "w": "inch",
+       "ar": "بوصة",
+       "alt": {
+        "w": "centimetre",
+        "ar": "سنتيمتر",
+        "s": "The shelf is one centimetre too long."
+       }
+      },
+      {
+       "w": "incident",
+       "ar": "حادثة",
+       "alt": {
+        "w": "accident",
+        "ar": "حادثة",
+        "s": "The accident happened near the market."
+       }
+      },
+      {
+       "w": "income",
+       "ar": "دخل",
+       "alt": {
+        "w": "salary",
+        "ar": "مرتب",
+        "s": "His salary grew last year."
+       }
+      },
+      {
+       "w": "increasingly",
+       "ar": "أكتر وأكتر",
+       "alt": {
+        "w": "always",
+        "ar": "دايماً",
+        "s": "The weather is always hot."
+       }
+      },
+      {
+       "w": "industrial",
+       "ar": "صناعي",
+       "alt": {
+        "w": "factory",
+        "ar": "مصنع",
+        "s": "The factory area is outside the city."
+       }
+      },
+      {
+       "w": "infection",
+       "ar": "عدوى",
+       "alt": {
+        "w": "disease",
+        "ar": "مرض",
+        "s": "The disease is in his leg."
+       }
+      },
+      {
+       "w": "inform",
+       "ar": "يخبر",
+       "alt": {
+        "w": "tell",
+        "ar": "يقول",
+        "s": "Please tell me when the order arrives."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d10p3",
+     "title": "خطة ورأي",
+     "topic": "",
+     "text": "My initial answer was wrong. Initially, the plan looked simple. This is a good initiative for the school. The inner room has no window. I sent an inquiry about the course. Her book gives real insight into the market. I insist that you take a rest. Good teachers inspire their students. They will install the new machine on Monday. This is one instance of a bigger problem.",
+     "targets": [
+      {
+       "w": "initial",
+       "ar": "أولي",
+       "alt": {
+        "w": "first",
+        "ar": "أول",
+        "s": "My first answer was wrong."
+       }
+      },
+      {
+       "w": "initially",
+       "ar": "في البداية",
+       "alt": {
+        "w": "firstly",
+        "ar": "في الأول",
+        "s": "Firstly, the plan looked simple."
+       }
+      },
+      {
+       "w": "initiative",
+       "ar": "مبادرة",
+       "alt": {
+        "w": "plan",
+        "ar": "خطة",
+        "s": "This is a good plan for the school."
+       }
+      },
+      {
+       "w": "inner",
+       "ar": "داخلي",
+       "alt": {
+        "w": "inside",
+        "ar": "داخلي",
+        "s": "The inside room has no window."
+       }
+      },
+      {
+       "w": "inquiry",
+       "ar": "استفسار",
+       "alt": {
+        "w": "question",
+        "ar": "سؤال",
+        "s": "I sent a question about the course."
+       }
+      },
+      {
+       "w": "insight",
+       "ar": "فكرة عميقة",
+       "alt": {
+        "w": "understanding",
+        "ar": "فهم",
+        "s": "Her book gives real understanding into the market."
+       }
+      },
+      {
+       "w": "insist",
+       "ar": "يصر",
+       "alt": {
+        "w": "demand",
+        "ar": "يطالب",
+        "s": "I demand that you take a rest."
+       }
+      },
+      {
+       "w": "inspire",
+       "ar": "يلهم",
+       "alt": {
+        "w": "encourage",
+        "ar": "يشجع",
+        "s": "Good teachers encourage their students."
+       }
+      },
+      {
+       "w": "install",
+       "ar": "يثبت",
+       "alt": {
+        "w": "put",
+        "ar": "يحط",
+        "s": "They will put the new machine on Monday."
+       }
+      },
+      {
+       "w": "instance",
+       "ar": "مثال",
+       "alt": {
+        "w": "example",
+        "ar": "مثال",
+        "s": "This is one example of a bigger problem."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "label": "يوم 11",
+   "note": "B2: مؤسسة وعدالة ودوري",
+   "passages": [
+    {
+     "id": "b2d11p1",
+     "title": "مؤسسة وتأمين",
+     "topic": "",
+     "text": "He teaches at a language institute. The bank is an old institution. The car insurance costs more this year. The money was intended for the school. There was intense heat last week. The internal door is always locked. Can you interpret this sentence for me? Please do not interrupt the speaker. The investigation took three weeks. This shop is a good investment.",
+     "targets": [
+      {
+       "w": "institute",
+       "ar": "معهد",
+       "alt": {
+        "w": "college",
+        "ar": "كلية",
+        "s": "He teaches at a language college."
+       }
+      },
+      {
+       "w": "institution",
+       "ar": "مؤسسة",
+       "alt": {
+        "w": "organization",
+        "ar": "منظمة",
+        "s": "The bank is an old organization."
+       }
+      },
+      {
+       "w": "insurance",
+       "ar": "تأمين",
+       "alt": {
+        "w": "cover",
+        "ar": "تغطية",
+        "s": "The car cover costs more this year."
+       }
+      },
+      {
+       "w": "intended",
+       "ar": "منوي",
+       "alt": {
+        "w": "planned",
+        "ar": "مخطط",
+        "s": "The money was planned for the school."
+       }
+      },
+      {
+       "w": "intense",
+       "ar": "شديد",
+       "alt": {
+        "w": "strong",
+        "ar": "قوي",
+        "s": "There was strong heat last week."
+       }
+      },
+      {
+       "w": "internal",
+       "ar": "داخلي",
+       "alt": {
+        "w": "inside",
+        "ar": "داخلي",
+        "s": "The inside door is always locked."
+       }
+      },
+      {
+       "w": "interpret",
+       "ar": "يفسر",
+       "alt": {
+        "w": "explain",
+        "ar": "يشرح",
+        "s": "Can you explain this sentence for me?"
+       }
+      },
+      {
+       "w": "interrupt",
+       "ar": "يقاطع",
+       "alt": {
+        "w": "stop",
+        "ar": "يوقف",
+        "s": "Please do not stop the speaker."
+       }
+      },
+      {
+       "w": "investigation",
+       "ar": "تحقيق",
+       "alt": {
+        "w": "search",
+        "ar": "بحث",
+        "s": "The search took three weeks."
+       }
+      },
+      {
+       "w": "investment",
+       "ar": "استثمار",
+       "alt": {
+        "w": "deal",
+        "ar": "صفقة",
+        "s": "This shop is a good deal."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d11p2",
+     "title": "حكم ودوري",
+     "topic": "",
+     "text": "The children jumped with joy. I trust her judgement. He is a junior member of the team. The family asked for justice. Nothing can justify this delay. The farm needs more labour in summer. The landscape here is beautiful. The work is largely finished. They will launch the new phone in May. The team needs strong leadership.",
+     "targets": [
+      {
+       "w": "joy",
+       "ar": "مرح",
+       "alt": {
+        "w": "delight",
+        "ar": "فرحة",
+        "s": "The children jumped with delight."
+       }
+      },
+      {
+       "w": "judgement",
+       "ar": "حكم",
+       "alt": {
+        "w": "opinion",
+        "ar": "رأي",
+        "s": "I trust her opinion."
+       }
+      },
+      {
+       "w": "junior",
+       "ar": "مبتدئ",
+       "alt": {
+        "w": "young",
+        "ar": "صغير",
+        "s": "He is a young member of the team."
+       }
+      },
+      {
+       "w": "justice",
+       "ar": "عدالة",
+       "alt": {
+        "w": "rights",
+        "ar": "حقوق",
+        "s": "The family asked for rights."
+       }
+      },
+      {
+       "w": "justify",
+       "ar": "يبرر",
+       "alt": {
+        "w": "explain",
+        "ar": "يشرح",
+        "s": "Nothing can explain this delay."
+       }
+      },
+      {
+       "w": "labour",
+       "ar": "عمالة",
+       "alt": {
+        "w": "workers",
+        "ar": "عمال",
+        "s": "The farm needs more workers in summer."
+       }
+      },
+      {
+       "w": "landscape",
+       "ar": "منظر طبيعي",
+       "alt": {
+        "w": "view",
+        "ar": "منظر",
+        "s": "The view here is beautiful."
+       }
+      },
+      {
+       "w": "largely",
+       "ar": "بشكل كبير",
+       "alt": {
+        "w": "mostly",
+        "ar": "أغلبه",
+        "s": "The work is mostly finished."
+       }
+      },
+      {
+       "w": "launch",
+       "ar": "يطلق",
+       "alt": {
+        "w": "start",
+        "ar": "يبدأ",
+        "s": "They will start the new phone in May."
+       }
+      },
+      {
+       "w": "leadership",
+       "ar": "قيادة",
+       "alt": {
+        "w": "control",
+        "ar": "سيطرة",
+        "s": "The team needs strong control."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d11p3",
+     "title": "دوري ورخصة",
+     "topic": "",
+     "text": "Our team is top of the league. He is tall and lean. You need a licence to drive a taxi. The seats are limited, so book early. The market is lively on Fridays. The truck carried a heavy load. She took a loan to open the shop. That is a logical answer. We need a long-term plan for the farm. This button is loose.",
+     "targets": [
+      {
+       "w": "league",
+       "ar": "دوري",
+       "alt": {
+        "w": "competition",
+        "ar": "منافسة",
+        "s": "Our team is top of the competition."
+       }
+      },
+      {
+       "w": "lean",
+       "ar": "نحيف",
+       "alt": {
+        "w": "thin",
+        "ar": "نحيف",
+        "s": "He is tall and thin."
+       }
+      },
+      {
+       "w": "licence",
+       "ar": "رخصة",
+       "alt": {
+        "w": "permit",
+        "ar": "تصريح",
+        "s": "You need a permit to drive a taxi."
+       }
+      },
+      {
+       "w": "limited",
+       "ar": "محدود",
+       "alt": {
+        "w": "few",
+        "ar": "قليل",
+        "s": "The seats are few, so book early."
+       }
+      },
+      {
+       "w": "lively",
+       "ar": "حيوي",
+       "alt": {
+        "w": "busy",
+        "ar": "مشغول",
+        "s": "The market is busy on Fridays."
+       }
+      },
+      {
+       "w": "load",
+       "ar": "حمل",
+       "alt": {
+        "w": "weight",
+        "ar": "وزن",
+        "s": "The truck carried a heavy weight."
+       }
+      },
+      {
+       "w": "loan",
+       "ar": "قرض",
+       "alt": {
+        "w": "debt",
+        "ar": "دين",
+        "s": "She took a debt to open the shop."
+       }
+      },
+      {
+       "w": "logical",
+       "ar": "منطقي",
+       "alt": {
+        "w": "sensible",
+        "ar": "منطقي",
+        "s": "That is a sensible answer."
+       }
+      },
+      {
+       "w": "long-term",
+       "ar": "طويل المدى",
+       "alt": {
+        "w": "lasting",
+        "ar": "دائم",
+        "s": "We need a lasting plan for the farm."
+       }
+      },
+      {
+       "w": "loose",
+       "ar": "مرتخي",
+       "alt": {
+        "w": "free",
+        "ar": "فاضي",
+        "s": "This button is free."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "label": "يوم 12",
+   "note": "B2: جسم وقياس ومزج",
+   "passages": [
+    {
+     "id": "b2d12p1",
+     "title": "أرض وعمل",
+     "topic": "",
+     "text": "The lord owned all the land here. Please lower the price a little. Smoking is bad for the lung. It is hard to maintain this old house. The majority of students passed. A mass of people waited outside. The new bridge is massive. It takes years to master a language. They wore matching shirts. The maximum speed here is sixty.",
+     "targets": [
+      {
+       "w": "lord",
+       "ar": "سيد",
+       "alt": {
+        "w": "owner",
+        "ar": "مالك",
+        "s": "The owner owned all the land here."
+       }
+      },
+      {
+       "w": "lower",
+       "ar": "يقلل",
+       "alt": {
+        "w": "reduce",
+        "ar": "يقلل",
+        "s": "Please reduce the price a little."
+       }
+      },
+      {
+       "w": "lung",
+       "ar": "رئة",
+       "alt": {
+        "w": "chest",
+        "ar": "صدر",
+        "s": "Smoking is bad for the chest."
+       }
+      },
+      {
+       "w": "maintain",
+       "ar": "يحافظ على",
+       "alt": {
+        "w": "keep",
+        "ar": "يحافظ",
+        "s": "It is hard to keep this old house."
+       }
+      },
+      {
+       "w": "majority",
+       "ar": "الأغلبية",
+       "alt": {
+        "w": "most",
+        "ar": "أغلب",
+        "s": "The most of students passed."
+       }
+      },
+      {
+       "w": "mass",
+       "ar": "كتلة",
+       "alt": {
+        "w": "crowd",
+        "ar": "حشد",
+        "s": "A crowd of people waited outside."
+       }
+      },
+      {
+       "w": "massive",
+       "ar": "ضخم",
+       "alt": {
+        "w": "huge",
+        "ar": "ضخم",
+        "s": "The new bridge is huge."
+       }
+      },
+      {
+       "w": "master",
+       "ar": "يتقن",
+       "alt": {
+        "w": "learn",
+        "ar": "يتعلم",
+        "s": "It takes years to learn a language."
+       }
+      },
+      {
+       "w": "matching",
+       "ar": "مطابق",
+       "alt": {
+        "w": "similar",
+        "ar": "متشابه",
+        "s": "They wore similar shirts."
+       }
+      },
+      {
+       "w": "maximum",
+       "ar": "أقصى",
+       "alt": {
+        "w": "top",
+        "ar": "أعلى",
+        "s": "The top speed here is sixty."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d12p2",
+     "title": "قياس وجيش",
+     "topic": "",
+     "text": "The bus is the cheapest means of travel. Take the measurement of the window. The ice will melt in the sun. The military built a new road. This water is full of mineral salts. The minimum age is eighteen. The minister visited the school. It was a minor problem. Only a minority of people agreed. Their mission is to save water.",
+     "targets": [
+      {
+       "w": "means",
+       "ar": "وسيلة",
+       "alt": {
+        "w": "way",
+        "ar": "طريقة",
+        "s": "The bus is the cheapest way of travel."
+       }
+      },
+      {
+       "w": "measurement",
+       "ar": "قياس",
+       "alt": {
+        "w": "size",
+        "ar": "مقاس",
+        "s": "Take the size of the window."
+       }
+      },
+      {
+       "w": "melt",
+       "ar": "يذوب",
+       "alt": {
+        "w": "disappear",
+        "ar": "يختفي",
+        "s": "The ice will disappear in the sun."
+       }
+      },
+      {
+       "w": "military",
+       "ar": "جيش",
+       "alt": {
+        "w": "army",
+        "ar": "جيش",
+        "s": "The army built a new road."
+       }
+      },
+      {
+       "w": "mineral",
+       "ar": "معدن",
+       "alt": {
+        "w": "metal",
+        "ar": "معدن",
+        "s": "This water is full of metal salts."
+       }
+      },
+      {
+       "w": "minimum",
+       "ar": "أقل حد",
+       "alt": {
+        "w": "lowest",
+        "ar": "أقل",
+        "s": "The lowest age is eighteen."
+       }
+      },
+      {
+       "w": "minister",
+       "ar": "وزير",
+       "alt": {
+        "w": "official",
+        "ar": "مسؤول",
+        "s": "The official visited the school."
+       }
+      },
+      {
+       "w": "minor",
+       "ar": "صغير",
+       "alt": {
+        "w": "small",
+        "ar": "صغير",
+        "s": "It was a small problem."
+       }
+      },
+      {
+       "w": "minority",
+       "ar": "أقلية",
+       "alt": {
+        "w": "few",
+        "ar": "قليل",
+        "s": "Only a few of people agreed."
+       }
+      },
+      {
+       "w": "mission",
+       "ar": "مهمة",
+       "alt": {
+        "w": "task",
+        "ar": "مهمة",
+        "s": "Their task is to save water."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d12p3",
+     "title": "مزج وغموض",
+     "topic": "",
+     "text": "The class is mixed in age. We must modify the plan a little. The doctor will monitor his heart. It is a moral question, not a legal one. The motor of the fan is broken. They will mount the new sign today. The word has multiple meanings. Multiply the number by two. A mysterious man called the office. Her desk is always neat.",
+     "targets": [
+      {
+       "w": "mixed",
+       "ar": "مختلط",
+       "alt": {
+        "w": "different",
+        "ar": "مختلف",
+        "s": "The class is different in age."
+       }
+      },
+      {
+       "w": "modify",
+       "ar": "يعدل",
+       "alt": {
+        "w": "change",
+        "ar": "يغير",
+        "s": "We must change the plan a little."
+       }
+      },
+      {
+       "w": "monitor",
+       "ar": "يراقب",
+       "alt": {
+        "w": "watch",
+        "ar": "يراقب",
+        "s": "The doctor will watch his heart."
+       }
+      },
+      {
+       "w": "moral",
+       "ar": "أخلاقي",
+       "alt": {
+        "w": "ethical",
+        "ar": "أخلاقي",
+        "s": "It is an ethical question, not a legal one."
+       }
+      },
+      {
+       "w": "motor",
+       "ar": "محرك",
+       "alt": {
+        "w": "engine",
+        "ar": "محرك",
+        "s": "The engine of the fan is broken."
+       }
+      },
+      {
+       "w": "mount",
+       "ar": "يثبت",
+       "alt": {
+        "w": "put",
+        "ar": "يحط",
+        "s": "They will put the new sign today."
+       }
+      },
+      {
+       "w": "multiple",
+       "ar": "عديد",
+       "alt": {
+        "w": "many",
+        "ar": "كتير",
+        "s": "The word has many meanings."
+       }
+      },
+      {
+       "w": "multiply",
+       "ar": "يضاعف",
+       "alt": {
+        "w": "increase",
+        "ar": "يزود",
+        "s": "Increase the number by two."
+       }
+      },
+      {
+       "w": "mysterious",
+       "ar": "غامض",
+       "alt": {
+        "w": "strange",
+        "ar": "غريب",
+        "s": "A strange man called the office."
+       }
+      },
+      {
+       "w": "neat",
+       "ar": "مرتب",
+       "alt": {
+        "w": "tidy",
+        "ar": "مرتب",
+        "s": "Her desk is always tidy."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "label": "يوم 13",
+   "note": "B2: واجب وجريمة ونتيجة",
+   "passages": [
+    {
+     "id": "b2d13p1",
+     "title": "عصب وواجب",
+     "topic": "",
+     "text": "The nerve in my arm hurts. It was raining; nevertheless, we walked. The traffic was a nightmare. I have no notion of the price. Numerous people came to the opening. Drivers must obey the rules. Our objective is to finish this week. It is an obligation, not a choice. His observation about the market was right. The teacher will observe the class.",
+     "targets": [
+      {
+       "w": "nerve",
+       "ar": "عصب",
+       "alt": {
+        "w": "bone",
+        "ar": "عظمة",
+        "s": "The bone in my arm hurts."
+       }
+      },
+      {
+       "w": "nevertheless",
+       "ar": "ومع كده",
+       "alt": {
+        "w": "still",
+        "ar": "برضه",
+        "s": "It was raining; still, we walked."
+       }
+      },
+      {
+       "w": "nightmare",
+       "ar": "كابوس",
+       "alt": {
+        "w": "disaster",
+        "ar": "كارثة",
+        "s": "The traffic was a disaster."
+       }
+      },
+      {
+       "w": "notion",
+       "ar": "تصور",
+       "alt": {
+        "w": "idea",
+        "ar": "فكرة",
+        "s": "I have no idea of the price."
+       }
+      },
+      {
+       "w": "numerous",
+       "ar": "عديد",
+       "alt": {
+        "w": "many",
+        "ar": "كتير",
+        "s": "Many people came to the opening."
+       }
+      },
+      {
+       "w": "obey",
+       "ar": "يطيع",
+       "alt": {
+        "w": "follow",
+        "ar": "يتبع",
+        "s": "Drivers must follow the rules."
+       }
+      },
+      {
+       "w": "objective",
+       "ar": "هدف",
+       "alt": {
+        "w": "goal",
+        "ar": "هدف",
+        "s": "Our goal is to finish this week."
+       }
+      },
+      {
+       "w": "obligation",
+       "ar": "التزام",
+       "alt": {
+        "w": "duty",
+        "ar": "واجب",
+        "s": "It is a duty, not a choice."
+       }
+      },
+      {
+       "w": "observation",
+       "ar": "ملاحظة",
+       "alt": {
+        "w": "note",
+        "ar": "ملاحظة",
+        "s": "His note about the market was right."
+       }
+      },
+      {
+       "w": "observe",
+       "ar": "يراقب",
+       "alt": {
+        "w": "watch",
+        "ar": "يراقب",
+        "s": "The teacher will watch the class."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d13p2",
+     "title": "حصول وجريمة",
+     "topic": "",
+     "text": "You must obtain a permit first. We occasionally eat outside. It is an offence to park here. I did not mean to offend you. His words were offensive to the family. The opening of the shop is on Friday. Two machines operate day and night. My opponent played very well. Many people oppose the new road. The workers are opposed to the plan.",
+     "targets": [
+      {
+       "w": "obtain",
+       "ar": "يحصل على",
+       "alt": {
+        "w": "get",
+        "ar": "ياخد",
+        "s": "You must get a permit first."
+       }
+      },
+      {
+       "w": "occasionally",
+       "ar": "أحياناً",
+       "alt": {
+        "w": "sometimes",
+        "ar": "أحياناً",
+        "s": "We sometimes eat outside."
+       }
+      },
+      {
+       "w": "offence",
+       "ar": "جريمة",
+       "alt": {
+        "w": "crime",
+        "ar": "جريمة",
+        "s": "It is a crime to park here."
+       }
+      },
+      {
+       "w": "offend",
+       "ar": "يسيء",
+       "alt": {
+        "w": "hurt",
+        "ar": "يأذي",
+        "s": "I did not mean to hurt you."
+       }
+      },
+      {
+       "w": "offensive",
+       "ar": "جارح",
+       "alt": {
+        "w": "rude",
+        "ar": "وقح",
+        "s": "His words were rude to the family."
+       }
+      },
+      {
+       "w": "opening",
+       "ar": "افتتاح",
+       "alt": {
+        "w": "start",
+        "ar": "بداية",
+        "s": "The start of the shop is on Friday."
+       }
+      },
+      {
+       "w": "operate",
+       "ar": "تشتغل",
+       "alt": {
+        "w": "work",
+        "ar": "يشتغل",
+        "s": "Two machines work day and night."
+       }
+      },
+      {
+       "w": "opponent",
+       "ar": "منافس",
+       "alt": {
+        "w": "rival",
+        "ar": "منافس",
+        "s": "My rival played very well."
+       }
+      },
+      {
+       "w": "oppose",
+       "ar": "يعارض",
+       "alt": {
+        "w": "refuse",
+        "ar": "يرفض",
+        "s": "Many people refuse the new road."
+       }
+      },
+      {
+       "w": "opposed",
+       "ar": "ضد",
+       "alt": {
+        "w": "angry",
+        "ar": "غضبان",
+        "s": "The workers are angry to the plan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d13p3",
+     "title": "مصدر ونتيجة",
+     "topic": "",
+     "text": "The opposition asked for a vote. The heart is an important organ. The origin of the word is Greek. Write it down; otherwise you will forget. The outcome of the meeting was good. The outer wall needs paint. He gave me an outline of the plan. The overall result is positive. I owe him fifty pounds. He walked at a slow pace.",
+     "targets": [
+      {
+       "w": "opposition",
+       "ar": "المعارضة",
+       "alt": {
+        "w": "enemies",
+        "ar": "أعداء",
+        "s": "The enemies asked for a vote."
+       }
+      },
+      {
+       "w": "organ",
+       "ar": "جهاز",
+       "alt": {
+        "w": "part",
+        "ar": "جزء",
+        "s": "The heart is an important part."
+       }
+      },
+      {
+       "w": "origin",
+       "ar": "أصل",
+       "alt": {
+        "w": "start",
+        "ar": "بداية",
+        "s": "The start of the word is Greek."
+       }
+      },
+      {
+       "w": "otherwise",
+       "ar": "وإلا",
+       "alt": {
+        "w": "or",
+        "ar": "أو",
+        "s": "Write it down; or you will forget."
+       }
+      },
+      {
+       "w": "outcome",
+       "ar": "نتيجة",
+       "alt": {
+        "w": "result",
+        "ar": "نتيجة",
+        "s": "The result of the meeting was good."
+       }
+      },
+      {
+       "w": "outer",
+       "ar": "خارجي",
+       "alt": {
+        "w": "outside",
+        "ar": "خارجي",
+        "s": "The outside wall needs paint."
+       }
+      },
+      {
+       "w": "outline",
+       "ar": "خطوط عريضة",
+       "alt": {
+        "w": "summary",
+        "ar": "ملخص",
+        "s": "He gave me a summary of the plan."
+       }
+      },
+      {
+       "w": "overall",
+       "ar": "بشكل عام",
+       "alt": {
+        "w": "general",
+        "ar": "عام",
+        "s": "The general result is positive."
+       }
+      },
+      {
+       "w": "owe",
+       "ar": "مديون بـ",
+       "alt": {
+        "w": "pay",
+        "ar": "يدفع",
+        "s": "I pay him fifty pounds."
+       }
+      },
+      {
+       "w": "pace",
+       "ar": "خطوة",
+       "alt": {
+        "w": "speed",
+        "ar": "سرعة",
+        "s": "He walked at a slow speed."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "label": "يوم 14",
+   "note": "B2: لجنة وظاهرة ومدح",
+   "passages": [
+    {
+     "id": "b2d14p1",
+     "title": "لجنة وبرلمان",
+     "topic": "",
+     "text": "A panel of three teachers read the work. The parliament will vote tomorrow. Every participant received a paper. The plan is partly ready. There is a narrow passage behind the shop. My father receives a small pension. She found a permanent job. You need a permit to build here. From my perspective, the plan is fair. The first phase of the work is done.",
+     "targets": [
+      {
+       "w": "panel",
+       "ar": "لجنة",
+       "alt": {
+        "w": "group",
+        "ar": "مجموعة",
+        "s": "A group of three teachers read the work."
+       }
+      },
+      {
+       "w": "parliament",
+       "ar": "البرلمان",
+       "alt": {
+        "w": "council",
+        "ar": "مجلس",
+        "s": "The council will vote tomorrow."
+       }
+      },
+      {
+       "w": "participant",
+       "ar": "مشارك",
+       "alt": {
+        "w": "member",
+        "ar": "عضو",
+        "s": "Every member received a paper."
+       }
+      },
+      {
+       "w": "partly",
+       "ar": "جزئياً",
+       "alt": {
+        "w": "almost",
+        "ar": "تقريباً",
+        "s": "The plan is almost ready."
+       }
+      },
+      {
+       "w": "passage",
+       "ar": "ممر",
+       "alt": {
+        "w": "way",
+        "ar": "ممر",
+        "s": "There is a narrow way behind the shop."
+       }
+      },
+      {
+       "w": "pension",
+       "ar": "معاش",
+       "alt": {
+        "w": "salary",
+        "ar": "مرتب",
+        "s": "My father receives a small salary."
+       }
+      },
+      {
+       "w": "permanent",
+       "ar": "دائم",
+       "alt": {
+        "w": "lasting",
+        "ar": "دائم",
+        "s": "She found a lasting job."
+       }
+      },
+      {
+       "w": "permit",
+       "ar": "تصريح",
+       "alt": {
+        "w": "licence",
+        "ar": "رخصة",
+        "s": "You need a licence to build here."
+       }
+      },
+      {
+       "w": "perspective",
+       "ar": "وجهة نظر",
+       "alt": {
+        "w": "view",
+        "ar": "رأي",
+        "s": "From my view, the plan is fair."
+       }
+      },
+      {
+       "w": "phase",
+       "ar": "مرحلة",
+       "alt": {
+        "w": "stage",
+        "ar": "مرحلة",
+        "s": "The first stage of the work is done."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d14p2",
+     "title": "ظاهرة وفلسفة",
+     "topic": "",
+     "text": "This weather is a strange phenomenon. His philosophy of work is simple. There is a pile of books on the floor. The players ran onto the pitch. The answer is plain and simple. She pointed at the map. The popularity of the app grew fast. This question can pose a real problem. They possess two small farms. She has great potential as a writer.",
+     "targets": [
+      {
+       "w": "phenomenon",
+       "ar": "ظاهرة",
+       "alt": {
+        "w": "event",
+        "ar": "حدث",
+        "s": "This weather is a strange event."
+       }
+      },
+      {
+       "w": "philosophy",
+       "ar": "فلسفة",
+       "alt": {
+        "w": "idea",
+        "ar": "فكرة",
+        "s": "His idea of work is simple."
+       }
+      },
+      {
+       "w": "pile",
+       "ar": "كومة",
+       "alt": {
+        "w": "group",
+        "ar": "مجموعة",
+        "s": "There is a group of books on the floor."
+       }
+      },
+      {
+       "w": "pitch",
+       "ar": "ملعب",
+       "alt": {
+        "w": "field",
+        "ar": "ملعب",
+        "s": "The players ran onto the field."
+       }
+      },
+      {
+       "w": "plain",
+       "ar": "واضح",
+       "alt": {
+        "w": "clear",
+        "ar": "واضح",
+        "s": "The answer is clear and simple."
+       }
+      },
+      {
+       "w": "pointed",
+       "ar": "أشار",
+       "alt": {
+        "w": "looked",
+        "ar": "بص",
+        "s": "She looked at the map."
+       }
+      },
+      {
+       "w": "popularity",
+       "ar": "شعبية",
+       "alt": {
+        "w": "fame",
+        "ar": "شعبية",
+        "s": "The fame of the app grew fast."
+       }
+      },
+      {
+       "w": "pose",
+       "ar": "يطرح",
+       "alt": {
+        "w": "create",
+        "ar": "يخلق",
+        "s": "This question can create a real problem."
+       }
+      },
+      {
+       "w": "possess",
+       "ar": "يمتلك",
+       "alt": {
+        "w": "own",
+        "ar": "يملك",
+        "s": "They own two small farms."
+       }
+      },
+      {
+       "w": "potential",
+       "ar": "إمكانية",
+       "alt": {
+        "w": "promise",
+        "ar": "وعد",
+        "s": "She has great promise as a writer."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d14p3",
+     "title": "مدح وحمل",
+     "topic": "",
+     "text": "The teacher gave him praise for his work. My sister is pregnant and very happy. The preparation for the exam took a week. Your presence at the meeting is important. We must preserve the old buildings. The prime minister visited the city. Honesty is a principle, not a habit. Safety is our first priority. Everyone needs some privacy. The procedure for a loan is simple.",
+     "targets": [
+      {
+       "w": "praise",
+       "ar": "مدح",
+       "alt": {
+        "w": "thanks",
+        "ar": "شكر",
+        "s": "The teacher gave him thanks for his work."
+       }
+      },
+      {
+       "w": "pregnant",
+       "ar": "حامل",
+       "alt": {
+        "w": "expecting",
+        "ar": "حامل",
+        "s": "My sister is expecting and very happy."
+       }
+      },
+      {
+       "w": "preparation",
+       "ar": "تحضير",
+       "alt": {
+        "w": "planning",
+        "ar": "تخطيط",
+        "s": "The planning for the exam took a week."
+       }
+      },
+      {
+       "w": "presence",
+       "ar": "حضور",
+       "alt": {
+        "w": "attendance",
+        "ar": "حضور",
+        "s": "Your attendance at the meeting is important."
+       }
+      },
+      {
+       "w": "preserve",
+       "ar": "يحافظ على",
+       "alt": {
+        "w": "protect",
+        "ar": "يحمي",
+        "s": "We must protect the old buildings."
+       }
+      },
+      {
+       "w": "prime",
+       "ar": "رئيس الوزراء",
+       "alt": {
+        "w": "first",
+        "ar": "أول",
+        "s": "The first minister visited the city."
+       }
+      },
+      {
+       "w": "principle",
+       "ar": "مبدأ",
+       "alt": {
+        "w": "rule",
+        "ar": "قاعدة",
+        "s": "Honesty is a rule, not a habit."
+       }
+      },
+      {
+       "w": "priority",
+       "ar": "أولوية",
+       "alt": {
+        "w": "need",
+        "ar": "حاجة",
+        "s": "Safety is our first need."
+       }
+      },
+      {
+       "w": "privacy",
+       "ar": "خصوصية",
+       "alt": {
+        "w": "quiet",
+        "ar": "هدوء",
+        "s": "Everyone needs some quiet."
+       }
+      },
+      {
+       "w": "procedure",
+       "ar": "إجراءات",
+       "alt": {
+        "w": "process",
+        "ar": "عملية",
+        "s": "The process for a loan is simple."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "label": "يوم 15",
+   "note": "B2: دليل وشراء وتنظيم",
+   "passages": [
+    {
+     "id": "b2d15p1",
+     "title": "دليل واقتراح",
+     "topic": "",
+     "text": "I need proof that you paid. The proposal was accepted by the manager. I propose a short meeting tomorrow. The prospect of a new job excited him. The wall gives protection from the wind. The psychologist spoke to the children. She studies psychology at university. The publication of the book is next month. Every pupil received a new book. Keep the receipt for your purchase.",
+     "targets": [
+      {
+       "w": "proof",
+       "ar": "دليل",
+       "alt": {
+        "w": "evidence",
+        "ar": "دليل",
+        "s": "I need evidence that you paid."
+       }
+      },
+      {
+       "w": "proposal",
+       "ar": "اقتراح",
+       "alt": {
+        "w": "plan",
+        "ar": "خطة",
+        "s": "The plan was accepted by the manager."
+       }
+      },
+      {
+       "w": "propose",
+       "ar": "يقترح",
+       "alt": {
+        "w": "suggest",
+        "ar": "يقترح",
+        "s": "I suggest a short meeting tomorrow."
+       }
+      },
+      {
+       "w": "prospect",
+       "ar": "فرصة محتملة",
+       "alt": {
+        "w": "chance",
+        "ar": "فرصة",
+        "s": "The chance of a new job excited him."
+       }
+      },
+      {
+       "w": "protection",
+       "ar": "حماية",
+       "alt": {
+        "w": "safety",
+        "ar": "أمان",
+        "s": "The wall gives safety from the wind."
+       }
+      },
+      {
+       "w": "psychologist",
+       "ar": "عالم نفسي",
+       "alt": {
+        "w": "doctor",
+        "ar": "دكتور",
+        "s": "The doctor spoke to the children."
+       }
+      },
+      {
+       "w": "psychology",
+       "ar": "علم النفس",
+       "alt": {
+        "w": "science",
+        "ar": "علم",
+        "s": "She studies science at university."
+       }
+      },
+      {
+       "w": "publication",
+       "ar": "نشر",
+       "alt": {
+        "w": "printing",
+        "ar": "طباعة",
+        "s": "The printing of the book is next month."
+       }
+      },
+      {
+       "w": "pupil",
+       "ar": "تلميذ",
+       "alt": {
+        "w": "student",
+        "ar": "طالب",
+        "s": "Every student received a new book."
+       }
+      },
+      {
+       "w": "purchase",
+       "ar": "عملية شراء",
+       "alt": {
+        "w": "order",
+        "ar": "طلب",
+        "s": "Keep the receipt for your order."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d15p2",
+     "title": "شراء وسرعة",
+     "topic": "",
+     "text": "This is pure water, not from the tap. He wants to pursue a career in design. The school is high in the national rank. There was a rapid change in the market. Prices are rising rapidly. The factory buys raw materials from the farm. We need a realistic plan, not a dream. The price is reasonable for this quality. I cannot recall his name. He will recover in two weeks.",
+     "targets": [
+      {
+       "w": "pure",
+       "ar": "نقي",
+       "alt": {
+        "w": "clean",
+        "ar": "نضيف",
+        "s": "This is clean water, not from the tap."
+       }
+      },
+      {
+       "w": "pursue",
+       "ar": "يسعى إلى",
+       "alt": {
+        "w": "follow",
+        "ar": "يتبع",
+        "s": "He wants to follow a career in design."
+       }
+      },
+      {
+       "w": "rank",
+       "ar": "ترتيب",
+       "alt": {
+        "w": "level",
+        "ar": "مستوى",
+        "s": "The school is high in the national level."
+       }
+      },
+      {
+       "w": "rapid",
+       "ar": "سريع",
+       "alt": {
+        "w": "fast",
+        "ar": "سريع",
+        "s": "There was a fast change in the market."
+       }
+      },
+      {
+       "w": "rapidly",
+       "ar": "بسرعة",
+       "alt": {
+        "w": "quickly",
+        "ar": "بسرعة",
+        "s": "Prices are rising quickly."
+       }
+      },
+      {
+       "w": "raw",
+       "ar": "خام",
+       "alt": {
+        "w": "natural",
+        "ar": "طبيعي",
+        "s": "The factory buys natural materials from the farm."
+       }
+      },
+      {
+       "w": "realistic",
+       "ar": "واقعي",
+       "alt": {
+        "w": "practical",
+        "ar": "عملي",
+        "s": "We need a practical plan, not a dream."
+       }
+      },
+      {
+       "w": "reasonable",
+       "ar": "معقول",
+       "alt": {
+        "w": "fair",
+        "ar": "منصف",
+        "s": "The price is fair for this quality."
+       }
+      },
+      {
+       "w": "recall",
+       "ar": "يتذكر",
+       "alt": {
+        "w": "remember",
+        "ar": "يتذكر",
+        "s": "I cannot remember his name."
+       }
+      },
+      {
+       "w": "recover",
+       "ar": "يتعافى",
+       "alt": {
+        "w": "improve",
+        "ar": "يتحسن",
+        "s": "He will improve in two weeks."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d15p3",
+     "title": "تخفيض وتنظيم",
+     "topic": "",
+     "text": "The shop gave a small reduction. I regard her as a friend. The regional office is in Alexandria. Please register your name at the desk. I regret my answer at the meeting. The new regulation starts in June. The flat is relatively cheap. Please send only relevant papers. It was a relief to hear the news. You can rely on this old car.",
+     "targets": [
+      {
+       "w": "reduction",
+       "ar": "تخفيض",
+       "alt": {
+        "w": "discount",
+        "ar": "خصم",
+        "s": "The shop gave a small discount."
+       }
+      },
+      {
+       "w": "regard",
+       "ar": "يعتبر",
+       "alt": {
+        "w": "consider",
+        "ar": "يعتبر",
+        "s": "I consider her as a friend."
+       }
+      },
+      {
+       "w": "regional",
+       "ar": "إقليمي",
+       "alt": {
+        "w": "local",
+        "ar": "محلي",
+        "s": "The local office is in Alexandria."
+       }
+      },
+      {
+       "w": "register",
+       "ar": "يسجل",
+       "alt": {
+        "w": "record",
+        "ar": "يسجل",
+        "s": "Please record your name at the desk."
+       }
+      },
+      {
+       "w": "regret",
+       "ar": "يندم",
+       "alt": {
+        "w": "hate",
+        "ar": "يكره",
+        "s": "I hate my answer at the meeting."
+       }
+      },
+      {
+       "w": "regulation",
+       "ar": "لائحة",
+       "alt": {
+        "w": "law",
+        "ar": "قانون",
+        "s": "The new law starts in June."
+       }
+      },
+      {
+       "w": "relatively",
+       "ar": "نسبياً",
+       "alt": {
+        "w": "fairly",
+        "ar": "نسبياً",
+        "s": "The flat is fairly cheap."
+       }
+      },
+      {
+       "w": "relevant",
+       "ar": "متعلق بالموضوع",
+       "alt": {
+        "w": "useful",
+        "ar": "مفيد",
+        "s": "Please send only useful papers."
+       }
+      },
+      {
+       "w": "relief",
+       "ar": "ارتياح",
+       "alt": {
+        "w": "comfort",
+        "ar": "راحة",
+        "s": "It was a comfort to hear the news."
+       }
+      },
+      {
+       "w": "rely",
+       "ar": "يعتمد",
+       "alt": {
+        "w": "depend",
+        "ar": "يعتمد",
+        "s": "You can depend on this old car."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "label": "يوم 16",
+   "note": "B2: سمعة وثورة وقمر",
+   "passages": [
+    {
+     "id": "b2d16p1",
+     "title": "سمعة وشرط",
+     "topic": "",
+     "text": "His remark about the price was fair. The representative of the company called me. The shop has a good reputation. Experience is a requirement for this job. The team will rescue the lost walkers. I reserve a table for Friday. Every resident received a letter. I cannot resist this cake. We must resolve this problem today. This town is a summer resort.",
+     "targets": [
+      {
+       "w": "remark",
+       "ar": "ملاحظة",
+       "alt": {
+        "w": "comment",
+        "ar": "تعليق",
+        "s": "His comment about the price was fair."
+       }
+      },
+      {
+       "w": "representative",
+       "ar": "ممثل",
+       "alt": {
+        "w": "agent",
+        "ar": "مندوب",
+        "s": "The agent of the company called me."
+       }
+      },
+      {
+       "w": "reputation",
+       "ar": "سمعة",
+       "alt": {
+        "w": "name",
+        "ar": "اسم",
+        "s": "The shop has a good name."
+       }
+      },
+      {
+       "w": "requirement",
+       "ar": "شرط",
+       "alt": {
+        "w": "condition",
+        "ar": "شرط",
+        "s": "Experience is a condition for this job."
+       }
+      },
+      {
+       "w": "rescue",
+       "ar": "ينقذ",
+       "alt": {
+        "w": "save",
+        "ar": "ينقذ",
+        "s": "The team will save the lost walkers."
+       }
+      },
+      {
+       "w": "reserve",
+       "ar": "يحجز",
+       "alt": {
+        "w": "book",
+        "ar": "يحجز",
+        "s": "I book a table for Friday."
+       }
+      },
+      {
+       "w": "resident",
+       "ar": "ساكن",
+       "alt": {
+        "w": "neighbour",
+        "ar": "جار",
+        "s": "Every neighbour received a letter."
+       }
+      },
+      {
+       "w": "resist",
+       "ar": "يقاوم",
+       "alt": {
+        "w": "refuse",
+        "ar": "يرفض",
+        "s": "I cannot refuse this cake."
+       }
+      },
+      {
+       "w": "resolve",
+       "ar": "يحل",
+       "alt": {
+        "w": "solve",
+        "ar": "يحل",
+        "s": "We must solve this problem today."
+       }
+      },
+      {
+       "w": "resort",
+       "ar": "منتجع",
+       "alt": {
+        "w": "place",
+        "ar": "مكان",
+        "s": "This town is a summer place."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d16p2",
+     "title": "احتفاظ وثورة",
+     "topic": "",
+     "text": "The old walls retain the heat. The report will reveal the truth. The revolution changed the country. He received a reward for his work. The rhythm of the song is simple. We must get rid of this old chair. The root of the tree is deep. Do not rub your eyes. The tyres are made of rubber. Life in rural areas is quieter.",
+     "targets": [
+      {
+       "w": "retain",
+       "ar": "يحتفظ",
+       "alt": {
+        "w": "keep",
+        "ar": "يحتفظ",
+        "s": "The old walls keep the heat."
+       }
+      },
+      {
+       "w": "reveal",
+       "ar": "يكشف",
+       "alt": {
+        "w": "show",
+        "ar": "يوضح",
+        "s": "The report will show the truth."
+       }
+      },
+      {
+       "w": "revolution",
+       "ar": "ثورة",
+       "alt": {
+        "w": "war",
+        "ar": "حرب",
+        "s": "The war changed the country."
+       }
+      },
+      {
+       "w": "reward",
+       "ar": "مكافأة",
+       "alt": {
+        "w": "prize",
+        "ar": "جائزة",
+        "s": "He received a prize for his work."
+       }
+      },
+      {
+       "w": "rhythm",
+       "ar": "إيقاع",
+       "alt": {
+        "w": "beat",
+        "ar": "إيقاع",
+        "s": "The beat of the song is simple."
+       }
+      },
+      {
+       "w": "rid",
+       "ar": "يتخلص",
+       "alt": {
+        "w": "free",
+        "ar": "يتخلص",
+        "s": "We must get free of this old chair."
+       }
+      },
+      {
+       "w": "root",
+       "ar": "جذر",
+       "alt": {
+        "w": "base",
+        "ar": "أصل",
+        "s": "The base of the tree is deep."
+       }
+      },
+      {
+       "w": "rub",
+       "ar": "يفرك",
+       "alt": {
+        "w": "touch",
+        "ar": "يلمس",
+        "s": "Do not touch your eyes."
+       }
+      },
+      {
+       "w": "rubber",
+       "ar": "مطاط",
+       "alt": {
+        "w": "plastic",
+        "ar": "بلاستيك",
+        "s": "The tyres are made of plastic."
+       }
+      },
+      {
+       "w": "rural",
+       "ar": "ريفي",
+       "alt": {
+        "w": "country",
+        "ar": "ريفي",
+        "s": "Life in country areas is quieter."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d16p3",
+     "title": "قمر وشاشة",
+     "topic": "",
+     "text": "Do not rush; we have time. The satellite sends pictures of the weather. The customer was satisfied with the service. This answer will not satisfy the teacher. The saving on the bill was small. The scale of the problem is large. The scheme gives free books to pupils. The children scream with joy. He works in the health sector. The building is secure at night.",
+     "targets": [
+      {
+       "w": "rush",
+       "ar": "يستعجل",
+       "alt": {
+        "w": "hurry",
+        "ar": "يستعجل",
+        "s": "Do not hurry; we have time."
+       }
+      },
+      {
+       "w": "satellite",
+       "ar": "قمر صناعي",
+       "alt": {
+        "w": "dish",
+        "ar": "دش",
+        "s": "The dish sends pictures of the weather."
+       }
+      },
+      {
+       "w": "satisfied",
+       "ar": "راضي",
+       "alt": {
+        "w": "happy",
+        "ar": "مبسوط",
+        "s": "The customer was happy with the service."
+       }
+      },
+      {
+       "w": "satisfy",
+       "ar": "يرضي",
+       "alt": {
+        "w": "please",
+        "ar": "يرضي",
+        "s": "This answer will not please the teacher."
+       }
+      },
+      {
+       "w": "saving",
+       "ar": "توفير",
+       "alt": {
+        "w": "cut",
+        "ar": "تخفيض",
+        "s": "The cut on the bill was small."
+       }
+      },
+      {
+       "w": "scale",
+       "ar": "حجم",
+       "alt": {
+        "w": "size",
+        "ar": "حجم",
+        "s": "The size of the problem is large."
+       }
+      },
+      {
+       "w": "scheme",
+       "ar": "مخطط",
+       "alt": {
+        "w": "plan",
+        "ar": "خطة",
+        "s": "The plan gives free books to pupils."
+       }
+      },
+      {
+       "w": "scream",
+       "ar": "يصرخ",
+       "alt": {
+        "w": "shout",
+        "ar": "يصوت",
+        "s": "The children shout with joy."
+       }
+      },
+      {
+       "w": "sector",
+       "ar": "قطاع",
+       "alt": {
+        "w": "area",
+        "ar": "منطقة",
+        "s": "He works in the health area."
+       }
+      },
+      {
+       "w": "secure",
+       "ar": "آمن",
+       "alt": {
+        "w": "safe",
+        "ar": "آمن",
+        "s": "The building is safe at night."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "label": "يوم 17",
+   "note": "B2: اختيار وظل وصمت",
+   "passages": [
+    {
+     "id": "b2d17p1",
+     "title": "اختيار وحساسية",
+     "topic": "",
+     "text": "They seek a quiet flat near the school. Please select two photos from the list. The shop has a wide selection of tea. The self is not easy to describe. She is a senior manager in the bank. This is a sensitive subject for the family. Put the photos in the right sequence. The session starts at ten. They want to settle in a small town. The storm was severe last night.",
+     "targets": [
+      {
+       "w": "seek",
+       "ar": "يبحث عن",
+       "alt": {
+        "w": "want",
+        "ar": "يريد",
+        "s": "They want a quiet flat near the school."
+       }
+      },
+      {
+       "w": "select",
+       "ar": "يختار",
+       "alt": {
+        "w": "choose",
+        "ar": "يختار",
+        "s": "Please choose two photos from the list."
+       }
+      },
+      {
+       "w": "selection",
+       "ar": "تشكيلة",
+       "alt": {
+        "w": "choice",
+        "ar": "اختيار",
+        "s": "The shop has a wide choice of tea."
+       }
+      },
+      {
+       "w": "self",
+       "ar": "النفس",
+       "alt": {
+        "w": "person",
+        "ar": "شخص",
+        "s": "The person is not easy to describe."
+       }
+      },
+      {
+       "w": "senior",
+       "ar": "أقدم",
+       "alt": {
+        "w": "chief",
+        "ar": "رئيس",
+        "s": "She is a chief manager in the bank."
+       }
+      },
+      {
+       "w": "sensitive",
+       "ar": "حساس",
+       "alt": {
+        "w": "difficult",
+        "ar": "صعب",
+        "s": "This is a difficult subject for the family."
+       }
+      },
+      {
+       "w": "sequence",
+       "ar": "تسلسل",
+       "alt": {
+        "w": "order",
+        "ar": "ترتيب",
+        "s": "Put the photos in the right order."
+       }
+      },
+      {
+       "w": "session",
+       "ar": "جلسة",
+       "alt": {
+        "w": "meeting",
+        "ar": "اجتماع",
+        "s": "The meeting starts at ten."
+       }
+      },
+      {
+       "w": "settle",
+       "ar": "يستقر",
+       "alt": {
+        "w": "live",
+        "ar": "يعيش",
+        "s": "They want to live in a small town."
+       }
+      },
+      {
+       "w": "severe",
+       "ar": "شديد",
+       "alt": {
+        "w": "strong",
+        "ar": "قوي",
+        "s": "The storm was strong last night."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d17p2",
+     "title": "ظل وخوف",
+     "topic": "",
+     "text": "We sat in the shade of the tree. The shadow of the wall is long. The water is shallow near the beach. It is a shame that he left early. The bus stop gives shelter from the rain. The news was a shock to everyone. We were shocked by the price. The shooting stopped after one hour. The police heard a shot at night. There was a significant change in the plan.",
+     "targets": [
+      {
+       "w": "shade",
+       "ar": "ظل",
+       "alt": {
+        "w": "cover",
+        "ar": "غطاء",
+        "s": "We sat in the cover of the tree."
+       }
+      },
+      {
+       "w": "shadow",
+       "ar": "خيال وظل",
+       "alt": {
+        "w": "shape",
+        "ar": "شكل",
+        "s": "The shape of the wall is long."
+       }
+      },
+      {
+       "w": "shallow",
+       "ar": "ضحل",
+       "alt": {
+        "w": "low",
+        "ar": "منخفض",
+        "s": "The water is low near the beach."
+       }
+      },
+      {
+       "w": "shame",
+       "ar": "عار",
+       "alt": {
+        "w": "pity",
+        "ar": "خسارة",
+        "s": "It is a pity that he left early."
+       }
+      },
+      {
+       "w": "shelter",
+       "ar": "مأوى",
+       "alt": {
+        "w": "cover",
+        "ar": "مأوى",
+        "s": "The bus stop gives cover from the rain."
+       }
+      },
+      {
+       "w": "shock",
+       "ar": "صدمة",
+       "alt": {
+        "w": "surprise",
+        "ar": "مفاجأة",
+        "s": "The news was a surprise to everyone."
+       }
+      },
+      {
+       "w": "shocked",
+       "ar": "مصدوم",
+       "alt": {
+        "w": "surprised",
+        "ar": "متفاجئ",
+        "s": "We were surprised by the price."
+       }
+      },
+      {
+       "w": "shooting",
+       "ar": "إطلاق نار",
+       "alt": {
+        "w": "fighting",
+        "ar": "قتال",
+        "s": "The fighting stopped after one hour."
+       }
+      },
+      {
+       "w": "shot",
+       "ar": "طلقة",
+       "alt": {
+        "w": "bullet",
+        "ar": "رصاصة",
+        "s": "The police heard a bullet at night."
+       }
+      },
+      {
+       "w": "significant",
+       "ar": "مهم",
+       "alt": {
+        "w": "important",
+        "ar": "مهم",
+        "s": "There was an important change in the plan."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d17p3",
+     "title": "صمت وحرير",
+     "topic": "",
+     "text": "The price dropped significantly this week. There was a long silence after the question. She wore a silk dress. Please accept my sincere thanks. The children slide down the hill. There is a slight difference between the two. Be careful; the floor is wet and you can slip. The house stands on a steep slope. They installed solar panels on the roof. The test was somewhat difficult.",
+     "targets": [
+      {
+       "w": "significantly",
+       "ar": "بشكل كبير",
+       "alt": {
+        "w": "greatly",
+        "ar": "بشكل كبير",
+        "s": "The price dropped greatly this week."
+       }
+      },
+      {
+       "w": "silence",
+       "ar": "صمت",
+       "alt": {
+        "w": "quiet",
+        "ar": "هدوء",
+        "s": "There was a long quiet after the question."
+       }
+      },
+      {
+       "w": "silk",
+       "ar": "حرير",
+       "alt": {
+        "w": "cotton",
+        "ar": "قطن",
+        "s": "She wore a cotton dress."
+       }
+      },
+      {
+       "w": "sincere",
+       "ar": "صادق النية",
+       "alt": {
+        "w": "honest",
+        "ar": "صادق",
+        "s": "Please accept my honest thanks."
+       }
+      },
+      {
+       "w": "slide",
+       "ar": "ينزلق",
+       "alt": {
+        "w": "move",
+        "ar": "يتحرك",
+        "s": "The children move down the hill."
+       }
+      },
+      {
+       "w": "slight",
+       "ar": "طفيف",
+       "alt": {
+        "w": "small",
+        "ar": "صغير",
+        "s": "There is a small difference between the two."
+       }
+      },
+      {
+       "w": "slip",
+       "ar": "ينزلق",
+       "alt": {
+        "w": "fall",
+        "ar": "يقع",
+        "s": "Be careful; the floor is wet and you can fall."
+       }
+      },
+      {
+       "w": "slope",
+       "ar": "منحدر",
+       "alt": {
+        "w": "hill",
+        "ar": "تلة",
+        "s": "The house stands on a steep hill."
+       }
+      },
+      {
+       "w": "solar",
+       "ar": "شمسي",
+       "alt": {
+        "w": "sun",
+        "ar": "شمس",
+        "s": "They installed sun panels on the roof."
+       }
+      },
+      {
+       "w": "somewhat",
+       "ar": "شوية",
+       "alt": {
+        "w": "quite",
+        "ar": "شوية",
+        "s": "The test was quite difficult."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "label": "يوم 18",
+   "note": "B2: نوع وحديد ومحيط",
+   "passages": [
+    {
+     "id": "b2d18p1",
+     "title": "روح ونوع",
+     "topic": "",
+     "text": "Music is good for the soul. The specialist looked at my knee. This species of bird is rare here. The place has a spiritual feeling. They will split the bill between them. The bank is the sponsor of the match. The table is stable and strong. Do not stare at people on the bus. The status of the order is not clear. The steady rain lasted two days.",
+     "targets": [
+      {
+       "w": "soul",
+       "ar": "روح",
+       "alt": {
+        "w": "heart",
+        "ar": "قلب",
+        "s": "Music is good for the heart."
+       }
+      },
+      {
+       "w": "specialist",
+       "ar": "متخصص",
+       "alt": {
+        "w": "expert",
+        "ar": "خبير",
+        "s": "The expert looked at my knee."
+       }
+      },
+      {
+       "w": "species",
+       "ar": "أنواع",
+       "alt": {
+        "w": "kind",
+        "ar": "نوع",
+        "s": "This kind of bird is rare here."
+       }
+      },
+      {
+       "w": "spiritual",
+       "ar": "روحاني",
+       "alt": {
+        "w": "holy",
+        "ar": "مقدس",
+        "s": "The place has a holy feeling."
+       }
+      },
+      {
+       "w": "split",
+       "ar": "يقسم",
+       "alt": {
+        "w": "divide",
+        "ar": "يقسم",
+        "s": "They will divide the bill between them."
+       }
+      },
+      {
+       "w": "sponsor",
+       "ar": "راعي",
+       "alt": {
+        "w": "supporter",
+        "ar": "ممول",
+        "s": "The bank is the supporter of the match."
+       }
+      },
+      {
+       "w": "stable",
+       "ar": "مستقر",
+       "alt": {
+        "w": "firm",
+        "ar": "ثابت",
+        "s": "The table is firm and strong."
+       }
+      },
+      {
+       "w": "stare",
+       "ar": "يحدق",
+       "alt": {
+        "w": "look",
+        "ar": "يبص",
+        "s": "Do not look at people on the bus."
+       }
+      },
+      {
+       "w": "status",
+       "ar": "حالة",
+       "alt": {
+        "w": "state",
+        "ar": "حالة",
+        "s": "The state of the order is not clear."
+       }
+      },
+      {
+       "w": "steady",
+       "ar": "منتظم",
+       "alt": {
+        "w": "constant",
+        "ar": "مستمر",
+        "s": "The constant rain lasted two days."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d18p2",
+     "title": "حديد وامتحان",
+     "topic": "",
+     "text": "The bridge is made of steel. The street is steep near the church. The table is sticky after the meal. The shop has no stock of this size. A small stream runs behind the house. Stretch your arms before you run. The teacher is strict about time. The workers will strike next week. He will struggle with the new language. Please submit the form before Friday.",
+     "targets": [
+      {
+       "w": "steel",
+       "ar": "صلب",
+       "alt": {
+        "w": "iron",
+        "ar": "حديد",
+        "s": "The bridge is made of iron."
+       }
+      },
+      {
+       "w": "steep",
+       "ar": "شديد الانحدار",
+       "alt": {
+        "w": "high",
+        "ar": "عالي",
+        "s": "The street is high near the church."
+       }
+      },
+      {
+       "w": "sticky",
+       "ar": "لزج",
+       "alt": {
+        "w": "wet",
+        "ar": "مبلول",
+        "s": "The table is wet after the meal."
+       }
+      },
+      {
+       "w": "stock",
+       "ar": "مخزون",
+       "alt": {
+        "w": "supply",
+        "ar": "مخزون",
+        "s": "The shop has no supply of this size."
+       }
+      },
+      {
+       "w": "stream",
+       "ar": "جدول ماء",
+       "alt": {
+        "w": "river",
+        "ar": "نهر",
+        "s": "A small river runs behind the house."
+       }
+      },
+      {
+       "w": "stretch",
+       "ar": "يمد",
+       "alt": {
+        "w": "extend",
+        "ar": "يمد",
+        "s": "Extend your arms before you run."
+       }
+      },
+      {
+       "w": "strict",
+       "ar": "حازم",
+       "alt": {
+        "w": "firm",
+        "ar": "حازم",
+        "s": "The teacher is firm about time."
+       }
+      },
+      {
+       "w": "strike",
+       "ar": "يضرب عن العمل",
+       "alt": {
+        "w": "stop",
+        "ar": "يوقف",
+        "s": "The workers will stop next week."
+       }
+      },
+      {
+       "w": "struggle",
+       "ar": "يكافح",
+       "alt": {
+        "w": "fight",
+        "ar": "يحارب",
+        "s": "He will fight with the new language."
+       }
+      },
+      {
+       "w": "submit",
+       "ar": "يقدم",
+       "alt": {
+        "w": "send",
+        "ar": "يبعت",
+        "s": "Please send the form before Friday."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d18p3",
+     "title": "جراحة ومحيط",
+     "topic": "",
+     "text": "The sum of the two numbers is ten. The surgery was a success. Trees surround the old house. The surrounding villages have no water. The police stopped a suspect near the bank. I swear that I am telling the truth. Please sweep the floor after dinner. She sent a message of sympathy to the family. My grandmother tells a tale every night. The water tank is on the roof.",
+     "targets": [
+      {
+       "w": "sum",
+       "ar": "مجموع",
+       "alt": {
+        "w": "total",
+        "ar": "مجموع",
+        "s": "The total of the two numbers is ten."
+       }
+      },
+      {
+       "w": "surgery",
+       "ar": "جراحة",
+       "alt": {
+        "w": "operation",
+        "ar": "عملية",
+        "s": "The operation was a success."
+       }
+      },
+      {
+       "w": "surround",
+       "ar": "يطوق",
+       "alt": {
+        "w": "circle",
+        "ar": "يطوق",
+        "s": "Trees circle the old house."
+       }
+      },
+      {
+       "w": "surrounding",
+       "ar": "المحيطة",
+       "alt": {
+        "w": "nearby",
+        "ar": "قريبة",
+        "s": "The nearby villages have no water."
+       }
+      },
+      {
+       "w": "suspect",
+       "ar": "مشتبه به",
+       "alt": {
+        "w": "criminal",
+        "ar": "مجرم",
+        "s": "The police stopped a criminal near the bank."
+       }
+      },
+      {
+       "w": "swear",
+       "ar": "يقسم",
+       "alt": {
+        "w": "promise",
+        "ar": "يوعد",
+        "s": "I promise that I am telling the truth."
+       }
+      },
+      {
+       "w": "sweep",
+       "ar": "يكنس",
+       "alt": {
+        "w": "clean",
+        "ar": "ينظف",
+        "s": "Please clean the floor after dinner."
+       }
+      },
+      {
+       "w": "sympathy",
+       "ar": "تعاطف",
+       "alt": {
+        "w": "sadness",
+        "ar": "حزن",
+        "s": "She sent a message of sadness to the family."
+       }
+      },
+      {
+       "w": "tale",
+       "ar": "حكاية",
+       "alt": {
+        "w": "story",
+        "ar": "قصة",
+        "s": "My grandmother tells a story every night."
+       }
+      },
+      {
+       "w": "tank",
+       "ar": "صهريج",
+       "alt": {
+        "w": "container",
+        "ar": "خزان",
+        "s": "The water container is on the roof."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "label": "يوم 19",
+   "note": "B2: علاج وخطر وكون",
+   "passages": [
+    {
+     "id": "b2d19p1",
+     "title": "علاج وخطر",
+     "topic": "",
+     "text": "A tear ran down her face. This is a temporary job for two months. He needs therapy for his back. The storm is a threat to the small boats. Dark clouds threaten rain tonight. The road was closed; thus we took the train. Her tone was calm and clear. The exam was tough this year. They will transfer the money on Monday. The new lights transform the street.",
+     "targets": [
+      {
+       "w": "tear",
+       "ar": "دمعة",
+       "alt": {
+        "w": "drop",
+        "ar": "نقطة",
+        "s": "A drop ran down her face."
+       }
+      },
+      {
+       "w": "temporary",
+       "ar": "مؤقت",
+       "alt": {
+        "w": "short",
+        "ar": "قصير",
+        "s": "This is a short job for two months."
+       }
+      },
+      {
+       "w": "therapy",
+       "ar": "علاج",
+       "alt": {
+        "w": "treatment",
+        "ar": "علاج",
+        "s": "He needs treatment for his back."
+       }
+      },
+      {
+       "w": "threat",
+       "ar": "تهديد",
+       "alt": {
+        "w": "danger",
+        "ar": "خطر",
+        "s": "The storm is a danger to the small boats."
+       }
+      },
+      {
+       "w": "threaten",
+       "ar": "يهدد",
+       "alt": {
+        "w": "warn",
+        "ar": "يحذر",
+        "s": "Dark clouds warn rain tonight."
+       }
+      },
+      {
+       "w": "thus",
+       "ar": "وبكده",
+       "alt": {
+        "w": "so",
+        "ar": "عشان كده",
+        "s": "The road was closed; so we took the train."
+       }
+      },
+      {
+       "w": "tone",
+       "ar": "نبرة",
+       "alt": {
+        "w": "voice",
+        "ar": "صوت",
+        "s": "Her voice was calm and clear."
+       }
+      },
+      {
+       "w": "tough",
+       "ar": "قاسي",
+       "alt": {
+        "w": "hard",
+        "ar": "صعب",
+        "s": "The exam was hard this year."
+       }
+      },
+      {
+       "w": "transfer",
+       "ar": "ينقل",
+       "alt": {
+        "w": "send",
+        "ar": "يبعت",
+        "s": "They will send the money on Monday."
+       }
+      },
+      {
+       "w": "transform",
+       "ar": "يغير تماماً",
+       "alt": {
+        "w": "change",
+        "ar": "يغير",
+        "s": "The new lights change the street."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d19p2",
+     "title": "محاكمة وسفر",
+     "topic": "",
+     "text": "The transition to the new system was smooth. The trial starts next week. The city has a tropical climate. I am truly grateful for your help. You can trust this old doctor. He whistled a simple tune. The train went through a long tunnel. Ultimately, the choice is yours. He was unconscious after the fall. The visit was unexpected but welcome.",
+     "targets": [
+      {
+       "w": "transition",
+       "ar": "انتقال",
+       "alt": {
+        "w": "change",
+        "ar": "تغيير",
+        "s": "The change to the new system was smooth."
+       }
+      },
+      {
+       "w": "trial",
+       "ar": "محاكمة",
+       "alt": {
+        "w": "test",
+        "ar": "اختبار",
+        "s": "The test starts next week."
+       }
+      },
+      {
+       "w": "tropical",
+       "ar": "استوائي",
+       "alt": {
+        "w": "hot",
+        "ar": "حار",
+        "s": "The city has a hot climate."
+       }
+      },
+      {
+       "w": "truly",
+       "ar": "حقاً",
+       "alt": {
+        "w": "really",
+        "ar": "بجد",
+        "s": "I am really grateful for your help."
+       }
+      },
+      {
+       "w": "trust",
+       "ar": "يثق",
+       "alt": {
+        "w": "believe",
+        "ar": "يصدق",
+        "s": "You can believe this old doctor."
+       }
+      },
+      {
+       "w": "tune",
+       "ar": "لحن",
+       "alt": {
+        "w": "song",
+        "ar": "أغنية",
+        "s": "He whistled a simple song."
+       }
+      },
+      {
+       "w": "tunnel",
+       "ar": "نفق",
+       "alt": {
+        "w": "passage",
+        "ar": "ممر",
+        "s": "The train went through a long passage."
+       }
+      },
+      {
+       "w": "ultimately",
+       "ar": "في النهاية",
+       "alt": {
+        "w": "finally",
+        "ar": "في الآخر",
+        "s": "Finally, the choice is yours."
+       }
+      },
+      {
+       "w": "unconscious",
+       "ar": "غير واعي",
+       "alt": {
+        "w": "sleeping",
+        "ar": "نايم",
+        "s": "He was sleeping after the fall."
+       }
+      },
+      {
+       "w": "unexpected",
+       "ar": "غير متوقع",
+       "alt": {
+        "w": "sudden",
+        "ar": "مفاجئ",
+        "s": "The visit was sudden but welcome."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d19p3",
+     "title": "كون ومكان",
+     "topic": "",
+     "text": "This is a unique old building. The universe is very large. The writer is unknown in Egypt. Upon arrival, please call me. The upper floor is empty. Prices moved upwards this month. Urban life is faster than village life. I urge you to read the contract. The vaccine is free for children. Prices vary from shop to shop.",
+     "targets": [
+      {
+       "w": "unique",
+       "ar": "مميز",
+       "alt": {
+        "w": "special",
+        "ar": "مميز",
+        "s": "This is a special old building."
+       }
+      },
+      {
+       "w": "universe",
+       "ar": "الكون",
+       "alt": {
+        "w": "space",
+        "ar": "فضاء",
+        "s": "Space is very large."
+       }
+      },
+      {
+       "w": "unknown",
+       "ar": "مجهول",
+       "alt": {
+        "w": "hidden",
+        "ar": "مخفي",
+        "s": "The writer is hidden in Egypt."
+       }
+      },
+      {
+       "w": "upon",
+       "ar": "على",
+       "alt": {
+        "w": "on",
+        "ar": "على",
+        "s": "On arrival, please call me."
+       }
+      },
+      {
+       "w": "upper",
+       "ar": "العلوي",
+       "alt": {
+        "w": "top",
+        "ar": "أعلى",
+        "s": "The top floor is empty."
+       }
+      },
+      {
+       "w": "upwards",
+       "ar": "صعوداً",
+       "alt": {
+        "w": "up",
+        "ar": "فوق",
+        "s": "Prices moved up this month."
+       }
+      },
+      {
+       "w": "urban",
+       "ar": "مدني",
+       "alt": {
+        "w": "city",
+        "ar": "مدينة",
+        "s": "City life is faster than village life."
+       }
+      },
+      {
+       "w": "urge",
+       "ar": "يحث",
+       "alt": {
+        "w": "ask",
+        "ar": "يطلب",
+        "s": "I ask you to read the contract."
+       }
+      },
+      {
+       "w": "vaccine",
+       "ar": "لقاح",
+       "alt": {
+        "w": "medicine",
+        "ar": "دوا",
+        "s": "The medicine is free for children."
+       }
+      },
+      {
+       "w": "vary",
+       "ar": "يختلف",
+       "alt": {
+        "w": "change",
+        "ar": "يتغير",
+        "s": "Prices change from shop to shop."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "label": "يوم 20",
+   "note": "B2: مكان وثروة وحدود",
+   "passages": [
+    {
+     "id": "b2d20p1",
+     "title": "واسع ومكان",
+     "topic": "",
+     "text": "A vast desert lies behind the village. The venue of the match changed. We sent the papers via email. The victory came in the last minute. The film has too much violence. We had a virtual meeting on Monday. His vision for the city is clear. The display is a visual guide to the lesson. Sleep is vital for the body. This fruit is full of vitamin C.",
+     "targets": [
+      {
+       "w": "vast",
+       "ar": "واسع",
+       "alt": {
+        "w": "huge",
+        "ar": "ضخم",
+        "s": "A huge desert lies behind the village."
+       }
+      },
+      {
+       "w": "venue",
+       "ar": "مكان",
+       "alt": {
+        "w": "place",
+        "ar": "مكان",
+        "s": "The place of the match changed."
+       }
+      },
+      {
+       "w": "via",
+       "ar": "عبر",
+       "alt": {
+        "w": "through",
+        "ar": "عبر",
+        "s": "We sent the papers through email."
+       }
+      },
+      {
+       "w": "victory",
+       "ar": "فوز",
+       "alt": {
+        "w": "win",
+        "ar": "فوز",
+        "s": "The win came in the last minute."
+       }
+      },
+      {
+       "w": "violence",
+       "ar": "عنف",
+       "alt": {
+        "w": "fighting",
+        "ar": "قتال",
+        "s": "The film has too much fighting."
+       }
+      },
+      {
+       "w": "virtual",
+       "ar": "افتراضي",
+       "alt": {
+        "w": "online",
+        "ar": "أونلاين",
+        "s": "We had an online meeting on Monday."
+       }
+      },
+      {
+       "w": "vision",
+       "ar": "رؤية",
+       "alt": {
+        "w": "plan",
+        "ar": "خطة",
+        "s": "His plan for the city is clear."
+       }
+      },
+      {
+       "w": "visual",
+       "ar": "مرئي",
+       "alt": {
+        "w": "clear",
+        "ar": "واضح",
+        "s": "The display is a clear guide to the lesson."
+       }
+      },
+      {
+       "w": "vital",
+       "ar": "حيوي",
+       "alt": {
+        "w": "essential",
+        "ar": "أساسي",
+        "s": "Sleep is essential for the body."
+       }
+      },
+      {
+       "w": "vitamin",
+       "ar": "فيتامين",
+       "alt": {
+        "w": "mineral",
+        "ar": "معدن",
+        "s": "This fruit is full of mineral C."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d20p2",
+     "title": "أجر وثروة",
+     "topic": "",
+     "text": "The volume of the music is too high. The wage is paid every Friday. His only weakness is sweets. The wealth of the country is in its people. He comes from a wealthy family. Sleep is good for your well-being. I like tea, whereas he likes coffee. You can sit wherever you like. The man whom I met was a doctor. This book is widely read in schools.",
+     "targets": [
+      {
+       "w": "volume",
+       "ar": "مقدار",
+       "alt": {
+        "w": "level",
+        "ar": "مستوى",
+        "s": "The level of the music is too high."
+       }
+      },
+      {
+       "w": "wage",
+       "ar": "أجر",
+       "alt": {
+        "w": "salary",
+        "ar": "مرتب",
+        "s": "The salary is paid every Friday."
+       }
+      },
+      {
+       "w": "weakness",
+       "ar": "ضعف",
+       "alt": {
+        "w": "fault",
+        "ar": "عيب",
+        "s": "His only fault is sweets."
+       }
+      },
+      {
+       "w": "wealth",
+       "ar": "ثروة",
+       "alt": {
+        "w": "money",
+        "ar": "فلوس",
+        "s": "The money of the country is in its people."
+       }
+      },
+      {
+       "w": "wealthy",
+       "ar": "ثري",
+       "alt": {
+        "w": "rich",
+        "ar": "غني",
+        "s": "He comes from a rich family."
+       }
+      },
+      {
+       "w": "well-being",
+       "ar": "صحة وراحة",
+       "alt": {
+        "w": "health",
+        "ar": "صحة",
+        "s": "Sleep is good for your health."
+       }
+      },
+      {
+       "w": "whereas",
+       "ar": "في حين إن",
+       "alt": {
+        "w": "but",
+        "ar": "بس",
+        "s": "I like tea, but he likes coffee."
+       }
+      },
+      {
+       "w": "wherever",
+       "ar": "أينما",
+       "alt": {
+        "w": "anywhere",
+        "ar": "في أي مكان",
+        "s": "You can sit anywhere you like."
+       }
+      },
+      {
+       "w": "whom",
+       "ar": "مَن",
+       "alt": {
+        "w": "who",
+        "ar": "اللي",
+        "s": "The man who I met was a doctor."
+       }
+      },
+      {
+       "w": "widely",
+       "ar": "على نطاق واسع",
+       "alt": {
+        "w": "often",
+        "ar": "كتير",
+        "s": "This book is often read in schools."
+       }
+      }
+     ]
+    },
+    {
+     "id": "b2d20p3",
+     "title": "حياة برية وحدود",
+     "topic": "",
+     "text": "The park protects the local wildlife. She is willing to help us today. The wire of the fence is broken. It was a wise decision to wait. A witness saw the whole accident. The wound on his hand is small. Please wrap the glass in paper. Parking is not allowed in this zone.",
+     "targets": [
+      {
+       "w": "wildlife",
+       "ar": "حياة برية",
+       "alt": {
+        "w": "nature",
+        "ar": "طبيعة",
+        "s": "The park protects the local nature."
+       }
+      },
+      {
+       "w": "willing",
+       "ar": "مستعد",
+       "alt": {
+        "w": "ready",
+        "ar": "مستعد",
+        "s": "She is ready to help us today."
+       }
+      },
+      {
+       "w": "wire",
+       "ar": "سلك",
+       "alt": {
+        "w": "cable",
+        "ar": "كابل",
+        "s": "The cable of the fence is broken."
+       }
+      },
+      {
+       "w": "wise",
+       "ar": "حكيم",
+       "alt": {
+        "w": "sensible",
+        "ar": "منطقي",
+        "s": "It was a sensible decision to wait."
+       }
+      },
+      {
+       "w": "witness",
+       "ar": "شاهد",
+       "alt": {
+        "w": "viewer",
+        "ar": "مشاهد",
+        "s": "A viewer saw the whole accident."
+       }
+      },
+      {
+       "w": "wound",
+       "ar": "جرح",
+       "alt": {
+        "w": "cut",
+        "ar": "قطع",
+        "s": "The cut on his hand is small."
+       }
+      },
+      {
+       "w": "wrap",
+       "ar": "يلف",
+       "alt": {
+        "w": "cover",
+        "ar": "يغطي",
+        "s": "Please cover the glass in paper."
+       }
+      },
+      {
+       "w": "zone",
+       "ar": "منطقة مخصصة",
+       "alt": {
+        "w": "area",
+        "ar": "منطقة",
+        "s": "Parking is not allowed in this area."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "plannedDays": 20
+}

@@ -1,0 +1,248 @@
+{
+  "days": [
+    {
+      "n": 1,
+      "label": "يوم 1",
+      "note": "بداية المستوى: كلمات A2 من الحياة اليومية",
+      "passages": [
+        {
+          "id": "d1p1",
+          "title": "الشقة الجديدة",
+          "topic": "البيت",
+          "text": "Our new flat is small but clean. We invite our friends to see it on Friday. The furniture is old, but the chairs are very comfortable. My mother wants to tidy the kitchen first. There is a broken window in the bedroom, so my father will repair it on Saturday. The oven does not work well, and the cupboard is too small for all the plates. I borrow a ladder from our neighbour and put a clean towel in the bathroom.",
+          "targets": [
+            { "w": "borrow", "ar": "يستلف", "alt": { "w": "take", "ar": "ياخد", "s": "I take a ladder from our neighbour and put a clean towel in the bathroom." } },
+            { "w": "invite", "ar": "يعزم", "alt": { "w": "ask", "ar": "يطلب من", "s": "We ask our friends to see it on Friday." } },
+            { "w": "repair", "ar": "يصلّح", "alt": { "w": "fix", "ar": "يظبط", "s": "There is a broken window in the bedroom, so my father will fix it on Saturday." } },
+            { "w": "tidy", "ar": "يرتّب", "alt": { "w": "clean", "ar": "ينضّف", "s": "My mother wants to clean the kitchen first." } },
+            { "w": "cupboard", "ar": "دولاب", "alt": { "w": "box", "ar": "صندوق", "s": "The oven does not work well, and the box is too small for all the plates." } },
+            { "w": "furniture", "ar": "أثاث", "alt": { "w": "table", "ar": "ترابيزة", "s": "The table is old, but the chairs are very comfortable." } },
+            { "w": "comfortable", "ar": "مريح", "alt": { "w": "nice", "ar": "لطيف", "s": "The furniture is old, but the chairs are very nice." } },
+            { "w": "oven", "ar": "فرن", "alt": { "w": "cooker", "ar": "بوتاجاز", "s": "The cooker does not work well, and the cupboard is too small for all the plates." } },
+            { "w": "towel", "ar": "فوطة", "alt": { "w": "soap", "ar": "صابون", "s": "I borrow a ladder from our neighbour and put new soap in the bathroom." } },
+            { "w": "broken", "ar": "مكسور", "alt": { "w": "old", "ar": "قديم", "s": "There is an old window in the bedroom, so my father will repair it on Saturday." } }
+          ]
+        },
+        {
+          "id": "d1p2",
+          "title": "السوق",
+          "topic": "الشرا والفلوس",
+          "text": "On Saturday I go to the store near our house. There is a sale this week, so the price of every item is lower. I need a shirt, but the size is wrong for me, and the choice of colours is small. I pay in cash and put the receipt in my pocket. I save a little money every month for a gift for my sister. After I collect the bags, I walk home.",
+          "targets": [
+            { "w": "store", "ar": "محل كبير", "alt": { "w": "shop", "ar": "دكان", "s": "On Saturday I go to the shop near our house." } },
+            { "w": "sale", "ar": "تخفيضات", "alt": { "w": "week", "ar": "أسبوع", "s": "The price of every item is lower this week." } },
+            { "w": "item", "ar": "حاجة / صنف", "alt": { "w": "thing", "ar": "حاجة", "s": "There is a sale this week, so the price of each thing is lower." } },
+            { "w": "size", "ar": "مقاس", "alt": { "w": "colour", "ar": "لون", "s": "I need a shirt, but the colour is wrong for me, and the choice of colours is small." } },
+            { "w": "choice", "ar": "اختيار", "alt": { "w": "number", "ar": "عدد", "s": "I need a shirt, but the size is wrong for me, and the number of colours is small." } },
+            { "w": "cash", "ar": "كاش", "alt": { "w": "card", "ar": "كارت", "s": "I pay by card and put the receipt in my pocket." } },
+            { "w": "pocket", "ar": "جيب", "alt": { "w": "bag", "ar": "شنطة", "s": "I pay in cash and put the receipt in my bag." } },
+            { "w": "save", "ar": "يوفّر", "alt": { "w": "keep", "ar": "يحتفظ بـ", "s": "I keep a little money every month for a gift for my sister." } },
+            { "w": "gift", "ar": "هدية", "alt": { "w": "present", "ar": "هدية", "s": "I save a little money every month for a present for my sister." } },
+            { "w": "collect", "ar": "يلمّ / يستلم", "alt": { "w": "carry", "ar": "يشيل", "s": "After I carry the bags, I walk home." } }
+          ]
+        },
+        {
+          "id": "d1p3",
+          "title": "السفر",
+          "topic": "السفر والمواصلات",
+          "text": "My cousin works for an airline, and he travels a lot. Last year he went abroad for the first time. Every passenger must show a ticket before the flight. From the station he takes the railway to the city centre; the train leaves from platform four. The route is long, and the distance is about three hundred kilometres. In summer he joins a tour with a small group. Every traveller needs a map, and the vehicle waits outside the hotel.",
+          "targets": [
+            { "w": "airline", "ar": "شركة طيران", "alt": { "w": "company", "ar": "شركة", "s": "My cousin works for a company, and he travels a lot." } },
+            { "w": "abroad", "ar": "بره البلد", "alt": { "w": "away", "ar": "بعيد", "s": "Last year he went away for the first time." } },
+            { "w": "passenger", "ar": "راكب", "alt": { "w": "person", "ar": "شخص", "s": "Every person must show a ticket before the flight." } },
+            { "w": "railway", "ar": "سكة حديد", "alt": { "w": "train", "ar": "قطر", "s": "From the station he takes the train to the city centre; it leaves from platform four." } },
+            { "w": "platform", "ar": "رصيف القطر", "alt": { "w": "gate", "ar": "بوابة", "s": "From the station he takes the railway to the city centre; the train leaves from gate four." } },
+            { "w": "route", "ar": "طريق / خط سير", "alt": { "w": "road", "ar": "طريق", "s": "The road is long, and the distance is about three hundred kilometres." } },
+            { "w": "distance", "ar": "مسافة", "alt": { "w": "way", "ar": "مشوار", "s": "The route is long, and the way is about three hundred kilometres." } },
+            { "w": "tour", "ar": "رحلة / جولة", "alt": { "w": "trip", "ar": "رحلة", "s": "In summer he joins a trip with a small group." } },
+            { "w": "traveller", "ar": "مسافر", "alt": { "w": "visitor", "ar": "زائر", "s": "Every visitor needs a map, and the vehicle waits outside the hotel." } },
+            { "w": "vehicle", "ar": "عربية / مركبة", "alt": { "w": "car", "ar": "عربية", "s": "Every traveller needs a map, and the car waits outside the hotel." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "label": "يوم 2",
+      "note": "نفس المستوى: شغل وصحة ومدينة",
+      "passages": [
+        {
+          "id": "d2p1",
+          "title": "الشغل",
+          "topic": "الشغل",
+          "text": "My sister wants to apply for a new job in a bank. Her boss is kind, but the salary is low, so she looks for another place. Every employee gets two weeks of training in the first month. The manager reads her papers and likes her experience. She talks to a colleague from her old office, and he tells her to manage her time well. The employer pays for the course.",
+          "targets": [
+            { "w": "apply", "ar": "يقدّم (على شغل)", "alt": { "w": "ask", "ar": "يطلب", "s": "My sister wants to ask for a new job in a bank." } },
+            { "w": "boss", "ar": "المدير", "alt": { "w": "manager", "ar": "المدير", "s": "Her manager is kind, but the salary is low, so she looks for another place." } },
+            { "w": "salary", "ar": "مرتّب", "alt": { "w": "money", "ar": "فلوس", "s": "Her boss is kind, but the money is low, so she looks for another place." } },
+            { "w": "employee", "ar": "موظف", "alt": { "w": "worker", "ar": "عامل", "s": "Every worker gets two weeks of training in the first month." } },
+            { "w": "training", "ar": "تدريب", "alt": { "w": "course", "ar": "كورس", "s": "Every employee gets two weeks of course in the first month." } },
+            { "w": "manager", "ar": "مدير", "alt": { "w": "boss", "ar": "المدير", "s": "The boss reads her papers and likes her experience." } },
+            { "w": "experience", "ar": "خبرة", "alt": { "w": "work", "ar": "شغل", "s": "The manager reads her papers and likes her work." } },
+            { "w": "colleague", "ar": "زميل شغل", "alt": { "w": "friend", "ar": "صاحب", "s": "She talks to a friend from her old office, and he tells her to manage her time well." } },
+            { "w": "manage", "ar": "يدير / ينظّم", "alt": { "w": "plan", "ar": "يخطّط", "s": "She talks to a colleague from her old office, and he tells her to plan her time well." } },
+            { "w": "employer", "ar": "صاحب العمل", "alt": { "w": "company", "ar": "شركة", "s": "The company pays for the course." } }
+          ]
+        },
+        {
+          "id": "d2p2",
+          "title": "عند الدكتور",
+          "topic": "الصحة",
+          "text": "Last week I had a bad pain in my stomach, and my temperature was high. The doctor says it is not a serious illness, and he gives me medicine for three days. My sister is a dentist, and she says I must clean my teeth every night. One patient in the waiting room has an injury in his leg, and the nurse takes some blood for a test. The doctor also looks at my knee and says the bone is fine.",
+          "targets": [
+            { "w": "pain", "ar": "وجع", "alt": { "w": "problem", "ar": "مشكلة", "s": "Last week I had a bad problem in my stomach, and my temperature was high." } },
+            { "w": "stomach", "ar": "معدة", "alt": { "w": "head", "ar": "دماغ", "s": "Last week I had a bad pain in my head, and my temperature was high." } },
+            { "w": "temperature", "ar": "حرارة", "alt": { "w": "blood", "ar": "دم", "s": "Last week I had a bad pain in my stomach, and my blood was high." } },
+            { "w": "illness", "ar": "مرض", "alt": { "w": "problem", "ar": "مشكلة", "s": "The doctor says it is not a serious problem, and he gives me medicine for three days." } },
+            { "w": "medicine", "ar": "دوا", "alt": { "w": "tablet", "ar": "حبوب", "s": "The doctor says it is not a serious illness, and he gives me tablets for three days." } },
+            { "w": "dentist", "ar": "دكتور أسنان", "alt": { "w": "doctor", "ar": "دكتور", "s": "My sister is a doctor, and she says I must clean my teeth every night." } },
+            { "w": "patient", "ar": "مريض", "alt": { "w": "man", "ar": "راجل", "s": "One man in the waiting room has an injury in his leg, and the nurse takes some blood for a test." } },
+            { "w": "injury", "ar": "إصابة", "alt": { "w": "problem", "ar": "مشكلة", "s": "One patient in the waiting room has a problem in his leg, and the nurse takes some blood for a test." } },
+            { "w": "blood", "ar": "دم", "alt": { "w": "water", "ar": "مية", "s": "One patient in the waiting room has an injury in his leg, and the nurse takes some water for a test." } },
+            { "w": "bone", "ar": "عظمة", "alt": { "w": "leg", "ar": "رجل", "s": "The doctor also looks at my knee and says my leg is fine." } }
+          ]
+        },
+        {
+          "id": "d2p3",
+          "title": "المدينة",
+          "topic": "المدينة",
+          "text": "Our neighbourhood is near the centre, so the streets are always crowded. In the morning there is a big crowd at the bus stop, and the noise from the cars is loud. The public transport is good: a bus comes every ten minutes, and the underground is fast. But the pollution is bad in summer, and people leave rubbish near the park. It is convenient for work, but I want a quiet street.",
+          "targets": [
+            { "w": "neighbourhood", "ar": "الحتة / الحي", "alt": { "w": "area", "ar": "منطقة", "s": "Our area is near the centre, so the streets are always crowded." } },
+            { "w": "crowded", "ar": "مزدحم", "alt": { "w": "full", "ar": "مليان", "s": "Our neighbourhood is near the centre, so the streets are always full." } },
+            { "w": "crowd", "ar": "زحمة ناس", "alt": { "w": "group", "ar": "مجموعة", "s": "In the morning there is a big group at the bus stop, and the noise from the cars is loud." } },
+            { "w": "noise", "ar": "دوشة", "alt": { "w": "sound", "ar": "صوت", "s": "In the morning there is a big crowd at the bus stop, and the sound from the cars is loud." } },
+            { "w": "public", "ar": "عام / للكل", "alt": { "w": "city", "ar": "المدينة", "s": "The city transport is good: a bus comes every ten minutes, and the underground is fast." } },
+            { "w": "transport", "ar": "مواصلات", "alt": { "w": "buses", "ar": "أتوبيسات", "s": "The public buses are good: one comes every ten minutes, and the underground is fast." } },
+            { "w": "underground", "ar": "المترو", "alt": { "w": "train", "ar": "قطر", "s": "The public transport is good: a bus comes every ten minutes, and the train is fast." } },
+            { "w": "pollution", "ar": "تلوّث", "alt": { "w": "air", "ar": "هوا", "s": "But the air is bad in summer, and people leave rubbish near the park." } },
+            { "w": "rubbish", "ar": "زبالة", "alt": { "w": "paper", "ar": "ورق", "s": "But the pollution is bad in summer, and people leave paper near the park." } },
+            { "w": "convenient", "ar": "مناسب / قريب", "alt": { "w": "good", "ar": "كويس", "s": "It is good for work, but I want a quiet street." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "label": "يوم 3",
+      "note": "طلوع لمستوى B1: دراسة وصحاب ونت",
+      "passages": [
+        {
+          "id": "d3p1",
+          "title": "الجامعة",
+          "topic": "الدراسة",
+          "text": "Every week our teacher gives a lecture and one assignment about the environment. I read two books, write a short summary and then revise my notes before the class. I cannot concentrate at home because my brothers play football in the room. My cousin will graduate next year, and she needs a good qualification for her work. Her grade in chemistry is high because she works in the laboratory every Friday. At the end of the year we write a conclusion about our results.",
+          "targets": [
+            { "w": "lecture", "ar": "محاضرة", "alt": { "w": "lesson", "ar": "درس", "s": "Every week our teacher gives a lesson and one assignment about the environment." } },
+            { "w": "assignment", "ar": "تكليف / واجب", "alt": { "w": "test", "ar": "امتحان", "s": "Every week our teacher gives a lecture and one test about the environment." } },
+            { "w": "summary", "ar": "ملخّص", "alt": { "w": "story", "ar": "حكاية", "s": "I read two books, write a short story and then revise my notes before the class." } },
+            { "w": "revise", "ar": "يراجع", "alt": { "w": "read", "ar": "يقرأ", "s": "I read two books, write a short summary and then read my notes before the class." } },
+            { "w": "concentrate", "ar": "يركّز", "alt": { "w": "study", "ar": "يذاكر", "s": "I cannot study at home because my brothers play football in the room." } },
+            { "w": "graduate", "ar": "يتخرّج", "alt": { "w": "finish", "ar": "يخلّص", "s": "My cousin will finish next year, and she needs a good qualification for her work." } },
+            { "w": "qualification", "ar": "شهادة / مؤهل", "alt": { "w": "job", "ar": "شغل", "s": "My cousin will graduate next year, and she needs a good job for her work." } },
+            { "w": "grade", "ar": "درجة", "alt": { "w": "mark", "ar": "درجة", "s": "Her mark in chemistry is high because she works in the laboratory every Friday." } },
+            { "w": "laboratory", "ar": "معمل", "alt": { "w": "office", "ar": "مكتب", "s": "Her grade in chemistry is high because she works in the office every Friday." } },
+            { "w": "conclusion", "ar": "خاتمة / نتيجة", "alt": { "w": "report", "ar": "تقرير", "s": "At the end of the year we write a report about our results." } }
+          ]
+        },
+        {
+          "id": "d3p2",
+          "title": "صحاب",
+          "topic": "الصداقة",
+          "text": "My friend Karim is honest, and I admire that about him. Last month we had a small argument, and he came to apologize the next day. A good friendship needs trust, so I always tell him the truth. He is generous with his time, and he helps me with my English. I am grateful for that. When I fail, he does not laugh; he tries to encourage me. I admit I was wrong about the money, and now I respect him more. My parents are proud of us.",
+          "targets": [
+            { "w": "honest", "ar": "صادق", "alt": { "w": "good", "ar": "كويس", "s": "My friend Karim is good, and I admire that about him." } },
+            { "w": "admire", "ar": "يحبّ فيه / يقدّر", "alt": { "w": "like", "ar": "يحب", "s": "My friend Karim is honest, and I like that about him." } },
+            { "w": "apologize", "ar": "يعتذر", "alt": { "w": "talk", "ar": "يتكلم", "s": "Last month we had a small argument, and he came to talk the next day." } },
+            { "w": "friendship", "ar": "صداقة", "alt": { "w": "friend", "ar": "صاحب", "s": "A good friend needs trust, so I always tell him the truth." } },
+            { "w": "generous", "ar": "كريم", "alt": { "w": "kind", "ar": "طيب", "s": "He is kind with his time, and he helps me with my English." } },
+            { "w": "grateful", "ar": "ممتن", "alt": { "w": "happy", "ar": "مبسوط", "s": "I am happy for that." } },
+            { "w": "encourage", "ar": "يشجّع", "alt": { "w": "help", "ar": "يساعد", "s": "When I fail, he does not laugh; he tries to help me." } },
+            { "w": "admit", "ar": "يعترف", "alt": { "w": "know", "ar": "يعرف", "s": "I know I was wrong about the money, and now I respect him more." } },
+            { "w": "respect", "ar": "يحترم", "alt": { "w": "trust", "ar": "يثق", "s": "I admit I was wrong about the money, and now I trust him more." } },
+            { "w": "proud", "ar": "فخور", "alt": { "w": "happy", "ar": "مبسوط", "s": "My parents are happy about us." } }
+          ]
+        },
+        {
+          "id": "d3p3",
+          "title": "النت",
+          "topic": "الإنترنت",
+          "text": "My laptop is old, and the battery dies after two hours. The connection at home is slow, so the signal is weak in my room. I listen to a podcast about football when I clean my room. Last night I tried to update the software, but the page did not open. I click the button again and wait. Then I switch off the laptop, open my phone and log in to my account. The keyboard on the phone is small, so I make many mistakes.",
+          "targets": [
+            { "w": "battery", "ar": "بطارية", "alt": { "w": "screen", "ar": "شاشة", "s": "My laptop is old, and the screen dies after two hours." } },
+            { "w": "connection", "ar": "اتصال", "alt": { "w": "internet", "ar": "نت", "s": "The internet at home is slow, so the signal is weak in my room." } },
+            { "w": "signal", "ar": "إشارة", "alt": { "w": "network", "ar": "شبكة", "s": "The connection at home is slow, so the network is weak in my room." } },
+            { "w": "podcast", "ar": "بودكاست", "alt": { "w": "song", "ar": "أغنية", "s": "I listen to a song about football when I clean my room." } },
+            { "w": "update", "ar": "يحدّث", "alt": { "w": "open", "ar": "يفتح", "s": "Last night I tried to open the software, but the page did not open." } },
+            { "w": "software", "ar": "برنامج", "alt": { "w": "computer", "ar": "كمبيوتر", "s": "Last night I tried to update the computer, but the page did not open." } },
+            { "w": "click", "ar": "يدوس / يكليك", "alt": { "w": "press", "ar": "يدوس", "s": "I press the button again and wait." } },
+            { "w": "switch", "ar": "يقفل / يبدّل", "alt": { "w": "turn", "ar": "يقفل", "s": "Then I turn off the laptop, open my phone and log in to my account." } },
+            { "w": "account", "ar": "حساب", "alt": { "w": "page", "ar": "صفحة", "s": "Then I switch off the laptop, open my phone and log in to my page." } },
+            { "w": "keyboard", "ar": "كيبورد", "alt": { "w": "screen", "ar": "شاشة", "s": "The screen on the phone is small, so I make many mistakes." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "label": "يوم 4",
+      "note": "B1 أعمق: بيت وإيجار، علاج، مواعيد",
+      "passages": [
+        {
+          "id": "d4p1",
+          "title": "الإيجار",
+          "topic": "البيت والإيجار",
+          "text": "We want to rent a bigger flat near the school, but we cannot afford the price this year. The property has three rooms and a small garage. The accommodation is clean, and the ceiling is high, so the rooms are cool in summer. One window has no curtain, and the fence in the garden is old. The heating works, but it makes a strange noise. The owner says we must pay for any damage.",
+          "targets": [
+            { "w": "rent", "ar": "يأجّر", "alt": { "w": "take", "ar": "يأخد", "s": "We want to take a bigger flat near the school, but we cannot afford the price this year." } },
+            { "w": "afford", "ar": "يقدر يدفع", "alt": { "w": "pay", "ar": "يدفع", "s": "We want to rent a bigger flat near the school, but we cannot pay the price this year." } },
+            { "w": "property", "ar": "عقار", "alt": { "w": "flat", "ar": "شقة", "s": "The flat has three rooms and a small garage." } },
+            { "w": "garage", "ar": "جراج", "alt": { "w": "garden", "ar": "جنينة", "s": "The property has three rooms and a small garden." } },
+            { "w": "accommodation", "ar": "سكن", "alt": { "w": "place", "ar": "مكان", "s": "The place is clean, and the ceiling is high, so the rooms are cool in summer." } },
+            { "w": "ceiling", "ar": "سقف", "alt": { "w": "window", "ar": "شباك", "s": "The accommodation is clean, and the window is high, so the rooms are cool in summer." } },
+            { "w": "curtain", "ar": "ستارة", "alt": { "w": "door", "ar": "باب", "s": "One window has no door, and the fence in the garden is old." } },
+            { "w": "fence", "ar": "سور", "alt": { "w": "tree", "ar": "شجرة", "s": "One window has no curtain, and the tree in the garden is old." } },
+            { "w": "heating", "ar": "تدفئة", "alt": { "w": "cooker", "ar": "بوتاجاز", "s": "The cooker works, but it makes a strange noise." } },
+            { "w": "damage", "ar": "خسارة / تلف", "alt": { "w": "repair", "ar": "تصليح", "s": "The owner says we must pay for any repair." } }
+          ]
+        },
+        {
+          "id": "d4p2",
+          "title": "العلاج",
+          "topic": "الصحة",
+          "text": "My father had an appointment with a new doctor on Monday. The first symptom was a pain in his back, and it was very painful at night. The doctor says he must not injure his muscle again, so he does not carry heavy bags. Sometimes he cannot breathe well when he walks fast. The treatment is simple: some tablets and more rest. He does not need an operation, but he must improve his fitness with slow exercise. Many people suffer from this problem after fifty.",
+          "targets": [
+            { "w": "appointment", "ar": "ميعاد", "alt": { "w": "meeting", "ar": "مقابلة", "s": "My father had a meeting with a new doctor on Monday." } },
+            { "w": "symptom", "ar": "أعراض", "alt": { "w": "sign", "ar": "علامة", "s": "The first sign was a pain in his back, and it was very painful at night." } },
+            { "w": "painful", "ar": "مؤلم", "alt": { "w": "bad", "ar": "وحش", "s": "The first symptom was a pain in his back, and it was very bad at night." } },
+            { "w": "injure", "ar": "يجرح / يصيب", "alt": { "w": "hurt", "ar": "يوجّع", "s": "The doctor says he must not hurt his muscle again, so he does not carry heavy bags." } },
+            { "w": "muscle", "ar": "عضلة", "alt": { "w": "leg", "ar": "رجل", "s": "The doctor says he must not injure his leg again, so he does not carry heavy bags." } },
+            { "w": "breathe", "ar": "يتنفّس", "alt": { "w": "walk", "ar": "يمشي", "s": "Sometimes he cannot walk well when he goes fast." } },
+            { "w": "treatment", "ar": "علاج", "alt": { "w": "plan", "ar": "خطة", "s": "The plan is simple: some tablets and more rest." } },
+            { "w": "operation", "ar": "عملية", "alt": { "w": "test", "ar": "تحليل", "s": "He does not need a test, but he must improve his fitness with slow exercise." } },
+            { "w": "fitness", "ar": "لياقة", "alt": { "w": "health", "ar": "صحة", "s": "He does not need an operation, but he must improve his health with slow exercise." } },
+            { "w": "suffer", "ar": "يعاني", "alt": { "w": "feel", "ar": "يحس", "s": "Many people feel this problem after fifty." } }
+          ]
+        },
+        {
+          "id": "d4p3",
+          "title": "المواعيد",
+          "topic": "الوقت والمواعيد",
+          "text": "My work schedule changes every week. On Monday my shift starts at six, so I leave home early. The departure of the bus is at five twenty, and the arrival at the factory is at five fifty. On a big occasion, like the first day of the month, the queue at the stop is very long, and I must hurry. I regularly check the times on my phone. I rarely take a taxi, because it is expensive. Previously I worked in a shop near my house.",
+          "targets": [
+            { "w": "schedule", "ar": "جدول", "alt": { "w": "plan", "ar": "خطة", "s": "My work plan changes every week." } },
+            { "w": "shift", "ar": "وردية", "alt": { "w": "day", "ar": "يوم", "s": "On Monday my day starts at six, so I leave home early." } },
+            { "w": "departure", "ar": "قيام / مغادرة", "alt": { "w": "start", "ar": "بداية", "s": "The start of the bus is at five twenty, and the arrival at the factory is at five fifty." } },
+            { "w": "arrival", "ar": "وصول", "alt": { "w": "end", "ar": "نهاية", "s": "The departure of the bus is at five twenty, and the end at the factory is at five fifty." } },
+            { "w": "occasion", "ar": "مناسبة", "alt": { "w": "day", "ar": "يوم", "s": "On a big day, like the first of the month, the queue at the stop is very long, and I must hurry." } },
+            { "w": "queue", "ar": "طابور", "alt": { "w": "line", "ar": "صف", "s": "On a big occasion, like the first day of the month, the line at the stop is very long, and I must hurry." } },
+            { "w": "hurry", "ar": "يستعجل", "alt": { "w": "run", "ar": "يجري", "s": "On a big occasion, like the first day of the month, the queue at the stop is very long, and I must run." } },
+            { "w": "regularly", "ar": "بانتظام", "alt": { "w": "always", "ar": "دايمًا", "s": "I always check the times on my phone." } },
+            { "w": "rarely", "ar": "قليل جدًا", "alt": { "w": "never", "ar": "أبدًا", "s": "I never take a taxi, because it is expensive." } },
+            { "w": "previously", "ar": "قبل كده", "alt": { "w": "before", "ar": "قبل", "s": "Before, I worked in a shop near my house." } }
+          ]
+        }
+      ]
+    }
+  ]
+}

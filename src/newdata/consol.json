@@ -1,0 +1,48 @@
+{
+  "consol": [
+    {
+      "after": 5,
+      "from": 1,
+      "to": 5,
+      "passages": [
+        {
+          "id": "c5p1",
+          "title": "أسبوع في البيت",
+          "text": "On Monday I had to borrow a ladder from our neighbour because the fence was broken. My father wanted to repair it, but the oven in the kitchen was broken too, so we invited a man from the store to fix it. The flat is small: the furniture is old, the cupboard is full, and the ceiling in the bedroom is low. We cannot afford to rent a bigger place this year, so we tidy the rooms and put a clean towel in the bathroom every day. The chairs are comfortable, and the heating works. On Friday there was a sale in the city, so I paid in cash for a gift for my sister and put the receipt in my pocket. I save a little every month."
+        },
+        {
+          "id": "c5p2",
+          "title": "شغل وصحة",
+          "text": "My sister wants to apply for a new job. Her boss is kind, but the salary is low, and the training is short. The manager likes her experience, and a colleague from her old office told her to manage her time well. She has an appointment with the dentist on Tuesday because of a pain in her stomach and a high temperature; the doctor says it is not a serious illness and gives her medicine for three days. On Wednesday the bus was crowded, and the noise was loud, so she could not concentrate. The public transport is good, but the pollution in our neighbourhood is bad, and people leave rubbish near the park."
+        },
+        {
+          "id": "c5p3",
+          "title": "دراسة وصحاب",
+          "text": "Every week our teacher gives a lecture and an assignment. I write a summary, revise my notes, and try to concentrate in the laboratory. My cousin will graduate next year, and she needs a qualification, so her grade must be high. My friend Karim is honest, and I admire him: when we had an argument, he came to apologize, and he was generous with his time. I am grateful for his friendship. My work schedule changes every week, and my shift starts at six, so I must hurry to the queue at the stop. I regularly check the time, and I rarely take a taxi."
+        }
+      ]
+    },
+    {
+      "after": 10,
+      "from": 6,
+      "to": 10,
+      "passages": [
+        {
+          "id": "c10p1",
+          "title": "امتحان وشرا",
+          "text": "Before the exam my concentration was poor, and I could not recall the formula. My performance was weak, and I was not confident. I set a realistic expectation for each day, and I was better prepared. On the weekend I bought a new phone: the choice was complicated, so I made a comparison between three shops. One shop gave a guarantee for two years, and the price was reasonable. The consumer has a right to a reduction, but the rules are different. In the end I made a saving, and the brand was the same. Last summer we walked in a rural area: the landscape was vast, a stream ran down the hill, and the slope was steep. We stayed in a remote village."
+        },
+        {
+          "id": "c10p2",
+          "title": "مستشفى وحي",
+          "text": "My uncle had a bad infection in his lung, and the doctor gave him a vaccine. The cure was slow, and he needed therapy. The wound was severe, so they decided on surgery, and he had to recover in bed. The police started an investigation after a serious offence in our street: a neighbour is a suspect, but they have no proof. His family says he is innocent, and they blame the newspaper. Some people accuse him before the trial, and that is not fair. The council wants to construct a new facility in our district, and the construction will take two years. Every resident received a letter."
+        },
+        {
+          "id": "c10p3",
+          "title": "شغل وبيئة ومشروع",
+          "text": "Before the meeting our manager sent a short agenda. My colleague will submit a proposal, and he must justify the cost. Two people oppose the idea, and they explain their perspective. We try to resolve the difference, and the manager will approve the plan only if we accept a clear commitment. At home we agree a budget before the month starts, and we write down every expense. My father says a loan is not always an investment: he took one for the car, and now he has a debt to pay. The river near our town is a threat to the wildlife, and many species are in decline. Our school started a group to preserve the trees and to give shelter to the birds. For my final project I must acquire the data and assess the results: the criterion is clear, and I will demonstrate the outcome to the class."
+        }
+      ]
+    }
+  ]
+}

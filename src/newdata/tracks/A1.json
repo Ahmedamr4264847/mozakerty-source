@@ -1,0 +1,8434 @@
+{
+ "level": "A1",
+ "days": [
+  {
+   "n": 1,
+   "label": "يوم 1",
+   "note": "أول يوم: كلمات بسيطة من البيت والحياة اليومية",
+   "passages": [
+    {
+     "id": "a1d1p1",
+     "title": "البيت والعيلة",
+     "topic": "",
+     "text": "The flat is above a shop. The shop is across the street. My sister is an actress. She loves action films. My brother is an actor too. He does one activity every day: he runs. I add milk to my tea. I write my address on the paper. My father is an adult. He gives me good advice.",
+     "targets": [
+      {
+       "w": "above",
+       "ar": "فوق",
+       "alt": {
+        "w": "over",
+        "ar": "فوق",
+        "s": "The flat is over a shop."
+       }
+      },
+      {
+       "w": "across",
+       "ar": "عبر / في الجهة المقابلة",
+       "alt": {
+        "w": "near",
+        "ar": "قريب من",
+        "s": "The shop is near the street."
+       }
+      },
+      {
+       "w": "actress",
+       "ar": "ممثلة",
+       "alt": {
+        "w": "star",
+        "ar": "نجمة",
+        "s": "My sister is a star."
+       }
+      },
+      {
+       "w": "action",
+       "ar": "أكشن / حركة",
+       "alt": {
+        "w": "fun",
+        "ar": "ممتع",
+        "s": "She loves fun films."
+       }
+      },
+      {
+       "w": "actor",
+       "ar": "ممثل",
+       "alt": {
+        "w": "star",
+        "ar": "نجم",
+        "s": "My brother is a star too."
+       }
+      },
+      {
+       "w": "activity",
+       "ar": "نشاط",
+       "alt": {
+        "w": "sport",
+        "ar": "رياضة",
+        "s": "He does one sport every day: he runs."
+       }
+      },
+      {
+       "w": "add",
+       "ar": "يضيف",
+       "alt": {
+        "w": "put",
+        "ar": "يحط",
+        "s": "I put milk in my tea."
+       }
+      },
+      {
+       "w": "address",
+       "ar": "عنوان",
+       "alt": {
+        "w": "name",
+        "ar": "اسم",
+        "s": "I write my name on the paper."
+       }
+      },
+      {
+       "w": "adult",
+       "ar": "شخص كبير",
+       "alt": {
+        "w": "man",
+        "ar": "راجل",
+        "s": "My father is a man."
+       }
+      },
+      {
+       "w": "advice",
+       "ar": "نصيحة",
+       "alt": {
+        "w": "help",
+        "ar": "مساعدة",
+        "s": "He gives me good help."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d1p2",
+     "title": "يوم عادي",
+     "topic": "",
+     "text": "I am afraid of big dogs. In the afternoon I go to the park. My age is twenty. I came here two years ago. I agree with my mother. The air is clean in the morning. The airport is far from my house. The sea is amazing. My father is angry with me. The cat is a small animal.",
+     "targets": [
+      {
+       "w": "afraid",
+       "ar": "خايف",
+       "alt": {
+        "w": "scared",
+        "ar": "مرعوب",
+        "s": "I am scared of big dogs."
+       }
+      },
+      {
+       "w": "afternoon",
+       "ar": "بعد الضهر",
+       "alt": {
+        "w": "evening",
+        "ar": "بالليل",
+        "s": "In the evening I go to the park."
+       }
+      },
+      {
+       "w": "age",
+       "ar": "عمر",
+       "alt": {
+        "w": "years",
+        "ar": "سنين",
+        "s": "My years are twenty."
+       }
+      },
+      {
+       "w": "ago",
+       "ar": "من زمان / قبل",
+       "alt": {
+        "w": "before",
+        "ar": "قبل",
+        "s": "I came here two years before."
+       }
+      },
+      {
+       "w": "agree",
+       "ar": "يوافق",
+       "alt": {
+        "w": "think",
+        "ar": "يفكر/يشوف",
+        "s": "I think the same as my mother."
+       }
+      },
+      {
+       "w": "air",
+       "ar": "هوا",
+       "alt": {
+        "w": "weather",
+        "ar": "جو",
+        "s": "The weather is clean in the morning."
+       }
+      },
+      {
+       "w": "airport",
+       "ar": "مطار",
+       "alt": {
+        "w": "station",
+        "ar": "محطة",
+        "s": "The station is far from my house."
+       }
+      },
+      {
+       "w": "amazing",
+       "ar": "مذهل",
+       "alt": {
+        "w": "great",
+        "ar": "عظيم",
+        "s": "The sea is great."
+       }
+      },
+      {
+       "w": "angry",
+       "ar": "غضبان",
+       "alt": {
+        "w": "not happy",
+        "ar": "مش مبسوط",
+        "s": "My father is not happy with me."
+       }
+      },
+      {
+       "w": "animal",
+       "ar": "حيوان",
+       "alt": {
+        "w": "pet",
+        "ar": "حيوان بيتي",
+        "s": "The cat is a small pet."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d1p3",
+     "title": "حوالينا",
+     "topic": "",
+     "text": "Our apartment is small. I eat an apple every day. April is a hot month here. This area is quiet. My arm is strong. I like art. I arrive at school at eight. My aunt lives near us. Autumn is cool. My friend is away this week.",
+     "targets": [
+      {
+       "w": "apartment",
+       "ar": "شقة",
+       "alt": {
+        "w": "flat",
+        "ar": "شقة",
+        "s": "Our flat is small."
+       }
+      },
+      {
+       "w": "apple",
+       "ar": "تفاحة",
+       "alt": {
+        "w": "fruit",
+        "ar": "فاكهة",
+        "s": "I eat fruit every day."
+       }
+      },
+      {
+       "w": "april",
+       "ar": "أبريل",
+       "alt": {
+        "w": "may",
+        "ar": "مايو",
+        "s": "May is a hot month here."
+       }
+      },
+      {
+       "w": "area",
+       "ar": "منطقة",
+       "alt": {
+        "w": "place",
+        "ar": "مكان",
+        "s": "This place is quiet."
+       }
+      },
+      {
+       "w": "arm",
+       "ar": "دراع",
+       "alt": {
+        "w": "hand",
+        "ar": "إيد",
+        "s": "My hand is strong."
+       }
+      },
+      {
+       "w": "art",
+       "ar": "فن",
+       "alt": {
+        "w": "music",
+        "ar": "مزيكا",
+        "s": "I like music."
+       }
+      },
+      {
+       "w": "arrive",
+       "ar": "يوصل",
+       "alt": {
+        "w": "come",
+        "ar": "يجي",
+        "s": "I come to school at eight."
+       }
+      },
+      {
+       "w": "aunt",
+       "ar": "خالة / عمة",
+       "alt": {
+        "w": "sister",
+        "ar": "أخت",
+        "s": "My sister lives near us."
+       }
+      },
+      {
+       "w": "autumn",
+       "ar": "الخريف",
+       "alt": {
+        "w": "winter",
+        "ar": "الشتا",
+        "s": "Winter is cool."
+       }
+      },
+      {
+       "w": "away",
+       "ar": "بعيد / مسافر",
+       "alt": {
+        "w": "not here",
+        "ar": "مش موجود",
+        "s": "My friend is not here this week."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "label": "يوم 2",
+   "note": "B1 لا، ده A1: كلمات قصيرة عن البيت والشارع",
+   "passages": [
+    {
+     "id": "a1d2p1",
+     "title": "البيبي والفنان",
+     "topic": "",
+     "text": "The baby is back home. He is not bad today. I read an article about a band. The band plays in August. My friend is an artist. She draws a ball and a banana. I look around the room. I come back at six.",
+     "targets": [
+      {
+       "w": "baby",
+       "ar": "بيبي",
+       "alt": {
+        "w": "child",
+        "ar": "طفل",
+        "s": "The child is back home."
+       }
+      },
+      {
+       "w": "back",
+       "ar": "رجع / ورا",
+       "alt": {
+        "w": "home",
+        "ar": "في البيت",
+        "s": "The baby is home again."
+       }
+      },
+      {
+       "w": "bad",
+       "ar": "وحش",
+       "alt": {
+        "w": "sick",
+        "ar": "عيان",
+        "s": "He is not sick today."
+       }
+      },
+      {
+       "w": "article",
+       "ar": "مقال",
+       "alt": {
+        "w": "story",
+        "ar": "قصة",
+        "s": "I read a story about a band."
+       }
+      },
+      {
+       "w": "band",
+       "ar": "فرقة موسيقية",
+       "alt": {
+        "w": "group",
+        "ar": "مجموعة",
+        "s": "I read an article about a group."
+       }
+      },
+      {
+       "w": "august",
+       "ar": "أغسطس",
+       "alt": {
+        "w": "july",
+        "ar": "يوليو",
+        "s": "The band plays in July."
+       }
+      },
+      {
+       "w": "artist",
+       "ar": "فنان",
+       "alt": {
+        "w": "painter",
+        "ar": "رسام",
+        "s": "My friend is a painter."
+       }
+      },
+      {
+       "w": "ball",
+       "ar": "كورة",
+       "alt": {
+        "w": "circle",
+        "ar": "دايرة",
+        "s": "She draws a circle and a banana."
+       }
+      },
+      {
+       "w": "banana",
+       "ar": "موزة",
+       "alt": {
+        "w": "fruit",
+        "ar": "فاكهة",
+        "s": "She draws a ball and some fruit."
+       }
+      },
+      {
+       "w": "around",
+       "ar": "حوالين",
+       "alt": {
+        "w": "in",
+        "ar": "في",
+        "s": "I look in the room."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d2p2",
+     "title": "بالليل",
+     "topic": "",
+     "text": "The bar is between the shop and the bank. I take a bath every night. My father drinks one beer. He wants to become a teacher. The film will begin at eight. The beginning is slow. The cat is behind the door. The key is below the table. I believe you.",
+     "targets": [
+      {
+       "w": "bar",
+       "ar": "بار / كافيه",
+       "alt": {
+        "w": "cafe",
+        "ar": "كافيه",
+        "s": "The cafe is between the shop and the bank."
+       }
+      },
+      {
+       "w": "bath",
+       "ar": "حمام (استحمام)",
+       "alt": {
+        "w": "shower",
+        "ar": "دش",
+        "s": "I take a shower every night."
+       }
+      },
+      {
+       "w": "beer",
+       "ar": "بيرة",
+       "alt": {
+        "w": "drink",
+        "ar": "شراب",
+        "s": "My father drinks one cold drink."
+       }
+      },
+      {
+       "w": "become",
+       "ar": "يبقى",
+       "alt": {
+        "w": "be",
+        "ar": "يكون",
+        "s": "He wants to be a teacher."
+       }
+      },
+      {
+       "w": "begin",
+       "ar": "يبدأ",
+       "alt": {
+        "w": "start",
+        "ar": "يبدأ",
+        "s": "The film will start at eight."
+       }
+      },
+      {
+       "w": "beginning",
+       "ar": "البداية",
+       "alt": {
+        "w": "start",
+        "ar": "البداية",
+        "s": "The start is slow."
+       }
+      },
+      {
+       "w": "behind",
+       "ar": "ورا",
+       "alt": {
+        "w": "after",
+        "ar": "بعد",
+        "s": "The cat is after the door."
+       }
+      },
+      {
+       "w": "below",
+       "ar": "تحت",
+       "alt": {
+        "w": "under",
+        "ar": "تحت",
+        "s": "The key is under the table."
+       }
+      },
+      {
+       "w": "between",
+       "ar": "بين",
+       "alt": {
+        "w": "near",
+        "ar": "جنب",
+        "s": "The bar is near the shop and the bank."
+       }
+      },
+      {
+       "w": "believe",
+       "ar": "يصدق / يآمن",
+       "alt": {
+        "w": "know",
+        "ar": "يعرف",
+        "s": "I know you are right."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d2p3",
+     "title": "حاجاتي",
+     "topic": "",
+     "text": "I ride my bicycle to work. My bike is old. I pay the bill every month. My birthday is in May. I read a blog about food. My sister is blonde. We go by boat to the island. One boot is wet. I am bored at home. The film is boring.",
+     "targets": [
+      {
+       "w": "bicycle",
+       "ar": "عجلة",
+       "alt": {
+        "w": "bike",
+        "ar": "بسكليتة",
+        "s": "I ride my bike to work."
+       }
+      },
+      {
+       "w": "bike",
+       "ar": "بسكليتة",
+       "alt": {
+        "w": "bicycle",
+        "ar": "عجلة",
+        "s": "My bicycle is old."
+       }
+      },
+      {
+       "w": "bill",
+       "ar": "فاتورة",
+       "alt": {
+        "w": "cost",
+        "ar": "تكلفة",
+        "s": "I pay the cost every month."
+       }
+      },
+      {
+       "w": "birthday",
+       "ar": "عيد ميلاد",
+       "alt": {
+        "w": "party",
+        "ar": "حفلة",
+        "s": "My party is in May."
+       }
+      },
+      {
+       "w": "blog",
+       "ar": "مدونة",
+       "alt": {
+        "w": "page",
+        "ar": "صفحة",
+        "s": "I read a page about food."
+       }
+      },
+      {
+       "w": "blonde",
+       "ar": "شعر أصفر",
+       "alt": {
+        "w": "fair",
+        "ar": "فاتح",
+        "s": "My sister has fair hair."
+       }
+      },
+      {
+       "w": "boat",
+       "ar": "مركب",
+       "alt": {
+        "w": "ship",
+        "ar": "سفينة",
+        "s": "We go by ship to the island."
+       }
+      },
+      {
+       "w": "boot",
+       "ar": "بوت",
+       "alt": {
+        "w": "shoe",
+        "ar": "جزمة",
+        "s": "One shoe is wet."
+       }
+      },
+      {
+       "w": "bored",
+       "ar": "زهقان",
+       "alt": {
+        "w": "tired",
+        "ar": "تعبان",
+        "s": "I am tired at home."
+       }
+      },
+      {
+       "w": "boring",
+       "ar": "ممل",
+       "alt": {
+        "w": "slow",
+        "ar": "بطيء",
+        "s": "The film is slow."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "label": "يوم 3",
+   "note": "A1: عيلة وشغل وحاجات في الشارع",
+   "passages": [
+    {
+     "id": "a1d3p1",
+     "title": "عيلتي",
+     "topic": "",
+     "text": "My sister was born in May. Both my parents work here. I want a bottle of water. The boy is my friend. Her boyfriend is a teacher. Do not break the glass. Please bring your book. My bag is brown. They build a new school. The building is tall.",
+     "targets": [
+      {
+       "w": "born",
+       "ar": "اتولد",
+       "alt": {
+        "w": "from",
+        "ar": "من",
+        "s": "My sister is from May."
+       }
+      },
+      {
+       "w": "both",
+       "ar": "الاتنين",
+       "alt": {
+        "w": "all",
+        "ar": "كل",
+        "s": "All my parents work here."
+       }
+      },
+      {
+       "w": "bottle",
+       "ar": "إزازة",
+       "alt": {
+        "w": "glass",
+        "ar": "كوباية",
+        "s": "I want a glass of water."
+       }
+      },
+      {
+       "w": "boy",
+       "ar": "ولد",
+       "alt": {
+        "w": "kid",
+        "ar": "طفل",
+        "s": "The kid is my friend."
+       }
+      },
+      {
+       "w": "boyfriend",
+       "ar": "صاحبها / حبيبها",
+       "alt": {
+        "w": "friend",
+        "ar": "صاحب",
+        "s": "Her friend is a teacher."
+       }
+      },
+      {
+       "w": "break",
+       "ar": "يكسر",
+       "alt": {
+        "w": "hit",
+        "ar": "يخبط",
+        "s": "Do not hit the glass."
+       }
+      },
+      {
+       "w": "bring",
+       "ar": "يجيب",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "Please take your book."
+       }
+      },
+      {
+       "w": "brown",
+       "ar": "بني",
+       "alt": {
+        "w": "dark",
+        "ar": "غامق",
+        "s": "My bag is dark."
+       }
+      },
+      {
+       "w": "build",
+       "ar": "يبني",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "They make a new school."
+       }
+      },
+      {
+       "w": "building",
+       "ar": "مبنى",
+       "alt": {
+        "w": "house",
+        "ar": "بيت",
+        "s": "The house is tall."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d3p2",
+     "title": "شغل وكافيه",
+     "topic": "",
+     "text": "My father has a small business. He is busy today. I put butter on my bread. Bye, see you later. We meet in a cafe. The cake is sweet. I call my mother every day. My camera is new. Cairo is the capital. I pay by card.",
+     "targets": [
+      {
+       "w": "business",
+       "ar": "شغل / بيزنس",
+       "alt": {
+        "w": "work",
+        "ar": "شغل",
+        "s": "My father has a small work."
+       }
+      },
+      {
+       "w": "busy",
+       "ar": "مشغول",
+       "alt": {
+        "w": "working",
+        "ar": "بيشتغل",
+        "s": "He is working today."
+       }
+      },
+      {
+       "w": "butter",
+       "ar": "زبدة",
+       "alt": {
+        "w": "cheese",
+        "ar": "جبنة",
+        "s": "I put cheese on my bread."
+       }
+      },
+      {
+       "w": "bye",
+       "ar": "سلام",
+       "alt": {
+        "w": "goodbye",
+        "ar": "مع السلامة",
+        "s": "Goodbye, see you later."
+       }
+      },
+      {
+       "w": "cafe",
+       "ar": "كافيه",
+       "alt": {
+        "w": "shop",
+        "ar": "محل",
+        "s": "We meet in a shop."
+       }
+      },
+      {
+       "w": "cake",
+       "ar": "تورتة",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "The food is sweet."
+       }
+      },
+      {
+       "w": "call",
+       "ar": "يتصل",
+       "alt": {
+        "w": "ring",
+        "ar": "يرن",
+        "s": "I ring my mother every day."
+       }
+      },
+      {
+       "w": "camera",
+       "ar": "كاميرا",
+       "alt": {
+        "w": "phone",
+        "ar": "تليفون",
+        "s": "My phone is new."
+       }
+      },
+      {
+       "w": "capital",
+       "ar": "عاصمة",
+       "alt": {
+        "w": "city",
+        "ar": "مدينة",
+        "s": "Cairo is a big city."
+       }
+      },
+      {
+       "w": "card",
+       "ar": "كارت",
+       "alt": {
+        "w": "cash",
+        "ar": "كاش",
+        "s": "I pay by cash."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d3p3",
+     "title": "حاجات صغيرة",
+     "topic": "",
+     "text": "She wants a career in art. I eat a carrot every week. I have one cent in my hand. The shop is in the centre. This house is a century old. Sit on the chair. Look at the chart. Please check my work. The child is happy. I love chocolate.",
+     "targets": [
+      {
+       "w": "career",
+       "ar": "مستقبل عملي / كارير",
+       "alt": {
+        "w": "job",
+        "ar": "وظيفة",
+        "s": "She wants a job in art."
+       }
+      },
+      {
+       "w": "carrot",
+       "ar": "جزراية",
+       "alt": {
+        "w": "apple",
+        "ar": "تفاحة",
+        "s": "I eat an apple every week."
+       }
+      },
+      {
+       "w": "cent",
+       "ar": "سنت",
+       "alt": {
+        "w": "coin",
+        "ar": "عملة",
+        "s": "I have one coin in my hand."
+       }
+      },
+      {
+       "w": "centre",
+       "ar": "وسط / مركز",
+       "alt": {
+        "w": "middle",
+        "ar": "نص",
+        "s": "The shop is in the middle."
+       }
+      },
+      {
+       "w": "century",
+       "ar": "قرن",
+       "alt": {
+        "w": "years",
+        "ar": "سنين",
+        "s": "This house is many years old."
+       }
+      },
+      {
+       "w": "chair",
+       "ar": "كرسي",
+       "alt": {
+        "w": "seat",
+        "ar": "مقعد",
+        "s": "Sit on the seat."
+       }
+      },
+      {
+       "w": "chart",
+       "ar": "رسم بياني / جدول",
+       "alt": {
+        "w": "picture",
+        "ar": "صورة",
+        "s": "Look at the picture."
+       }
+      },
+      {
+       "w": "check",
+       "ar": "يتأكد / يراجع",
+       "alt": {
+        "w": "look at",
+        "ar": "يبص على",
+        "s": "Please look at my work."
+       }
+      },
+      {
+       "w": "child",
+       "ar": "طفل",
+       "alt": {
+        "w": "boy",
+        "ar": "ولد",
+        "s": "The boy is happy."
+       }
+      },
+      {
+       "w": "chocolate",
+       "ar": "شوكولاتة",
+       "alt": {
+        "w": "cake",
+        "ar": "تورتة",
+        "s": "I love cake."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "label": "يوم 4",
+   "note": "A1: كلمات البيت والأكل والمواصلات",
+   "passages": [
+    {
+     "id": "a1d4p1",
+     "title": "سؤال وجواب",
+     "topic": "",
+     "text": "I ask a question. You answer me. My bag is black. The bank is near here. The bathroom is small. The beach is beautiful. My bed is soft. My bedroom is warm. This is the best day.",
+     "targets": [
+      {
+       "w": "ask",
+       "ar": "يسأل",
+       "alt": {
+        "w": "say",
+        "ar": "يقول",
+        "s": "I say a question."
+       }
+      },
+      {
+       "w": "answer",
+       "ar": "يرد",
+       "alt": {
+        "w": "tell",
+        "ar": "يقول",
+        "s": "You tell me."
+       }
+      },
+      {
+       "w": "bag",
+       "ar": "شنطة",
+       "alt": {
+        "w": "box",
+        "ar": "صندوق",
+        "s": "My box is black."
+       }
+      },
+      {
+       "w": "bank",
+       "ar": "بنك",
+       "alt": {
+        "w": "shop",
+        "ar": "محل",
+        "s": "The shop is near here."
+       }
+      },
+      {
+       "w": "bathroom",
+       "ar": "حمام",
+       "alt": {
+        "w": "room",
+        "ar": "أوضة",
+        "s": "The room is small."
+       }
+      },
+      {
+       "w": "beach",
+       "ar": "بحر / شاطئ",
+       "alt": {
+        "w": "sea",
+        "ar": "بحر",
+        "s": "The sea is beautiful."
+       }
+      },
+      {
+       "w": "beautiful",
+       "ar": "جميل",
+       "alt": {
+        "w": "nice",
+        "ar": "لطيف",
+        "s": "The beach is nice."
+       }
+      },
+      {
+       "w": "bed",
+       "ar": "سرير",
+       "alt": {
+        "w": "chair",
+        "ar": "كرسي",
+        "s": "My chair is soft."
+       }
+      },
+      {
+       "w": "bedroom",
+       "ar": "أوضة النوم",
+       "alt": {
+        "w": "room",
+        "ar": "أوضة",
+        "s": "My room is warm."
+       }
+      },
+      {
+       "w": "best",
+       "ar": "الأحسن",
+       "alt": {
+        "w": "great",
+        "ar": "عظيم",
+        "s": "This is a great day."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d4p2",
+     "title": "يوم أحسن",
+     "topic": "",
+     "text": "Today is better than yesterday. My city is big. A bird is on the tree. My cat is black. My shirt is blue. My body is strong. This book is good. The box is open. I eat bread. Breakfast is at eight.",
+     "targets": [
+      {
+       "w": "better",
+       "ar": "أحسن",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "Today is good, not like yesterday."
+       }
+      },
+      {
+       "w": "big",
+       "ar": "كبير",
+       "alt": {
+        "w": "large",
+        "ar": "واسع",
+        "s": "My city is large."
+       }
+      },
+      {
+       "w": "bird",
+       "ar": "عصفورة",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "An animal is on the tree."
+       }
+      },
+      {
+       "w": "black",
+       "ar": "أسود",
+       "alt": {
+        "w": "dark",
+        "ar": "غامق",
+        "s": "My cat is dark."
+       }
+      },
+      {
+       "w": "blue",
+       "ar": "أزرق",
+       "alt": {
+        "w": "light",
+        "ar": "فاتح",
+        "s": "My shirt is light blue."
+       }
+      },
+      {
+       "w": "body",
+       "ar": "جسم",
+       "alt": {
+        "w": "arm",
+        "ar": "دراع",
+        "s": "My arm is strong."
+       }
+      },
+      {
+       "w": "book",
+       "ar": "كتاب",
+       "alt": {
+        "w": "story",
+        "ar": "قصة",
+        "s": "This story is good."
+       }
+      },
+      {
+       "w": "box",
+       "ar": "صندوق",
+       "alt": {
+        "w": "bag",
+        "ar": "شنطة",
+        "s": "The bag is open."
+       }
+      },
+      {
+       "w": "bread",
+       "ar": "عيش",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I eat food."
+       }
+      },
+      {
+       "w": "breakfast",
+       "ar": "فطار",
+       "alt": {
+        "w": "lunch",
+        "ar": "غدا",
+        "s": "Lunch is at eight."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d4p3",
+     "title": "في الشارع",
+     "topic": "",
+     "text": "My brother is a doctor. I go by bus. I buy milk every day. My car is old. I carry a heavy bag. The cat is sleeping. I climb the tree. This shop is cheap. I like cheese. We eat chicken on Friday.",
+     "targets": [
+      {
+       "w": "brother",
+       "ar": "أخ",
+       "alt": {
+        "w": "sister",
+        "ar": "أخت",
+        "s": "My sister is a doctor."
+       }
+      },
+      {
+       "w": "bus",
+       "ar": "أتوبيس",
+       "alt": {
+        "w": "train",
+        "ar": "قطر",
+        "s": "I go by train."
+       }
+      },
+      {
+       "w": "buy",
+       "ar": "يشتري",
+       "alt": {
+        "w": "get",
+        "ar": "يجيب",
+        "s": "I get milk every day."
+       }
+      },
+      {
+       "w": "car",
+       "ar": "عربية",
+       "alt": {
+        "w": "bike",
+        "ar": "بسكليتة",
+        "s": "My bike is old."
+       }
+      },
+      {
+       "w": "carry",
+       "ar": "يشيل",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take a heavy bag."
+       }
+      },
+      {
+       "w": "cat",
+       "ar": "قطة",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "The animal is sleeping."
+       }
+      },
+      {
+       "w": "climb",
+       "ar": "يتسلق",
+       "alt": {
+        "w": "go up",
+        "ar": "يطلع",
+        "s": "I go up the tree."
+       }
+      },
+      {
+       "w": "cheap",
+       "ar": "رخيص",
+       "alt": {
+        "w": "low",
+        "ar": "قليل",
+        "s": "This shop is low in price."
+       }
+      },
+      {
+       "w": "cheese",
+       "ar": "جبنة",
+       "alt": {
+        "w": "butter",
+        "ar": "زبدة",
+        "s": "I like butter."
+       }
+      },
+      {
+       "w": "chicken",
+       "ar": "فراخ",
+       "alt": {
+        "w": "meat",
+        "ar": "لحمة",
+        "s": "We eat meat on Friday."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "label": "يوم 5",
+   "note": "A1: المدينة والدراسة والحياة اليومية",
+   "passages": [
+    {
+     "id": "a1d5p1",
+     "title": "صباح في المدينة",
+     "topic": "",
+     "text": "I change my shirt. I choose a book. The cinema is near. My city is big. My class is at nine. The classroom is clean. My room is clean. The clock is on the wall. I close the door. My clothes are new.",
+     "targets": [
+      {
+       "w": "change",
+       "ar": "يغير",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "I make a new plan."
+       }
+      },
+      {
+       "w": "choose",
+       "ar": "يختار",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take a book."
+       }
+      },
+      {
+       "w": "cinema",
+       "ar": "سينما",
+       "alt": {
+        "w": "club",
+        "ar": "نادي",
+        "s": "The club is near."
+       }
+      },
+      {
+       "w": "city",
+       "ar": "مدينة",
+       "alt": {
+        "w": "town",
+        "ar": "بلد",
+        "s": "My town is big."
+       }
+      },
+      {
+       "w": "class",
+       "ar": "حصة / فصل",
+       "alt": {
+        "w": "lesson",
+        "ar": "درس",
+        "s": "My lesson is at nine."
+       }
+      },
+      {
+       "w": "classroom",
+       "ar": "فصل",
+       "alt": {
+        "w": "room",
+        "ar": "أوضة",
+        "s": "The room is clean."
+       }
+      },
+      {
+       "w": "clean",
+       "ar": "نضيف",
+       "alt": {
+        "w": "new",
+        "ar": "جديد",
+        "s": "My room is new."
+       }
+      },
+      {
+       "w": "clock",
+       "ar": "ساعة حيطة",
+       "alt": {
+        "w": "watch",
+        "ar": "ساعة إيد",
+        "s": "The watch is on the wall."
+       }
+      },
+      {
+       "w": "close",
+       "ar": "يقفل",
+       "alt": {
+        "w": "shut",
+        "ar": "يسكر",
+        "s": "I shut the door."
+       }
+      },
+      {
+       "w": "clothes",
+       "ar": "هدوم",
+       "alt": {
+        "w": "shirt",
+        "ar": "قميص",
+        "s": "My shirt is new."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d5p2",
+     "title": "قهوة الصبح",
+     "topic": "",
+     "text": "My club is small. My coat is warm. I drink coffee. The water is cold. My college is far. Blue is my colour. This name is common. My company is big. I compare two books. My work is complete.",
+     "targets": [
+      {
+       "w": "club",
+       "ar": "نادي",
+       "alt": {
+        "w": "team",
+        "ar": "فريق",
+        "s": "My team is small."
+       }
+      },
+      {
+       "w": "coat",
+       "ar": "بالطو",
+       "alt": {
+        "w": "jacket",
+        "ar": "جاكت",
+        "s": "My jacket is warm."
+       }
+      },
+      {
+       "w": "coffee",
+       "ar": "قهوة",
+       "alt": {
+        "w": "tea",
+        "ar": "شاي",
+        "s": "I drink tea."
+       }
+      },
+      {
+       "w": "cold",
+       "ar": "بارد / برد",
+       "alt": {
+        "w": "cool",
+        "ar": "ساقع",
+        "s": "The water is cool."
+       }
+      },
+      {
+       "w": "college",
+       "ar": "كلية",
+       "alt": {
+        "w": "school",
+        "ar": "مدرسة",
+        "s": "My school is far."
+       }
+      },
+      {
+       "w": "colour",
+       "ar": "لون",
+       "alt": {
+        "w": "red",
+        "ar": "أحمر",
+        "s": "Red is my colour."
+       }
+      },
+      {
+       "w": "common",
+       "ar": "شائع",
+       "alt": {
+        "w": "normal",
+        "ar": "عادي",
+        "s": "This name is normal here."
+       }
+      },
+      {
+       "w": "company",
+       "ar": "شركة",
+       "alt": {
+        "w": "shop",
+        "ar": "محل",
+        "s": "My shop is big."
+       }
+      },
+      {
+       "w": "compare",
+       "ar": "يقارن",
+       "alt": {
+        "w": "see",
+        "ar": "يشوف",
+        "s": "I see two books."
+       }
+      },
+      {
+       "w": "complete",
+       "ar": "كامل / يخلص",
+       "alt": {
+        "w": "finish",
+        "ar": "يخلص",
+        "s": "I finish my work."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d5p3",
+     "title": "حفلة الليل",
+     "topic": "",
+     "text": "My computer is new. The concert is tonight. We have a conversation. I cook rice. Cooking is easy. The air is cool. My answer is correct. The cost is high. Egypt is my country. My cousin is here.",
+     "targets": [
+      {
+       "w": "computer",
+       "ar": "كمبيوتر",
+       "alt": {
+        "w": "phone",
+        "ar": "موبايل",
+        "s": "My phone is new."
+       }
+      },
+      {
+       "w": "concert",
+       "ar": "حفلة موسيقى",
+       "alt": {
+        "w": "party",
+        "ar": "حفلة",
+        "s": "The party is tonight."
+       }
+      },
+      {
+       "w": "conversation",
+       "ar": "كلام / حوار",
+       "alt": {
+        "w": "talk",
+        "ar": "كلام",
+        "s": "We have a talk."
+       }
+      },
+      {
+       "w": "cook",
+       "ar": "يطبخ",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "I make rice."
+       }
+      },
+      {
+       "w": "cooking",
+       "ar": "طبخ",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "Food is easy for me."
+       }
+      },
+      {
+       "w": "cool",
+       "ar": "ساقع",
+       "alt": {
+        "w": "cold",
+        "ar": "بارد",
+        "s": "The air is cold."
+       }
+      },
+      {
+       "w": "correct",
+       "ar": "صح",
+       "alt": {
+        "w": "right",
+        "ar": "مظبوط",
+        "s": "My answer is right."
+       }
+      },
+      {
+       "w": "cost",
+       "ar": "تكلفة / سعر",
+       "alt": {
+        "w": "price",
+        "ar": "سعر",
+        "s": "The price is high."
+       }
+      },
+      {
+       "w": "country",
+       "ar": "بلد",
+       "alt": {
+        "w": "city",
+        "ar": "مدينة",
+        "s": "Cairo is my city."
+       }
+      },
+      {
+       "w": "cousin",
+       "ar": "ابن العم / ابن الخال",
+       "alt": {
+        "w": "brother",
+        "ar": "أخ",
+        "s": "My brother is here."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "label": "يوم 6",
+   "note": "A1: الأكل والعيلة والحياة اليومية",
+   "passages": [
+    {
+     "id": "a1d6p1",
+     "title": "كورس وصحاب",
+     "topic": "",
+     "text": "I take a course. A cow is on the farm. I like cream. I create a new page. Egypt has a long culture. This cup is small. The customer is happy. I cut the bread. My dad is at home. We dance at the party.",
+     "targets": [
+      {
+       "w": "course",
+       "ar": "كورس",
+       "alt": {
+        "w": "class",
+        "ar": "درس",
+        "s": "I take a class."
+       }
+      },
+      {
+       "w": "cow",
+       "ar": "بقرة",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "An animal is on the farm."
+       }
+      },
+      {
+       "w": "cream",
+       "ar": "كريمة",
+       "alt": {
+        "w": "milk",
+        "ar": "لبن",
+        "s": "I like milk."
+       }
+      },
+      {
+       "w": "create",
+       "ar": "يعمل / ينشئ",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "I make a new page."
+       }
+      },
+      {
+       "w": "culture",
+       "ar": "ثقافة",
+       "alt": {
+        "w": "history",
+        "ar": "تاريخ",
+        "s": "Egypt has a long history."
+       }
+      },
+      {
+       "w": "cup",
+       "ar": "كوباية",
+       "alt": {
+        "w": "glass",
+        "ar": "كوباية",
+        "s": "This glass is small."
+       }
+      },
+      {
+       "w": "customer",
+       "ar": "عميل",
+       "alt": {
+        "w": "buyer",
+        "ar": "شاري",
+        "s": "The buyer is happy."
+       }
+      },
+      {
+       "w": "cut",
+       "ar": "يقطع",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "I make the bread."
+       }
+      },
+      {
+       "w": "dad",
+       "ar": "بابا",
+       "alt": {
+        "w": "father",
+        "ar": "أب",
+        "s": "My father is at home."
+       }
+      },
+      {
+       "w": "dance",
+       "ar": "يرقص",
+       "alt": {
+        "w": "sing",
+        "ar": "يغني",
+        "s": "We sing at the party."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d6p2",
+     "title": "رقص وسؤال",
+     "topic": "",
+     "text": "She is a good dancer. Dancing is fun. The road is dangerous. My room is dark. The date is today. My daughter is five. This day is good. My friend is dear to me. December is cold. I decide now.",
+     "targets": [
+      {
+       "w": "dancer",
+       "ar": "رقاصة",
+       "alt": {
+        "w": "singer",
+        "ar": "مغنية",
+        "s": "She is a good singer."
+       }
+      },
+      {
+       "w": "dancing",
+       "ar": "رقص",
+       "alt": {
+        "w": "music",
+        "ar": "مزيكا",
+        "s": "Music is fun."
+       }
+      },
+      {
+       "w": "dangerous",
+       "ar": "خطير",
+       "alt": {
+        "w": "bad",
+        "ar": "وحش",
+        "s": "The road is bad."
+       }
+      },
+      {
+       "w": "dark",
+       "ar": "ضلمة / غامق",
+       "alt": {
+        "w": "black",
+        "ar": "أسود",
+        "s": "My room is black."
+       }
+      },
+      {
+       "w": "date",
+       "ar": "تاريخ",
+       "alt": {
+        "w": "day",
+        "ar": "يوم",
+        "s": "The day is today."
+       }
+      },
+      {
+       "w": "daughter",
+       "ar": "بنت",
+       "alt": {
+        "w": "son",
+        "ar": "ابن",
+        "s": "My son is five."
+       }
+      },
+      {
+       "w": "day",
+       "ar": "يوم",
+       "alt": {
+        "w": "morning",
+        "ar": "صبح",
+        "s": "This morning is good."
+       }
+      },
+      {
+       "w": "dear",
+       "ar": "غالي",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "My friend is good to me."
+       }
+      },
+      {
+       "w": "december",
+       "ar": "ديسمبر",
+       "alt": {
+        "w": "winter",
+        "ar": "شتا",
+        "s": "Winter is cold."
+       }
+      },
+      {
+       "w": "decide",
+       "ar": "يقرر",
+       "alt": {
+        "w": "choose",
+        "ar": "يختار",
+        "s": "I choose now."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d6p3",
+     "title": "أكل وحكاية",
+     "topic": "",
+     "text": "The food is delicious. I describe my room. This is a short description. I like this design. My desk is clean. Tell me one detail. We read a dialogue. I use a dictionary. Old trees die. My diet is simple.",
+     "targets": [
+      {
+       "w": "delicious",
+       "ar": "لذيذ",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "The food is good."
+       }
+      },
+      {
+       "w": "describe",
+       "ar": "يوصف",
+       "alt": {
+        "w": "talk about",
+        "ar": "يتكلم عن",
+        "s": "I talk about my room."
+       }
+      },
+      {
+       "w": "description",
+       "ar": "وصف",
+       "alt": {
+        "w": "story",
+        "ar": "قصة",
+        "s": "This is a short story."
+       }
+      },
+      {
+       "w": "design",
+       "ar": "تصميم / شكل",
+       "alt": {
+        "w": "colour",
+        "ar": "لون",
+        "s": "I like this colour."
+       }
+      },
+      {
+       "w": "desk",
+       "ar": "مكتب",
+       "alt": {
+        "w": "table",
+        "ar": "ترابيزة",
+        "s": "My table is clean."
+       }
+      },
+      {
+       "w": "detail",
+       "ar": "تفصيلة",
+       "alt": {
+        "w": "part",
+        "ar": "جزء",
+        "s": "Tell me one part."
+       }
+      },
+      {
+       "w": "dialogue",
+       "ar": "حوار",
+       "alt": {
+        "w": "conversation",
+        "ar": "كلام",
+        "s": "We read a conversation."
+       }
+      },
+      {
+       "w": "dictionary",
+       "ar": "قاموس",
+       "alt": {
+        "w": "book",
+        "ar": "كتاب",
+        "s": "I use a book."
+       }
+      },
+      {
+       "w": "die",
+       "ar": "يموت",
+       "alt": {
+        "w": "end",
+        "ar": "يخلص",
+        "s": "Old trees end."
+       }
+      },
+      {
+       "w": "diet",
+       "ar": "أكل / نظام أكل",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "My food is simple."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "label": "يوم 7",
+   "note": "A1: البيت والناس والروتين",
+   "passages": [
+    {
+     "id": "a1d7p1",
+     "title": "فرق واضح",
+     "topic": "",
+     "text": "I see a difference. My phone is different. This test is difficult. Dinner is at eight. My shirt is dirty. We discuss the plan. This dish is good. My doctor is kind. My dog is small. One dollar is enough.",
+     "targets": [
+      {
+       "w": "difference",
+       "ar": "فرق",
+       "alt": {
+        "w": "change",
+        "ar": "تغيير",
+        "s": "I see a change."
+       }
+      },
+      {
+       "w": "different",
+       "ar": "مختلف",
+       "alt": {
+        "w": "new",
+        "ar": "جديد",
+        "s": "My phone is new."
+       }
+      },
+      {
+       "w": "difficult",
+       "ar": "صعب",
+       "alt": {
+        "w": "hard",
+        "ar": "صعب",
+        "s": "This test is hard."
+       }
+      },
+      {
+       "w": "dinner",
+       "ar": "عشا",
+       "alt": {
+        "w": "lunch",
+        "ar": "غدا",
+        "s": "Lunch is at eight."
+       }
+      },
+      {
+       "w": "dirty",
+       "ar": "وسخ",
+       "alt": {
+        "w": "old",
+        "ar": "قديم",
+        "s": "My shirt is old."
+       }
+      },
+      {
+       "w": "discuss",
+       "ar": "يناقش",
+       "alt": {
+        "w": "talk about",
+        "ar": "يتكلم عن",
+        "s": "We talk about the plan."
+       }
+      },
+      {
+       "w": "dish",
+       "ar": "طبق",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "This food is good."
+       }
+      },
+      {
+       "w": "doctor",
+       "ar": "دكتور",
+       "alt": {
+        "w": "nurse",
+        "ar": "ممرضة",
+        "s": "My nurse is kind."
+       }
+      },
+      {
+       "w": "dog",
+       "ar": "كلب",
+       "alt": {
+        "w": "cat",
+        "ar": "قطة",
+        "s": "My cat is small."
+       }
+      },
+      {
+       "w": "dollar",
+       "ar": "دولار",
+       "alt": {
+        "w": "money",
+        "ar": "فلوس",
+        "s": "One money note is enough."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d7p2",
+     "title": "في البيت",
+     "topic": "",
+     "text": "The door is open. My room is downstairs. I draw a house. My dress is blue. I drink water. I drive a car. The driver is here. I sleep during the day. Each book is new. My ear is cold.",
+     "targets": [
+      {
+       "w": "door",
+       "ar": "باب",
+       "alt": {
+        "w": "window",
+        "ar": "شباك",
+        "s": "The window is open."
+       }
+      },
+      {
+       "w": "downstairs",
+       "ar": "تحت",
+       "alt": {
+        "w": "inside",
+        "ar": "جوه",
+        "s": "My room is inside."
+       }
+      },
+      {
+       "w": "draw",
+       "ar": "يرسم",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "I make a house."
+       }
+      },
+      {
+       "w": "dress",
+       "ar": "فستان",
+       "alt": {
+        "w": "shirt",
+        "ar": "قميص",
+        "s": "My shirt is blue."
+       }
+      },
+      {
+       "w": "drink",
+       "ar": "يشرب",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take water."
+       }
+      },
+      {
+       "w": "drive",
+       "ar": "يسوق",
+       "alt": {
+        "w": "go",
+        "ar": "يروح",
+        "s": "I go by car."
+       }
+      },
+      {
+       "w": "driver",
+       "ar": "سواق",
+       "alt": {
+        "w": "man",
+        "ar": "راجل",
+        "s": "The man is here."
+       }
+      },
+      {
+       "w": "during",
+       "ar": "خلال",
+       "alt": {
+        "w": "in",
+        "ar": "في",
+        "s": "I sleep in the day."
+       }
+      },
+      {
+       "w": "each",
+       "ar": "كل واحد",
+       "alt": {
+        "w": "every",
+        "ar": "كل",
+        "s": "Every book is new."
+       }
+      },
+      {
+       "w": "ear",
+       "ar": "ودن",
+       "alt": {
+        "w": "eye",
+        "ar": "عين",
+        "s": "My eye is cold."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d7p3",
+     "title": "صبح بدري",
+     "topic": "",
+     "text": "I get up early. The sun is in the east. This book is easy. I eat rice. I eat one egg. My brother is eighteen. My father is eighty. An elephant is big. My class is at eleven. What else do you want?",
+     "targets": [
+      {
+       "w": "early",
+       "ar": "بدري",
+       "alt": {
+        "w": "first",
+        "ar": "الأول",
+        "s": "I get up first."
+       }
+      },
+      {
+       "w": "east",
+       "ar": "شرق",
+       "alt": {
+        "w": "west",
+        "ar": "غرب",
+        "s": "The sun is in the west."
+       }
+      },
+      {
+       "w": "easy",
+       "ar": "سهل",
+       "alt": {
+        "w": "simple",
+        "ar": "بسيط",
+        "s": "This book is simple."
+       }
+      },
+      {
+       "w": "eat",
+       "ar": "ياكل",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take rice."
+       }
+      },
+      {
+       "w": "egg",
+       "ar": "بيضة",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I take one food."
+       }
+      },
+      {
+       "w": "eighteen",
+       "ar": "تمانتاشر",
+       "alt": {
+        "w": "twenty",
+        "ar": "عشرين",
+        "s": "My brother is twenty."
+       }
+      },
+      {
+       "w": "eighty",
+       "ar": "تمانين",
+       "alt": {
+        "w": "ninety",
+        "ar": "تسعين",
+        "s": "My father is ninety."
+       }
+      },
+      {
+       "w": "elephant",
+       "ar": "فيل",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "An animal is big."
+       }
+      },
+      {
+       "w": "eleven",
+       "ar": "حداشر",
+       "alt": {
+        "w": "twelve",
+        "ar": "اتناشر",
+        "s": "My class is at twelve."
+       }
+      },
+      {
+       "w": "else",
+       "ar": "تاني / كمان",
+       "alt": {
+        "w": "more",
+        "ar": "أكتر",
+        "s": "What more do you want?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "label": "يوم 8",
+   "note": "A1: كلام يومي وحاجات حوالينا",
+   "passages": [
+    {
+     "id": "a1d8p1",
+     "title": "إيميل وحفلة",
+     "topic": "",
+     "text": "I write an email. The film has an end. I enjoy my day. The water is enough. I have one euro. Even my dad is here. The evening is cool. This event is big. Do you ever go there? Everybody is happy.",
+     "targets": [
+      {
+       "w": "email",
+       "ar": "إيميل",
+       "alt": {
+        "w": "letter",
+        "ar": "جواب",
+        "s": "I write a letter."
+       }
+      },
+      {
+       "w": "end",
+       "ar": "آخر / نهاية",
+       "alt": {
+        "w": "last part",
+        "ar": "آخر جزء",
+        "s": "The film has a last part."
+       }
+      },
+      {
+       "w": "enjoy",
+       "ar": "يستمتع",
+       "alt": {
+        "w": "like",
+        "ar": "يحب",
+        "s": "I like my day."
+       }
+      },
+      {
+       "w": "enough",
+       "ar": "كفاية",
+       "alt": {
+        "w": "a lot",
+        "ar": "كتير",
+        "s": "The water is a lot."
+       }
+      },
+      {
+       "w": "euro",
+       "ar": "يورو",
+       "alt": {
+        "w": "money",
+        "ar": "فلوس",
+        "s": "I have one money note."
+       }
+      },
+      {
+       "w": "even",
+       "ar": "حتى",
+       "alt": {
+        "w": "also",
+        "ar": "كمان",
+        "s": "Also my dad is here."
+       }
+      },
+      {
+       "w": "evening",
+       "ar": "بالليل",
+       "alt": {
+        "w": "night",
+        "ar": "ليل",
+        "s": "The night is cool."
+       }
+      },
+      {
+       "w": "event",
+       "ar": "حدث",
+       "alt": {
+        "w": "party",
+        "ar": "حفلة",
+        "s": "This party is big."
+       }
+      },
+      {
+       "w": "ever",
+       "ar": "أبدا / في يوم",
+       "alt": {
+        "w": "before",
+        "ar": "قبل كده",
+        "s": "Did you go there before?"
+       }
+      },
+      {
+       "w": "everybody",
+       "ar": "الكل",
+       "alt": {
+        "w": "all",
+        "ar": "كلهم",
+        "s": "All are happy."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d8p2",
+     "title": "امتحان",
+     "topic": "",
+     "text": "Everyone is here. Everything is ready. My exam is on Monday. This is an example. I am excited today. The film is exciting. I do exercise. My phone is expensive. I explain the rule. I have extra time.",
+     "targets": [
+      {
+       "w": "everyone",
+       "ar": "كل واحد",
+       "alt": {
+        "w": "everybody",
+        "ar": "الكل",
+        "s": "Everybody is here."
+       }
+      },
+      {
+       "w": "everything",
+       "ar": "كل حاجة",
+       "alt": {
+        "w": "all",
+        "ar": "كل",
+        "s": "All is ready."
+       }
+      },
+      {
+       "w": "exam",
+       "ar": "امتحان",
+       "alt": {
+        "w": "test",
+        "ar": "اختبار",
+        "s": "My test is on Monday."
+       }
+      },
+      {
+       "w": "example",
+       "ar": "مثال",
+       "alt": {
+        "w": "case",
+        "ar": "حالة",
+        "s": "This is a case."
+       }
+      },
+      {
+       "w": "excited",
+       "ar": "متحمس",
+       "alt": {
+        "w": "happy",
+        "ar": "مبسوط",
+        "s": "I am happy today."
+       }
+      },
+      {
+       "w": "exciting",
+       "ar": "مشوق",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "The film is good."
+       }
+      },
+      {
+       "w": "exercise",
+       "ar": "تمرين",
+       "alt": {
+        "w": "sport",
+        "ar": "رياضة",
+        "s": "I do sport."
+       }
+      },
+      {
+       "w": "expensive",
+       "ar": "غالي",
+       "alt": {
+        "w": "high",
+        "ar": "عالي",
+        "s": "My phone is high in price."
+       }
+      },
+      {
+       "w": "explain",
+       "ar": "يشرح",
+       "alt": {
+        "w": "tell",
+        "ar": "يقول",
+        "s": "I tell the rule."
+       }
+      },
+      {
+       "w": "extra",
+       "ar": "زيادة",
+       "alt": {
+        "w": "more",
+        "ar": "أكتر",
+        "s": "I have more time."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d8p3",
+     "title": "عيلة ومزرعة",
+     "topic": "",
+     "text": "My eye is red. I wash my face. This is a fact. The leaves fall now. This answer is false. My family is big. He is a famous singer. The food is fantastic. My school is far. My farm has a cow.",
+     "targets": [
+      {
+       "w": "eye",
+       "ar": "عين",
+       "alt": {
+        "w": "ear",
+        "ar": "ودن",
+        "s": "My ear is red."
+       }
+      },
+      {
+       "w": "face",
+       "ar": "وش",
+       "alt": {
+        "w": "head",
+        "ar": "راس",
+        "s": "I wash my head."
+       }
+      },
+      {
+       "w": "fact",
+       "ar": "حقيقة",
+       "alt": {
+        "w": "true thing",
+        "ar": "حاجة حقيقية",
+        "s": "This is a true thing."
+       }
+      },
+      {
+       "w": "fall",
+       "ar": "يقع",
+       "alt": {
+        "w": "go down",
+        "ar": "ينزل",
+        "s": "The leaves go down now."
+       }
+      },
+      {
+       "w": "false",
+       "ar": "غلط",
+       "alt": {
+        "w": "wrong",
+        "ar": "غلط",
+        "s": "This answer is wrong."
+       }
+      },
+      {
+       "w": "family",
+       "ar": "عيلة",
+       "alt": {
+        "w": "home",
+        "ar": "بيت",
+        "s": "My home is big."
+       }
+      },
+      {
+       "w": "famous",
+       "ar": "مشهور",
+       "alt": {
+        "w": "known",
+        "ar": "معروف",
+        "s": "He is a known singer."
+       }
+      },
+      {
+       "w": "fantastic",
+       "ar": "رهيب",
+       "alt": {
+        "w": "great",
+        "ar": "عظيم",
+        "s": "The food is great."
+       }
+      },
+      {
+       "w": "far",
+       "ar": "بعيد",
+       "alt": {
+        "w": "long",
+        "ar": "طويل",
+        "s": "My school is long away."
+       }
+      },
+      {
+       "w": "farm",
+       "ar": "مزرعة",
+       "alt": {
+        "w": "garden",
+        "ar": "جنينة",
+        "s": "My garden has a cow."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "label": "يوم 9",
+   "note": "A1: العيلة والطعام والحياة",
+   "passages": [
+    {
+     "id": "a1d9p1",
+     "title": "بابا الفلاح",
+     "topic": "",
+     "text": "My father is a farmer. He walks fast. The cat is fat. Blue is my favourite colour. February is cold. I feel good. This feeling is new. The festival is big. I am fifteen.",
+     "targets": [
+      {
+       "w": "farmer",
+       "ar": "فلاح",
+       "alt": {
+        "w": "worker",
+        "ar": "عامل",
+        "s": "My father is a worker."
+       }
+      },
+      {
+       "w": "fast",
+       "ar": "سريع",
+       "alt": {
+        "w": "quick",
+        "ar": "سريع",
+        "s": "He walks quick."
+       }
+      },
+      {
+       "w": "fat",
+       "ar": "تخين",
+       "alt": {
+        "w": "big",
+        "ar": "كبير",
+        "s": "The cat is big."
+       }
+      },
+      {
+       "w": "father",
+       "ar": "أب / بابا",
+       "alt": {
+        "w": "dad",
+        "ar": "بابا",
+        "s": "My dad is a farmer."
+       }
+      },
+      {
+       "w": "favourite",
+       "ar": "المفضل",
+       "alt": {
+        "w": "best",
+        "ar": "الأحسن",
+        "s": "Blue is my best colour."
+       }
+      },
+      {
+       "w": "february",
+       "ar": "فبراير",
+       "alt": {
+        "w": "winter",
+        "ar": "شتا",
+        "s": "Winter is cold."
+       }
+      },
+      {
+       "w": "feel",
+       "ar": "يحس",
+       "alt": {
+        "w": "be",
+        "ar": "يكون",
+        "s": "I be good today."
+       }
+      },
+      {
+       "w": "feeling",
+       "ar": "إحساس",
+       "alt": {
+        "w": "mood",
+        "ar": "مزاج",
+        "s": "This mood is new."
+       }
+      },
+      {
+       "w": "festival",
+       "ar": "مهرجان",
+       "alt": {
+        "w": "party",
+        "ar": "حفلة",
+        "s": "The party is big."
+       }
+      },
+      {
+       "w": "fifteen",
+       "ar": "خمستاشر",
+       "alt": {
+        "w": "sixteen",
+        "ar": "ستاشر",
+        "s": "My brother is sixteen."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d9p2",
+     "title": "يوم خامس",
+     "topic": "",
+     "text": "Today is the fifth day. My mother is fifty. I fill the cup. The film is long. This is my final answer. I find my bag. I am fine. I finish my work. The fire is hot. I eat fish.",
+     "targets": [
+      {
+       "w": "fifth",
+       "ar": "خامس",
+       "alt": {
+        "w": "fourth",
+        "ar": "رابع",
+        "s": "Today is the fourth day."
+       }
+      },
+      {
+       "w": "fifty",
+       "ar": "خمسين",
+       "alt": {
+        "w": "forty",
+        "ar": "أربعين",
+        "s": "My mother is forty."
+       }
+      },
+      {
+       "w": "fill",
+       "ar": "يملا",
+       "alt": {
+        "w": "put",
+        "ar": "يحط",
+        "s": "I put water in the cup."
+       }
+      },
+      {
+       "w": "film",
+       "ar": "فيلم",
+       "alt": {
+        "w": "movie",
+        "ar": "فيلم",
+        "s": "The movie is long."
+       }
+      },
+      {
+       "w": "final",
+       "ar": "أخير",
+       "alt": {
+        "w": "last",
+        "ar": "آخر",
+        "s": "This is my last answer."
+       }
+      },
+      {
+       "w": "find",
+       "ar": "يلاقي",
+       "alt": {
+        "w": "see",
+        "ar": "يشوف",
+        "s": "I see my bag."
+       }
+      },
+      {
+       "w": "fine",
+       "ar": "كويس",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "I am good."
+       }
+      },
+      {
+       "w": "finish",
+       "ar": "يخلص",
+       "alt": {
+        "w": "end",
+        "ar": "ينهي",
+        "s": "I end my work."
+       }
+      },
+      {
+       "w": "fire",
+       "ar": "نار",
+       "alt": {
+        "w": "heat",
+        "ar": "حرارة",
+        "s": "The heat is hot."
+       }
+      },
+      {
+       "w": "fish",
+       "ar": "سمك",
+       "alt": {
+        "w": "meat",
+        "ar": "لحمة",
+        "s": "I eat meat."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d9p3",
+     "title": "شقة وطيارة",
+     "topic": "",
+     "text": "My flat is small. The flight is at nine. The floor is clean. This flower is beautiful. Birds fly now. Follow me, please. The food is good. My foot is cold. I play football. My flat has two rooms. I have a few books.",
+     "targets": [
+      {
+       "w": "flat",
+       "ar": "شقة",
+       "alt": {
+        "w": "home",
+        "ar": "بيت",
+        "s": "My home is small."
+       }
+      },
+      {
+       "w": "flight",
+       "ar": "رحلة طيران",
+       "alt": {
+        "w": "plane",
+        "ar": "طيارة",
+        "s": "The plane is at nine."
+       }
+      },
+      {
+       "w": "floor",
+       "ar": "أرضية",
+       "alt": {
+        "w": "ground",
+        "ar": "أرض",
+        "s": "The ground is clean."
+       }
+      },
+      {
+       "w": "flower",
+       "ar": "وردة",
+       "alt": {
+        "w": "tree",
+        "ar": "شجرة",
+        "s": "This tree is beautiful."
+       }
+      },
+      {
+       "w": "fly",
+       "ar": "يطير",
+       "alt": {
+        "w": "go",
+        "ar": "يروح",
+        "s": "Birds go now."
+       }
+      },
+      {
+       "w": "follow",
+       "ar": "يمشي ورا",
+       "alt": {
+        "w": "come with",
+        "ar": "يجي مع",
+        "s": "Come with me, please."
+       }
+      },
+      {
+       "w": "food",
+       "ar": "أكل",
+       "alt": {
+        "w": "meal",
+        "ar": "أكلة",
+        "s": "The meal is good."
+       }
+      },
+      {
+       "w": "foot",
+       "ar": "رجل / قدم",
+       "alt": {
+        "w": "leg",
+        "ar": "رجل",
+        "s": "My leg is cold."
+       }
+      },
+      {
+       "w": "football",
+       "ar": "كورة قدم",
+       "alt": {
+        "w": "sport",
+        "ar": "رياضة",
+        "s": "I play a sport."
+       }
+      },
+      {
+       "w": "few",
+       "ar": "شوية",
+       "alt": {
+        "w": "some",
+        "ar": "بعض",
+        "s": "I have some books."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "label": "يوم 10",
+   "note": "A1: الناس والألوان والوقت",
+   "passages": [
+    {
+     "id": "a1d10p1",
+     "title": "صاحبي",
+     "topic": "",
+     "text": "I forget his name. Please form a line. My dad is forty. My sister is fourteen. This is my fourth class. The chair is free. Friday is my day off. My friend is here. He is friendly. My car is in front.",
+     "targets": [
+      {
+       "w": "forget",
+       "ar": "ينسى",
+       "alt": {
+        "w": "not remember",
+        "ar": "مش فاكر",
+        "s": "I not remember his name."
+       }
+      },
+      {
+       "w": "form",
+       "ar": "يكوّن / صف",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "Please make a line."
+       }
+      },
+      {
+       "w": "forty",
+       "ar": "أربعين",
+       "alt": {
+        "w": "fifty",
+        "ar": "خمسين",
+        "s": "My dad is fifty."
+       }
+      },
+      {
+       "w": "fourteen",
+       "ar": "أربعتاشر",
+       "alt": {
+        "w": "fifteen",
+        "ar": "خمستاشر",
+        "s": "My sister is fifteen."
+       }
+      },
+      {
+       "w": "fourth",
+       "ar": "رابع",
+       "alt": {
+        "w": "third",
+        "ar": "تالت",
+        "s": "This is my third class."
+       }
+      },
+      {
+       "w": "free",
+       "ar": "فاضي / مجاني",
+       "alt": {
+        "w": "open",
+        "ar": "فاضي",
+        "s": "The chair is open."
+       }
+      },
+      {
+       "w": "friday",
+       "ar": "جمعة",
+       "alt": {
+        "w": "sunday",
+        "ar": "حد",
+        "s": "Sunday is my day off."
+       }
+      },
+      {
+       "w": "friend",
+       "ar": "صاحب",
+       "alt": {
+        "w": "brother",
+        "ar": "أخ",
+        "s": "My brother is here."
+       }
+      },
+      {
+       "w": "friendly",
+       "ar": "ودود",
+       "alt": {
+        "w": "kind",
+        "ar": "طيب",
+        "s": "He is kind."
+       }
+      },
+      {
+       "w": "front",
+       "ar": "قدام",
+       "alt": {
+        "w": "first",
+        "ar": "الأول",
+        "s": "My car is first in the line."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d10p2",
+     "title": "حديقة وجامعة",
+     "topic": "",
+     "text": "I like fruit. The cup is full. The game is fun. The film is funny. My future is good. We play a game. My garden is green. I study geography. The girl is happy. My girlfriend is a doctor.",
+     "targets": [
+      {
+       "w": "fruit",
+       "ar": "فاكهة",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I like food."
+       }
+      },
+      {
+       "w": "full",
+       "ar": "مليان",
+       "alt": {
+        "w": "complete",
+        "ar": "كامل",
+        "s": "The cup is complete."
+       }
+      },
+      {
+       "w": "fun",
+       "ar": "ممتع",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "The game is good."
+       }
+      },
+      {
+       "w": "funny",
+       "ar": "مضحك",
+       "alt": {
+        "w": "happy",
+        "ar": "مبسوط",
+        "s": "The film is happy."
+       }
+      },
+      {
+       "w": "future",
+       "ar": "مستقبل",
+       "alt": {
+        "w": "next year",
+        "ar": "السنة الجاية",
+        "s": "My next year is good."
+       }
+      },
+      {
+       "w": "game",
+       "ar": "لعبة / ماتش",
+       "alt": {
+        "w": "match",
+        "ar": "ماتش",
+        "s": "We play a match."
+       }
+      },
+      {
+       "w": "garden",
+       "ar": "جنينة",
+       "alt": {
+        "w": "farm",
+        "ar": "مزرعة",
+        "s": "My farm is green."
+       }
+      },
+      {
+       "w": "geography",
+       "ar": "جغرافيا",
+       "alt": {
+        "w": "history",
+        "ar": "تاريخ",
+        "s": "I study history."
+       }
+      },
+      {
+       "w": "girl",
+       "ar": "بنت",
+       "alt": {
+        "w": "woman",
+        "ar": "ست",
+        "s": "The woman is happy."
+       }
+      },
+      {
+       "w": "girlfriend",
+       "ar": "صاحبتي",
+       "alt": {
+        "w": "friend",
+        "ar": "صاحب",
+        "s": "My friend is a doctor."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d10p3",
+     "title": "سلام وعيلة",
+     "topic": "",
+     "text": "I give you a book. This glass is clean. My work is good. I say goodbye. My grandfather is old. My grandmother is kind. My grandparent lives here. The food is great. The tree is green. My coat is grey.",
+     "targets": [
+      {
+       "w": "give",
+       "ar": "يدي",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take a book to you."
+       }
+      },
+      {
+       "w": "glass",
+       "ar": "كوباية / زجاج",
+       "alt": {
+        "w": "cup",
+        "ar": "كوباية",
+        "s": "This cup is clean."
+       }
+      },
+      {
+       "w": "good",
+       "ar": "كويس",
+       "alt": {
+        "w": "fine",
+        "ar": "كويس",
+        "s": "My work is fine."
+       }
+      },
+      {
+       "w": "goodbye",
+       "ar": "سلام",
+       "alt": {
+        "w": "bye",
+        "ar": "سلام",
+        "s": "I say bye."
+       }
+      },
+      {
+       "w": "grandfather",
+       "ar": "جد",
+       "alt": {
+        "w": "father",
+        "ar": "أب",
+        "s": "My father is old."
+       }
+      },
+      {
+       "w": "grandmother",
+       "ar": "ست الكل / جدة",
+       "alt": {
+        "w": "mother",
+        "ar": "أم",
+        "s": "My mother is kind."
+       }
+      },
+      {
+       "w": "grandparent",
+       "ar": "جد أو جدة",
+       "alt": {
+        "w": "family",
+        "ar": "عيلة",
+        "s": "My family lives here."
+       }
+      },
+      {
+       "w": "great",
+       "ar": "عظيم",
+       "alt": {
+        "w": "very good",
+        "ar": "كويس جدا",
+        "s": "The food is very good."
+       }
+      },
+      {
+       "w": "green",
+       "ar": "أخضر",
+       "alt": {
+        "w": "colour",
+        "ar": "لون",
+        "s": "The tree has a colour."
+       }
+      },
+      {
+       "w": "grey",
+       "ar": "رمادي",
+       "alt": {
+        "w": "colour",
+        "ar": "لون",
+        "s": "My coat has a colour."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "label": "يوم 11",
+   "note": "A1: الجسم والدراسة والروتين",
+   "passages": [
+    {
+     "id": "a1d11p1",
+     "title": "جروب وجيتار",
+     "topic": "",
+     "text": "We sit in a group. Trees grow here. Guess my name. I play the guitar. I go to the gym. Her hair is long. I eat half the bread. My hand is clean. Good things happen. I am happy.",
+     "targets": [
+      {
+       "w": "group",
+       "ar": "مجموعة",
+       "alt": {
+        "w": "team",
+        "ar": "فريق",
+        "s": "We sit in a team."
+       }
+      },
+      {
+       "w": "grow",
+       "ar": "يكبر / ينمو",
+       "alt": {
+        "w": "get big",
+        "ar": "يكبر",
+        "s": "Trees get big here."
+       }
+      },
+      {
+       "w": "guess",
+       "ar": "يخمن",
+       "alt": {
+        "w": "think",
+        "ar": "يفكر",
+        "s": "Think my name."
+       }
+      },
+      {
+       "w": "guitar",
+       "ar": "جيتار",
+       "alt": {
+        "w": "music",
+        "ar": "مزيكا",
+        "s": "I play music."
+       }
+      },
+      {
+       "w": "gym",
+       "ar": "جيم",
+       "alt": {
+        "w": "sport",
+        "ar": "رياضة",
+        "s": "I go to sport."
+       }
+      },
+      {
+       "w": "hair",
+       "ar": "شعر",
+       "alt": {
+        "w": "head",
+        "ar": "راس",
+        "s": "Her head hair is long."
+       }
+      },
+      {
+       "w": "half",
+       "ar": "نص",
+       "alt": {
+        "w": "part",
+        "ar": "جزء",
+        "s": "I eat part of the bread."
+       }
+      },
+      {
+       "w": "hand",
+       "ar": "إيد",
+       "alt": {
+        "w": "arm",
+        "ar": "دراع",
+        "s": "My arm is clean."
+       }
+      },
+      {
+       "w": "happen",
+       "ar": "يحصل",
+       "alt": {
+        "w": "be",
+        "ar": "يكون",
+        "s": "Good things be here."
+       }
+      },
+      {
+       "w": "happy",
+       "ar": "مبسوط",
+       "alt": {
+        "w": "glad",
+        "ar": "مبسوط",
+        "s": "I am glad."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d11p2",
+     "title": "صحة وكلام",
+     "topic": "",
+     "text": "This test is hard. My hat is black. I hate cold days. My head is hot. My health is good. Fruit is healthy. I hear you. I say hello. I help my dad. Hey, come here.",
+     "targets": [
+      {
+       "w": "hard",
+       "ar": "صعب",
+       "alt": {
+        "w": "difficult",
+        "ar": "صعب",
+        "s": "This test is difficult."
+       }
+      },
+      {
+       "w": "hat",
+       "ar": "طاقية",
+       "alt": {
+        "w": "cap",
+        "ar": "طاقية",
+        "s": "My cap is black."
+       }
+      },
+      {
+       "w": "hate",
+       "ar": "يكره",
+       "alt": {
+        "w": "not like",
+        "ar": "مش بيحب",
+        "s": "I not like cold days."
+       }
+      },
+      {
+       "w": "head",
+       "ar": "راس",
+       "alt": {
+        "w": "face",
+        "ar": "وش",
+        "s": "My face is hot."
+       }
+      },
+      {
+       "w": "health",
+       "ar": "صحة",
+       "alt": {
+        "w": "body",
+        "ar": "جسم",
+        "s": "My body is good."
+       }
+      },
+      {
+       "w": "healthy",
+       "ar": "صحي",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "Fruit is good for you."
+       }
+      },
+      {
+       "w": "hear",
+       "ar": "يسمع",
+       "alt": {
+        "w": "listen",
+        "ar": "يسمع",
+        "s": "I listen to you."
+       }
+      },
+      {
+       "w": "hello",
+       "ar": "أهلا",
+       "alt": {
+        "w": "hi",
+        "ar": "هاي",
+        "s": "I say hi."
+       }
+      },
+      {
+       "w": "help",
+       "ar": "يساعد",
+       "alt": {
+        "w": "do",
+        "ar": "يعمل",
+        "s": "I do it for my dad."
+       }
+      },
+      {
+       "w": "hey",
+       "ar": "يا",
+       "alt": {
+        "w": "hi",
+        "ar": "هاي",
+        "s": "Hi, come here."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d11p3",
+     "title": "هوبي وأمل",
+     "topic": "",
+     "text": "Hi, my name is Ahmed. The wall is high. I study history. My hobby is cooking. My holiday is in July. My home is warm. I do my homework. I hope you are fine. The horse is fast. My mother is in the hospital.",
+     "targets": [
+      {
+       "w": "hi",
+       "ar": "هاي",
+       "alt": {
+        "w": "hello",
+        "ar": "أهلا",
+        "s": "Hello, my name is Ahmed."
+       }
+      },
+      {
+       "w": "high",
+       "ar": "عالي",
+       "alt": {
+        "w": "tall",
+        "ar": "طويل",
+        "s": "The wall is tall."
+       }
+      },
+      {
+       "w": "history",
+       "ar": "تاريخ",
+       "alt": {
+        "w": "past",
+        "ar": "الماضي",
+        "s": "I study the past."
+       }
+      },
+      {
+       "w": "hobby",
+       "ar": "هواية",
+       "alt": {
+        "w": "thing I like",
+        "ar": "حاجة بحبها",
+        "s": "My thing I like is cooking."
+       }
+      },
+      {
+       "w": "holiday",
+       "ar": "أجازة",
+       "alt": {
+        "w": "free day",
+        "ar": "يوم فاضي",
+        "s": "My free day is in July."
+       }
+      },
+      {
+       "w": "home",
+       "ar": "بيت",
+       "alt": {
+        "w": "house",
+        "ar": "بيت",
+        "s": "My house is warm."
+       }
+      },
+      {
+       "w": "homework",
+       "ar": "واجب",
+       "alt": {
+        "w": "work",
+        "ar": "شغل",
+        "s": "I do my work."
+       }
+      },
+      {
+       "w": "hope",
+       "ar": "أمل / أتمنى",
+       "alt": {
+        "w": "wish",
+        "ar": "يتمنى",
+        "s": "I wish you are fine."
+       }
+      },
+      {
+       "w": "horse",
+       "ar": "حصان",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "The animal is fast."
+       }
+      },
+      {
+       "w": "hospital",
+       "ar": "مستشفى",
+       "alt": {
+        "w": "clinic",
+        "ar": "عيادة",
+        "s": "My mother is in the clinic."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "label": "يوم 12",
+   "note": "A1: السفر والشغل والكلام",
+   "passages": [
+    {
+     "id": "a1d12p1",
+     "title": "فندق وسؤال",
+     "topic": "",
+     "text": "The tea is hot. I put ice in my tea. My hotel is near. I sleep one hour. My house is small. This test is hard. However, I finish it. I have a hundred pounds. I am hungry. Her husband is kind. This idea is good.",
+     "targets": [
+      {
+       "w": "hot",
+       "ar": "سخن",
+       "alt": {
+        "w": "warm",
+        "ar": "دافي",
+        "s": "The tea is warm."
+       }
+      },
+      {
+       "w": "hotel",
+       "ar": "فندق",
+       "alt": {
+        "w": "room",
+        "ar": "أوضة",
+        "s": "My room is near."
+       }
+      },
+      {
+       "w": "hour",
+       "ar": "ساعة",
+       "alt": {
+        "w": "time",
+        "ar": "وقت",
+        "s": "I sleep one time."
+       }
+      },
+      {
+       "w": "house",
+       "ar": "بيت",
+       "alt": {
+        "w": "home",
+        "ar": "بيت",
+        "s": "My home is small."
+       }
+      },
+      {
+       "w": "however",
+       "ar": "لكن",
+       "alt": {
+        "w": "but",
+        "ar": "بس",
+        "s": "But I finish it."
+       }
+      },
+      {
+       "w": "hundred",
+       "ar": "مية",
+       "alt": {
+        "w": "a lot",
+        "ar": "كتير",
+        "s": "I have a lot of pounds."
+       }
+      },
+      {
+       "w": "hungry",
+       "ar": "جعان",
+       "alt": {
+        "w": "need food",
+        "ar": "عايز أكل",
+        "s": "I need food."
+       }
+      },
+      {
+       "w": "husband",
+       "ar": "جوز",
+       "alt": {
+        "w": "man",
+        "ar": "راجل",
+        "s": "Her man is kind."
+       }
+      },
+      {
+       "w": "ice",
+       "ar": "تلج",
+       "alt": {
+        "w": "cold water",
+        "ar": "مية ساقعة",
+        "s": "I want cold water."
+       }
+      },
+      {
+       "w": "idea",
+       "ar": "فكرة",
+       "alt": {
+        "w": "plan",
+        "ar": "خطة",
+        "s": "This plan is good."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d12p2",
+     "title": "معلومات مهمة",
+     "topic": "",
+     "text": "I imagine a big house. This day is important. I improve my English. The price will include tea. I need more information. My interest is music. I am interested in art. The book is interesting. The internet is fast. My interview is today.",
+     "targets": [
+      {
+       "w": "imagine",
+       "ar": "يتخيل",
+       "alt": {
+        "w": "think of",
+        "ar": "يفكر في",
+        "s": "I think of a big house."
+       }
+      },
+      {
+       "w": "important",
+       "ar": "مهم",
+       "alt": {
+        "w": "big",
+        "ar": "كبير",
+        "s": "This day is big for me."
+       }
+      },
+      {
+       "w": "improve",
+       "ar": "يحسن",
+       "alt": {
+        "w": "better",
+        "ar": "أحسن",
+        "s": "My English is better now."
+       }
+      },
+      {
+       "w": "include",
+       "ar": "يشمل",
+       "alt": {
+        "w": "has",
+        "ar": "فيه",
+        "s": "The price has tea."
+       }
+      },
+      {
+       "w": "information",
+       "ar": "معلومات",
+       "alt": {
+        "w": "news",
+        "ar": "أخبار",
+        "s": "I need more news."
+       }
+      },
+      {
+       "w": "interest",
+       "ar": "اهتمام",
+       "alt": {
+        "w": "hobby",
+        "ar": "هواية",
+        "s": "My hobby is music."
+       }
+      },
+      {
+       "w": "interested",
+       "ar": "مهتم",
+       "alt": {
+        "w": "happy about",
+        "ar": "مبسوط بـ",
+        "s": "I am happy about art."
+       }
+      },
+      {
+       "w": "interesting",
+       "ar": "مشوق",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "The book is good."
+       }
+      },
+      {
+       "w": "internet",
+       "ar": "إنترنت",
+       "alt": {
+        "w": "net",
+        "ar": "نت",
+        "s": "The net is fast."
+       }
+      },
+      {
+       "w": "interview",
+       "ar": "مقابلة",
+       "alt": {
+        "w": "meeting",
+        "ar": "مقابلة",
+        "s": "My meeting is today."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d12p3",
+     "title": "رحلة وجزيرة",
+     "topic": "",
+     "text": "I go into the room. Let me introduce my friend. The island is small. My jacket is new. January is cold. My jeans are blue. My job is good. Join us now. The journey is long. I drink juice.",
+     "targets": [
+      {
+       "w": "into",
+       "ar": "جوه",
+       "alt": {
+        "w": "in",
+        "ar": "في",
+        "s": "I go in the room."
+       }
+      },
+      {
+       "w": "introduce",
+       "ar": "يعرّف",
+       "alt": {
+        "w": "tell the name",
+        "ar": "يقول الاسم",
+        "s": "Let me tell the name of my friend."
+       }
+      },
+      {
+       "w": "island",
+       "ar": "جزيرة",
+       "alt": {
+        "w": "land in water",
+        "ar": "أرض في البحر",
+        "s": "The land in water is small."
+       }
+      },
+      {
+       "w": "jacket",
+       "ar": "جاكت",
+       "alt": {
+        "w": "coat",
+        "ar": "بالطو",
+        "s": "My coat is new."
+       }
+      },
+      {
+       "w": "january",
+       "ar": "يناير",
+       "alt": {
+        "w": "winter",
+        "ar": "شتا",
+        "s": "Winter is cold."
+       }
+      },
+      {
+       "w": "jeans",
+       "ar": "جينز",
+       "alt": {
+        "w": "trousers",
+        "ar": "بنطلون",
+        "s": "My trousers are blue."
+       }
+      },
+      {
+       "w": "job",
+       "ar": "شغل",
+       "alt": {
+        "w": "work",
+        "ar": "شغل",
+        "s": "My work is good."
+       }
+      },
+      {
+       "w": "join",
+       "ar": "ينضم / يشارك",
+       "alt": {
+        "w": "come with",
+        "ar": "يجي مع",
+        "s": "Come with us now."
+       }
+      },
+      {
+       "w": "journey",
+       "ar": "رحلة",
+       "alt": {
+        "w": "trip",
+        "ar": "رحلة",
+        "s": "The trip is long."
+       }
+      },
+      {
+       "w": "juice",
+       "ar": "عصير",
+       "alt": {
+        "w": "drink",
+        "ar": "مشروب",
+        "s": "I drink a cold drink."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "label": "يوم 13",
+   "note": "A1: البيت والدراسة",
+   "passages": [
+    {
+     "id": "a1d13p1",
+     "title": "مطبخ صغير",
+     "topic": "",
+     "text": "July is hot. June is nice. I keep my book. My key is here. It is one kilometre. My teacher is kind. My kitchen is small. This land is green. Arabic is my language. My room is large.",
+     "targets": [
+      {
+       "w": "july",
+       "ar": "يوليو",
+       "alt": {
+        "w": "summer",
+        "ar": "صيف",
+        "s": "Summer is hot."
+       }
+      },
+      {
+       "w": "june",
+       "ar": "يونيو",
+       "alt": {
+        "w": "summer",
+        "ar": "صيف",
+        "s": "Summer is nice."
+       }
+      },
+      {
+       "w": "keep",
+       "ar": "يحتفظ",
+       "alt": {
+        "w": "have",
+        "ar": "يمسك",
+        "s": "I have my book."
+       }
+      },
+      {
+       "w": "key",
+       "ar": "مفتاح",
+       "alt": {
+        "w": "lock",
+        "ar": "قفل",
+        "s": "The lock is here."
+       }
+      },
+      {
+       "w": "kilometre",
+       "ar": "كيلومتر",
+       "alt": {
+        "w": "long way",
+        "ar": "مسافة",
+        "s": "It is one long way."
+       }
+      },
+      {
+       "w": "kind",
+       "ar": "طيب",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "My teacher is good."
+       }
+      },
+      {
+       "w": "kitchen",
+       "ar": "مطبخ",
+       "alt": {
+        "w": "room",
+        "ar": "أوضة",
+        "s": "My room is small."
+       }
+      },
+      {
+       "w": "land",
+       "ar": "أرض",
+       "alt": {
+        "w": "ground",
+        "ar": "أرض",
+        "s": "This ground is green."
+       }
+      },
+      {
+       "w": "language",
+       "ar": "لغة",
+       "alt": {
+        "w": "words",
+        "ar": "كلام",
+        "s": "Arabic is my words."
+       }
+      },
+      {
+       "w": "large",
+       "ar": "كبير",
+       "alt": {
+        "w": "big",
+        "ar": "كبير",
+        "s": "My room is big."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d13p2",
+     "title": "درس وجواب",
+     "topic": "",
+     "text": "I am late. I come later. We laugh a lot. I learn English. I leave at eight. My left hand is cold. My leg is fine. My lesson is at nine. Let me help you. I write a letter.",
+     "targets": [
+      {
+       "w": "late",
+       "ar": "متأخر",
+       "alt": {
+        "w": "not early",
+        "ar": "مش بدري",
+        "s": "I am not early."
+       }
+      },
+      {
+       "w": "later",
+       "ar": "بعدين",
+       "alt": {
+        "w": "after",
+        "ar": "بعد",
+        "s": "I come after."
+       }
+      },
+      {
+       "w": "laugh",
+       "ar": "يضحك",
+       "alt": {
+        "w": "smile",
+        "ar": "يبتسم",
+        "s": "We smile a lot."
+       }
+      },
+      {
+       "w": "learn",
+       "ar": "يتعلم",
+       "alt": {
+        "w": "study",
+        "ar": "يدرس",
+        "s": "I study English."
+       }
+      },
+      {
+       "w": "leave",
+       "ar": "يمشي",
+       "alt": {
+        "w": "go out",
+        "ar": "يخرج",
+        "s": "I go out at eight."
+       }
+      },
+      {
+       "w": "left",
+       "ar": "شمال",
+       "alt": {
+        "w": "right",
+        "ar": "يمين",
+        "s": "My right hand is cold."
+       }
+      },
+      {
+       "w": "leg",
+       "ar": "رجل",
+       "alt": {
+        "w": "foot",
+        "ar": "قدم",
+        "s": "My foot is fine."
+       }
+      },
+      {
+       "w": "lesson",
+       "ar": "درس",
+       "alt": {
+        "w": "class",
+        "ar": "حصة",
+        "s": "My class is at nine."
+       }
+      },
+      {
+       "w": "let",
+       "ar": "يخلي / يدع",
+       "alt": {
+        "w": "allow",
+        "ar": "يسمح",
+        "s": "Allow me to help you."
+       }
+      },
+      {
+       "w": "letter",
+       "ar": "جواب / حرف",
+       "alt": {
+        "w": "message",
+        "ar": "رسالة",
+        "s": "I write a message."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d13p3",
+     "title": "مكتبة وحياة",
+     "topic": "",
+     "text": "I read in the library. I lie on the bed. My life is good. The light is on. Please stand in a line. The lion is big. I write a list. I listen to music. I have a little money. I live in Cairo.",
+     "targets": [
+      {
+       "w": "library",
+       "ar": "مكتبة",
+       "alt": {
+        "w": "book place",
+        "ar": "مكان كتب",
+        "s": "I read in the book place."
+       }
+      },
+      {
+       "w": "lie",
+       "ar": "ينام / يستلقي",
+       "alt": {
+        "w": "rest",
+        "ar": "يرتاح",
+        "s": "I rest on the bed."
+       }
+      },
+      {
+       "w": "life",
+       "ar": "حياة",
+       "alt": {
+        "w": "days",
+        "ar": "أيام",
+        "s": "My days are good."
+       }
+      },
+      {
+       "w": "light",
+       "ar": "نور",
+       "alt": {
+        "w": "lamp",
+        "ar": "لمبة",
+        "s": "The lamp is on."
+       }
+      },
+      {
+       "w": "line",
+       "ar": "صف / خط",
+       "alt": {
+        "w": "row",
+        "ar": "صف",
+        "s": "Please stand in a row."
+       }
+      },
+      {
+       "w": "lion",
+       "ar": "أسد",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "The animal is big."
+       }
+      },
+      {
+       "w": "list",
+       "ar": "ليستة",
+       "alt": {
+        "w": "names",
+        "ar": "أسماء",
+        "s": "I write the names."
+       }
+      },
+      {
+       "w": "listen",
+       "ar": "يسمع",
+       "alt": {
+        "w": "hear",
+        "ar": "يسمع",
+        "s": "I hear music."
+       }
+      },
+      {
+       "w": "little",
+       "ar": "صغير / شوية",
+       "alt": {
+        "w": "small",
+        "ar": "صغير",
+        "s": "I have small money."
+       }
+      },
+      {
+       "w": "live",
+       "ar": "يعيش",
+       "alt": {
+        "w": "stay",
+        "ar": "يقعد",
+        "s": "I stay in Cairo."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "label": "يوم 14",
+   "note": "A1: السوق والسفر والكلام",
+   "passages": [
+    {
+     "id": "a1d14p1",
+     "title": "سوق محلي",
+     "topic": "",
+     "text": "This is a local shop. The road is long. Look at me. I lose my key. I love my family. Lunch is at two. This machine is new. I read a magazine. This is the main door. The man is tall.",
+     "targets": [
+      {
+       "w": "local",
+       "ar": "محلي",
+       "alt": {
+        "w": "near here",
+        "ar": "قريب",
+        "s": "This is a shop near here."
+       }
+      },
+      {
+       "w": "long",
+       "ar": "طويل",
+       "alt": {
+        "w": "far",
+        "ar": "بعيد",
+        "s": "The road is far."
+       }
+      },
+      {
+       "w": "look",
+       "ar": "يبص",
+       "alt": {
+        "w": "see",
+        "ar": "يشوف",
+        "s": "See me."
+       }
+      },
+      {
+       "w": "lose",
+       "ar": "يضيع",
+       "alt": {
+        "w": "not find",
+        "ar": "مش يلاقي",
+        "s": "I not find my key."
+       }
+      },
+      {
+       "w": "love",
+       "ar": "يحب",
+       "alt": {
+        "w": "like",
+        "ar": "يحب",
+        "s": "I like my family."
+       }
+      },
+      {
+       "w": "lunch",
+       "ar": "غدا",
+       "alt": {
+        "w": "dinner",
+        "ar": "عشا",
+        "s": "Dinner is at two."
+       }
+      },
+      {
+       "w": "machine",
+       "ar": "ماكينة",
+       "alt": {
+        "w": "tool",
+        "ar": "آلة",
+        "s": "This tool is new."
+       }
+      },
+      {
+       "w": "magazine",
+       "ar": "مجلة",
+       "alt": {
+        "w": "book",
+        "ar": "كتاب",
+        "s": "I read a book."
+       }
+      },
+      {
+       "w": "main",
+       "ar": "رئيسي",
+       "alt": {
+        "w": "big",
+        "ar": "كبير",
+        "s": "This is the big door."
+       }
+      },
+      {
+       "w": "man",
+       "ar": "راجل",
+       "alt": {
+        "w": "person",
+        "ar": "شخص",
+        "s": "The person is tall."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d14p2",
+     "title": "خريطة وماتش",
+     "topic": "",
+     "text": "I need a map. March is warm. The market is near. My brother is married. This match is good. May I come in? Maybe he is at home. This meal is good. What do you mean? The meaning is easy.",
+     "targets": [
+      {
+       "w": "map",
+       "ar": "خريطة",
+       "alt": {
+        "w": "picture of roads",
+        "ar": "صورة طرق",
+        "s": "I need a picture of roads."
+       }
+      },
+      {
+       "w": "march",
+       "ar": "مارس",
+       "alt": {
+        "w": "spring",
+        "ar": "ربيع",
+        "s": "Spring is warm."
+       }
+      },
+      {
+       "w": "market",
+       "ar": "سوق",
+       "alt": {
+        "w": "shop place",
+        "ar": "مكان بيع",
+        "s": "The shop place is near."
+       }
+      },
+      {
+       "w": "married",
+       "ar": "متجوز",
+       "alt": {
+        "w": "with a wife",
+        "ar": "معاه ست",
+        "s": "My brother is with a wife."
+       }
+      },
+      {
+       "w": "match",
+       "ar": "ماتش",
+       "alt": {
+        "w": "game",
+        "ar": "لعبة",
+        "s": "This game is good."
+       }
+      },
+      {
+       "w": "may",
+       "ar": "ممكن / يسمح",
+       "alt": {
+        "w": "can",
+        "ar": "يقدر",
+        "s": "Can I come in?"
+       }
+      },
+      {
+       "w": "maybe",
+       "ar": "يمكن",
+       "alt": {
+        "w": "perhaps",
+        "ar": "ممكن",
+        "s": "Perhaps he is at home."
+       }
+      },
+      {
+       "w": "meal",
+       "ar": "أكلة",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "This food is good."
+       }
+      },
+      {
+       "w": "mean",
+       "ar": "يعني",
+       "alt": {
+        "w": "say",
+        "ar": "يقول",
+        "s": "What do you say about it?"
+       }
+      },
+      {
+       "w": "meaning",
+       "ar": "معنى",
+       "alt": {
+        "w": "sense",
+        "ar": "معنى",
+        "s": "The sense is easy."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d14p3",
+     "title": "رسالة وميعاد",
+     "topic": "",
+     "text": "I eat meat. I meet my friend. The meeting is at ten. I am a member here. The menu is small. I send a message. It is one metre. I sleep at midnight. One mile is long. I drink milk.",
+     "targets": [
+      {
+       "w": "meat",
+       "ar": "لحمة",
+       "alt": {
+        "w": "chicken",
+        "ar": "فراخ",
+        "s": "I eat chicken."
+       }
+      },
+      {
+       "w": "meet",
+       "ar": "يقابل",
+       "alt": {
+        "w": "see",
+        "ar": "يشوف",
+        "s": "I see my friend."
+       }
+      },
+      {
+       "w": "meeting",
+       "ar": "اجتماع",
+       "alt": {
+        "w": "talk",
+        "ar": "كلام",
+        "s": "The talk is at ten."
+       }
+      },
+      {
+       "w": "member",
+       "ar": "عضو",
+       "alt": {
+        "w": "part of",
+        "ar": "جزء من",
+        "s": "I am part of this place."
+       }
+      },
+      {
+       "w": "menu",
+       "ar": "منيو",
+       "alt": {
+        "w": "food list",
+        "ar": "ليستة أكل",
+        "s": "The food list is small."
+       }
+      },
+      {
+       "w": "message",
+       "ar": "رسالة",
+       "alt": {
+        "w": "letter",
+        "ar": "جواب",
+        "s": "I send a letter."
+       }
+      },
+      {
+       "w": "metre",
+       "ar": "متر",
+       "alt": {
+        "w": "measure",
+        "ar": "مقاس",
+        "s": "It is one measure."
+       }
+      },
+      {
+       "w": "midnight",
+       "ar": "نص الليل",
+       "alt": {
+        "w": "twelve at night",
+        "ar": "اتناشر بالليل",
+        "s": "I sleep at twelve at night."
+       }
+      },
+      {
+       "w": "mile",
+       "ar": "ميل",
+       "alt": {
+        "w": "long way",
+        "ar": "مسافة طويلة",
+        "s": "One long way is far."
+       }
+      },
+      {
+       "w": "milk",
+       "ar": "لبن",
+       "alt": {
+        "w": "drink",
+        "ar": "مشروب",
+        "s": "I drink a white drink."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "label": "يوم 15",
+   "note": "A1: الوقت والبيت والحياة",
+   "passages": [
+    {
+     "id": "a1d15p1",
+     "title": "دقيقة وفلوس",
+     "topic": "",
+     "text": "I have one million pounds. Wait one minute. I miss my home. This is a small mistake. This model is new. My phone is modern. Wait a moment. Monday is a work day. I need money. May is a nice month.",
+     "targets": [
+      {
+       "w": "million",
+       "ar": "مليون",
+       "alt": {
+        "w": "a lot",
+        "ar": "كتير",
+        "s": "I have a lot of pounds."
+       }
+      },
+      {
+       "w": "minute",
+       "ar": "دقيقة",
+       "alt": {
+        "w": "short time",
+        "ar": "وقت قصير",
+        "s": "Wait a short time."
+       }
+      },
+      {
+       "w": "miss",
+       "ar": "يشتاق",
+       "alt": {
+        "w": "want",
+        "ar": "عايز",
+        "s": "I want my home."
+       }
+      },
+      {
+       "w": "mistake",
+       "ar": "غلطة",
+       "alt": {
+        "w": "error",
+        "ar": "غلط",
+        "s": "This is a small error."
+       }
+      },
+      {
+       "w": "model",
+       "ar": "موديل",
+       "alt": {
+        "w": "type",
+        "ar": "نوع",
+        "s": "This type is new."
+       }
+      },
+      {
+       "w": "modern",
+       "ar": "حديث",
+       "alt": {
+        "w": "new",
+        "ar": "جديد",
+        "s": "My phone is new."
+       }
+      },
+      {
+       "w": "moment",
+       "ar": "لحظة",
+       "alt": {
+        "w": "second",
+        "ar": "ثانية",
+        "s": "Wait a second."
+       }
+      },
+      {
+       "w": "monday",
+       "ar": "اتنين",
+       "alt": {
+        "w": "work day",
+        "ar": "يوم شغل",
+        "s": "It is a work day."
+       }
+      },
+      {
+       "w": "money",
+       "ar": "فلوس",
+       "alt": {
+        "w": "cash",
+        "ar": "كاش",
+        "s": "I need cash."
+       }
+      },
+      {
+       "w": "month",
+       "ar": "شهر",
+       "alt": {
+        "w": "time",
+        "ar": "وقت",
+        "s": "May is a nice time."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d15p2",
+     "title": "جبل ومتحف",
+     "topic": "",
+     "text": "I get up in the morning. My mother is kind. The mountain is high. A mouse is in the box. My mouth is dry. I move the chair. The movie is long. My mum is here. The museum is big. I like music.",
+     "targets": [
+      {
+       "w": "morning",
+       "ar": "صبح",
+       "alt": {
+        "w": "early day",
+        "ar": "أول النهار",
+        "s": "I get up in the early day."
+       }
+      },
+      {
+       "w": "mother",
+       "ar": "أم",
+       "alt": {
+        "w": "mum",
+        "ar": "ماما",
+        "s": "My mum is kind."
+       }
+      },
+      {
+       "w": "mountain",
+       "ar": "جبل",
+       "alt": {
+        "w": "hill",
+        "ar": "تلة",
+        "s": "The hill is high."
+       }
+      },
+      {
+       "w": "mouse",
+       "ar": "فار",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "An animal is in the box."
+       }
+      },
+      {
+       "w": "mouth",
+       "ar": "بق",
+       "alt": {
+        "w": "face",
+        "ar": "وش",
+        "s": "My face is dry."
+       }
+      },
+      {
+       "w": "move",
+       "ar": "يحرك",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take the chair."
+       }
+      },
+      {
+       "w": "movie",
+       "ar": "فيلم",
+       "alt": {
+        "w": "film",
+        "ar": "فيلم",
+        "s": "The film is long."
+       }
+      },
+      {
+       "w": "mum",
+       "ar": "ماما",
+       "alt": {
+        "w": "mother",
+        "ar": "أم",
+        "s": "My mother is here."
+       }
+      },
+      {
+       "w": "museum",
+       "ar": "متحف",
+       "alt": {
+        "w": "old place",
+        "ar": "مكان قديم",
+        "s": "The old place is big."
+       }
+      },
+      {
+       "w": "music",
+       "ar": "مزيكا",
+       "alt": {
+        "w": "songs",
+        "ar": "أغاني",
+        "s": "I like songs."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d15p3",
+     "title": "اسمي وصحابي",
+     "topic": "",
+     "text": "My name is Ahmed. This is natural. The answer is negative. My neighbour is friendly. My phone is new. I read the news. I read a newspaper. The day is nice. The night is cool. My brother is nineteen.",
+     "targets": [
+      {
+       "w": "name",
+       "ar": "اسم",
+       "alt": {
+        "w": "word",
+        "ar": "كلمة",
+        "s": "My word is Ahmed."
+       }
+      },
+      {
+       "w": "natural",
+       "ar": "طبيعي",
+       "alt": {
+        "w": "normal",
+        "ar": "عادي",
+        "s": "This is normal."
+       }
+      },
+      {
+       "w": "negative",
+       "ar": "سلبي",
+       "alt": {
+        "w": "not good",
+        "ar": "مش كويس",
+        "s": "The answer is not good."
+       }
+      },
+      {
+       "w": "neighbour",
+       "ar": "جار",
+       "alt": {
+        "w": "person near",
+        "ar": "شخص قريب",
+        "s": "My person near is friendly."
+       }
+      },
+      {
+       "w": "new",
+       "ar": "جديد",
+       "alt": {
+        "w": "modern",
+        "ar": "حديث",
+        "s": "My phone is modern."
+       }
+      },
+      {
+       "w": "news",
+       "ar": "أخبار",
+       "alt": {
+        "w": "information",
+        "ar": "معلومات",
+        "s": "I read information."
+       }
+      },
+      {
+       "w": "newspaper",
+       "ar": "جريدة",
+       "alt": {
+        "w": "paper",
+        "ar": "ورق",
+        "s": "I read paper news."
+       }
+      },
+      {
+       "w": "nice",
+       "ar": "لطيف",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "The day is good."
+       }
+      },
+      {
+       "w": "night",
+       "ar": "ليل",
+       "alt": {
+        "w": "evening",
+        "ar": "بالليل",
+        "s": "The evening is cool."
+       }
+      },
+      {
+       "w": "nineteen",
+       "ar": "تسعتاشر",
+       "alt": {
+        "w": "twenty",
+        "ar": "عشرين",
+        "s": "My brother is twenty."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "label": "يوم 16",
+   "note": "A1: الشغل والأرقام والكلام",
+   "passages": [
+    {
+     "id": "a1d16p1",
+     "title": "مكتب وممرضة",
+     "topic": "",
+     "text": "My father is ninety. Nobody is here. We go north. My nose is cold. I write a note. There is nothing here. November is cold. My number is six. My sister is a nurse. This object is small.",
+     "targets": [
+      {
+       "w": "ninety",
+       "ar": "تسعين",
+       "alt": {
+        "w": "eighty",
+        "ar": "تمانين",
+        "s": "My father is eighty."
+       }
+      },
+      {
+       "w": "nobody",
+       "ar": "محدش",
+       "alt": {
+        "w": "no person",
+        "ar": "مفيش حد",
+        "s": "No person is here."
+       }
+      },
+      {
+       "w": "north",
+       "ar": "شمال",
+       "alt": {
+        "w": "south",
+        "ar": "جنوب",
+        "s": "We go south."
+       }
+      },
+      {
+       "w": "nose",
+       "ar": "مناخير",
+       "alt": {
+        "w": "face",
+        "ar": "وش",
+        "s": "My face is cold."
+       }
+      },
+      {
+       "w": "note",
+       "ar": "ملاحظة",
+       "alt": {
+        "w": "message",
+        "ar": "رسالة",
+        "s": "I write a message."
+       }
+      },
+      {
+       "w": "nothing",
+       "ar": "ولا حاجة",
+       "alt": {
+        "w": "not anything",
+        "ar": "مفيش حاجة",
+        "s": "There is not anything here."
+       }
+      },
+      {
+       "w": "november",
+       "ar": "نوفمبر",
+       "alt": {
+        "w": "winter",
+        "ar": "شتا",
+        "s": "Winter is cold."
+       }
+      },
+      {
+       "w": "number",
+       "ar": "رقم",
+       "alt": {
+        "w": "count",
+        "ar": "عدد",
+        "s": "My count is six."
+       }
+      },
+      {
+       "w": "nurse",
+       "ar": "ممرضة",
+       "alt": {
+        "w": "doctor",
+        "ar": "دكتور",
+        "s": "My sister is a doctor."
+       }
+      },
+      {
+       "w": "object",
+       "ar": "حاجة",
+       "alt": {
+        "w": "thing",
+        "ar": "حاجة",
+        "s": "This thing is small."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d16p2",
+     "title": "أكتوبر وشغل",
+     "topic": "",
+     "text": "October is nice. My office is near. I often walk. Oh, it is late. OK, I come now. My car is old. I go once a week. I cut an onion. I buy online. The door is open.",
+     "targets": [
+      {
+       "w": "october",
+       "ar": "أكتوبر",
+       "alt": {
+        "w": "autumn",
+        "ar": "خريف",
+        "s": "Autumn is nice."
+       }
+      },
+      {
+       "w": "office",
+       "ar": "مكتب",
+       "alt": {
+        "w": "work room",
+        "ar": "أوضة شغل",
+        "s": "My work room is near."
+       }
+      },
+      {
+       "w": "often",
+       "ar": "كتير",
+       "alt": {
+        "w": "a lot",
+        "ar": "كتير",
+        "s": "I walk a lot."
+       }
+      },
+      {
+       "w": "oh",
+       "ar": "آه",
+       "alt": {
+        "w": "wow",
+        "ar": "يا سلام",
+        "s": "Wow, it is late."
+       }
+      },
+      {
+       "w": "ok",
+       "ar": "تمام",
+       "alt": {
+        "w": "fine",
+        "ar": "كويس",
+        "s": "Fine, I come now."
+       }
+      },
+      {
+       "w": "old",
+       "ar": "قديم",
+       "alt": {
+        "w": "not new",
+        "ar": "مش جديد",
+        "s": "My car is not new."
+       }
+      },
+      {
+       "w": "once",
+       "ar": "مرة",
+       "alt": {
+        "w": "one time",
+        "ar": "مرة",
+        "s": "I go one time a week."
+       }
+      },
+      {
+       "w": "onion",
+       "ar": "بصل",
+       "alt": {
+        "w": "vegetable",
+        "ar": "خضار",
+        "s": "I cut a vegetable."
+       }
+      },
+      {
+       "w": "online",
+       "ar": "أونلاين",
+       "alt": {
+        "w": "on the internet",
+        "ar": "على النت",
+        "s": "I buy on the internet."
+       }
+      },
+      {
+       "w": "open",
+       "ar": "مفتوح",
+       "alt": {
+        "w": "not closed",
+        "ar": "مش مقفول",
+        "s": "The door is not closed."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d16p3",
+     "title": "رأيي وقهوة",
+     "topic": "",
+     "text": "This is my opinion. The shop is opposite. I eat an orange. I order tea. The other door is open. I wait outside. This is my own book. This place is nice. I read one page. I paint a wall.",
+     "targets": [
+      {
+       "w": "opinion",
+       "ar": "رأي",
+       "alt": {
+        "w": "idea",
+        "ar": "فكرة",
+        "s": "This is my idea."
+       }
+      },
+      {
+       "w": "opposite",
+       "ar": "قصاد",
+       "alt": {
+        "w": "in front",
+        "ar": "قدام",
+        "s": "The shop is in front."
+       }
+      },
+      {
+       "w": "orange",
+       "ar": "برتقان",
+       "alt": {
+        "w": "fruit",
+        "ar": "فاكهة",
+        "s": "I eat a fruit."
+       }
+      },
+      {
+       "w": "order",
+       "ar": "يطلب",
+       "alt": {
+        "w": "ask for",
+        "ar": "يطلب",
+        "s": "I ask for tea."
+       }
+      },
+      {
+       "w": "other",
+       "ar": "تاني",
+       "alt": {
+        "w": "second",
+        "ar": "تاني",
+        "s": "The second door is open."
+       }
+      },
+      {
+       "w": "outside",
+       "ar": "بره",
+       "alt": {
+        "w": "out",
+        "ar": "بره",
+        "s": "I wait out."
+       }
+      },
+      {
+       "w": "own",
+       "ar": "بتاعي",
+       "alt": {
+        "w": "my",
+        "ar": "بتاعي",
+        "s": "This is my book."
+       }
+      },
+      {
+       "w": "place",
+       "ar": "مكان",
+       "alt": {
+        "w": "city",
+        "ar": "مدينة",
+        "s": "This city is nice."
+       }
+      },
+      {
+       "w": "page",
+       "ar": "صفحة",
+       "alt": {
+        "w": "paper",
+        "ar": "ورق",
+        "s": "I read one paper."
+       }
+      },
+      {
+       "w": "paint",
+       "ar": "يدهن",
+       "alt": {
+        "w": "colour",
+        "ar": "يلون",
+        "s": "I colour a wall."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "label": "يوم 17",
+   "note": "A1: الحاجات والناس والفن",
+   "passages": [
+    {
+     "id": "a1d17p1",
+     "title": "لوحة وشنطة",
+     "topic": "",
+     "text": "This painting is old. I buy a pair of shoes. I write on paper. Read this paragraph. My parent is here. The park is big. This part is easy. My partner is kind. The party is at eight. My passport is new.",
+     "targets": [
+      {
+       "w": "painting",
+       "ar": "لوحة",
+       "alt": {
+        "w": "picture",
+        "ar": "صورة",
+        "s": "This picture is old."
+       }
+      },
+      {
+       "w": "pair",
+       "ar": "جوز (اتنين)",
+       "alt": {
+        "w": "two",
+        "ar": "اتنين",
+        "s": "I buy two shoes."
+       }
+      },
+      {
+       "w": "paper",
+       "ar": "ورق",
+       "alt": {
+        "w": "page",
+        "ar": "صفحة",
+        "s": "I write on a page."
+       }
+      },
+      {
+       "w": "paragraph",
+       "ar": "فقرة",
+       "alt": {
+        "w": "part of text",
+        "ar": "جزء من كلام",
+        "s": "Read this part of text."
+       }
+      },
+      {
+       "w": "parent",
+       "ar": "والد",
+       "alt": {
+        "w": "father",
+        "ar": "أب",
+        "s": "My father is here."
+       }
+      },
+      {
+       "w": "park",
+       "ar": "حديقة عامة",
+       "alt": {
+        "w": "garden",
+        "ar": "جنينة",
+        "s": "The garden is big."
+       }
+      },
+      {
+       "w": "part",
+       "ar": "جزء",
+       "alt": {
+        "w": "piece",
+        "ar": "حاجة من",
+        "s": "This piece is easy."
+       }
+      },
+      {
+       "w": "partner",
+       "ar": "شريك",
+       "alt": {
+        "w": "friend",
+        "ar": "صاحب",
+        "s": "My friend is kind."
+       }
+      },
+      {
+       "w": "party",
+       "ar": "حفلة",
+       "alt": {
+        "w": "event",
+        "ar": "مناسبة",
+        "s": "The event is at eight."
+       }
+      },
+      {
+       "w": "passport",
+       "ar": "جواز سفر",
+       "alt": {
+        "w": "paper for travel",
+        "ar": "ورق سفر",
+        "s": "My paper for travel is new."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d17p2",
+     "title": "فلوس وقلم",
+     "topic": "",
+     "text": "The past is good. I pay now. I write with a pen. This pencil is short. Many people are here. I put pepper on my food. The day is perfect. This period is short. The person is happy. This is a personal thing.",
+     "targets": [
+      {
+       "w": "past",
+       "ar": "الماضي",
+       "alt": {
+        "w": "before",
+        "ar": "قبل",
+        "s": "The time before is good."
+       }
+      },
+      {
+       "w": "pay",
+       "ar": "يدفع",
+       "alt": {
+        "w": "give money",
+        "ar": "يدي فلوس",
+        "s": "I give money now."
+       }
+      },
+      {
+       "w": "pen",
+       "ar": "قلم",
+       "alt": {
+        "w": "pencil",
+        "ar": "قلم رصاص",
+        "s": "I write with a pencil."
+       }
+      },
+      {
+       "w": "pencil",
+       "ar": "قلم رصاص",
+       "alt": {
+        "w": "pen",
+        "ar": "قلم",
+        "s": "This pen is short."
+       }
+      },
+      {
+       "w": "people",
+       "ar": "ناس",
+       "alt": {
+        "w": "persons",
+        "ar": "أشخاص",
+        "s": "Many persons are here."
+       }
+      },
+      {
+       "w": "pepper",
+       "ar": "فلفل",
+       "alt": {
+        "w": "spice",
+        "ar": "توابل",
+        "s": "I put spice on my food."
+       }
+      },
+      {
+       "w": "perfect",
+       "ar": "ممتاز",
+       "alt": {
+        "w": "great",
+        "ar": "عظيم",
+        "s": "The day is great."
+       }
+      },
+      {
+       "w": "period",
+       "ar": "فترة",
+       "alt": {
+        "w": "time",
+        "ar": "وقت",
+        "s": "This time is short."
+       }
+      },
+      {
+       "w": "person",
+       "ar": "شخص",
+       "alt": {
+        "w": "man",
+        "ar": "راجل",
+        "s": "The man is happy."
+       }
+      },
+      {
+       "w": "personal",
+       "ar": "شخصي",
+       "alt": {
+        "w": "my own",
+        "ar": "بتاعي",
+        "s": "This is my own thing."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d17p3",
+     "title": "صور ومزيكا",
+     "topic": "",
+     "text": "My phone is new. I take a photo. This photograph is old. Read this phrase. I play the piano. This picture is nice. I eat a piece of bread. The pig is big. My shirt is pink. I eat pizza on Friday.",
+     "targets": [
+      {
+       "w": "phone",
+       "ar": "موبايل",
+       "alt": {
+        "w": "mobile",
+        "ar": "موبايل",
+        "s": "My mobile is new."
+       }
+      },
+      {
+       "w": "photo",
+       "ar": "صورة",
+       "alt": {
+        "w": "picture",
+        "ar": "صورة",
+        "s": "I take a picture."
+       }
+      },
+      {
+       "w": "photograph",
+       "ar": "صورة قديمة",
+       "alt": {
+        "w": "picture",
+        "ar": "صورة",
+        "s": "This picture is old."
+       }
+      },
+      {
+       "w": "phrase",
+       "ar": "جملة",
+       "alt": {
+        "w": "sentence",
+        "ar": "جملة",
+        "s": "Read this sentence."
+       }
+      },
+      {
+       "w": "piano",
+       "ar": "بيانو",
+       "alt": {
+        "w": "music",
+        "ar": "مزيكا",
+        "s": "I play music."
+       }
+      },
+      {
+       "w": "picture",
+       "ar": "صورة",
+       "alt": {
+        "w": "photo",
+        "ar": "صورة",
+        "s": "This photo is nice."
+       }
+      },
+      {
+       "w": "piece",
+       "ar": "قطعة",
+       "alt": {
+        "w": "part",
+        "ar": "جزء",
+        "s": "I eat a part of bread."
+       }
+      },
+      {
+       "w": "pig",
+       "ar": "خنزير",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "The animal is big."
+       }
+      },
+      {
+       "w": "pink",
+       "ar": "بمبي",
+       "alt": {
+        "w": "colour",
+        "ar": "لون",
+        "s": "My shirt has a colour."
+       }
+      },
+      {
+       "w": "pizza",
+       "ar": "بيتزا",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I eat food on Friday."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "label": "يوم 18",
+   "note": "A1: خطة وحياة وشغل",
+   "passages": [
+    {
+     "id": "a1d18p1",
+     "title": "خطة وطيارة",
+     "topic": "",
+     "text": "I make a plan. The plane is late. This plant is green. I play football. He is a good player. Please sit here. This point is clear. The police are here. The pool is cold. My friend is poor.",
+     "targets": [
+      {
+       "w": "plan",
+       "ar": "خطة",
+       "alt": {
+        "w": "idea",
+        "ar": "فكرة",
+        "s": "I make an idea."
+       }
+      },
+      {
+       "w": "plane",
+       "ar": "طيارة",
+       "alt": {
+        "w": "flight",
+        "ar": "رحلة",
+        "s": "The flight is late."
+       }
+      },
+      {
+       "w": "plant",
+       "ar": "نبتة",
+       "alt": {
+        "w": "tree",
+        "ar": "شجرة",
+        "s": "This tree is green."
+       }
+      },
+      {
+       "w": "play",
+       "ar": "يلعب",
+       "alt": {
+        "w": "do",
+        "ar": "يعمل",
+        "s": "I do football."
+       }
+      },
+      {
+       "w": "player",
+       "ar": "لاعب",
+       "alt": {
+        "w": "man",
+        "ar": "راجل",
+        "s": "He is a good man in the team."
+       }
+      },
+      {
+       "w": "please",
+       "ar": "لو سمحت",
+       "alt": {
+        "w": "if you can",
+        "ar": "لو تقدر",
+        "s": "If you can, sit here."
+       }
+      },
+      {
+       "w": "point",
+       "ar": "نقطة",
+       "alt": {
+        "w": "idea",
+        "ar": "فكرة",
+        "s": "This idea is clear."
+       }
+      },
+      {
+       "w": "police",
+       "ar": "بوليس",
+       "alt": {
+        "w": "officers",
+        "ar": "أمن",
+        "s": "The officers are here."
+       }
+      },
+      {
+       "w": "pool",
+       "ar": "حمام سباحة",
+       "alt": {
+        "w": "water",
+        "ar": "مية",
+        "s": "The water is cold."
+       }
+      },
+      {
+       "w": "poor",
+       "ar": "فقير",
+       "alt": {
+        "w": "no money",
+        "ar": "مفيش فلوس",
+        "s": "My friend has no money."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d18p2",
+     "title": "سعر وشغل",
+     "topic": "",
+     "text": "This song is popular. My answer is positive. It is possible now. I post a letter. I eat a potato. It costs one pound. I practice English. I practise at home. I prefer tea. I prepare dinner.",
+     "targets": [
+      {
+       "w": "popular",
+       "ar": "مشهور",
+       "alt": {
+        "w": "famous",
+        "ar": "مشهور",
+        "s": "This song is famous."
+       }
+      },
+      {
+       "w": "positive",
+       "ar": "إيجابي",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "My answer is good."
+       }
+      },
+      {
+       "w": "possible",
+       "ar": "ممكن",
+       "alt": {
+        "w": "can be",
+        "ar": "ينفع",
+        "s": "It can be now."
+       }
+      },
+      {
+       "w": "post",
+       "ar": "يبعت بالبريد",
+       "alt": {
+        "w": "send",
+        "ar": "يبعت",
+        "s": "I send a letter."
+       }
+      },
+      {
+       "w": "potato",
+       "ar": "بطاطس",
+       "alt": {
+        "w": "vegetable",
+        "ar": "خضار",
+        "s": "I eat a vegetable."
+       }
+      },
+      {
+       "w": "pound",
+       "ar": "جنيه",
+       "alt": {
+        "w": "money",
+        "ar": "فلوس",
+        "s": "It costs one money."
+       }
+      },
+      {
+       "w": "practice",
+       "ar": "تدريب",
+       "alt": {
+        "w": "work",
+        "ar": "شغل",
+        "s": "I do English work."
+       }
+      },
+      {
+       "w": "practise",
+       "ar": "يتدرب",
+       "alt": {
+        "w": "do",
+        "ar": "يعمل",
+        "s": "I do it at home."
+       }
+      },
+      {
+       "w": "prefer",
+       "ar": "يفضل",
+       "alt": {
+        "w": "like",
+        "ar": "يحب",
+        "s": "I like tea."
+       }
+      },
+      {
+       "w": "prepare",
+       "ar": "يجهز",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "I make dinner."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d18p3",
+     "title": "هدية ومشروع",
+     "topic": "",
+     "text": "This is a present for you. The park is pretty. The price is high. He is probably at home. This is a big problem. This product is new. My programme is at eight. This project is long. My shirt is purple. It is a quarter past eight.",
+     "targets": [
+      {
+       "w": "present",
+       "ar": "هدية",
+       "alt": {
+        "w": "gift",
+        "ar": "هدية",
+        "s": "This is a gift for you."
+       }
+      },
+      {
+       "w": "pretty",
+       "ar": "جميل",
+       "alt": {
+        "w": "beautiful",
+        "ar": "جميل",
+        "s": "The park is beautiful."
+       }
+      },
+      {
+       "w": "price",
+       "ar": "سعر",
+       "alt": {
+        "w": "cost",
+        "ar": "تكلفة",
+        "s": "The cost is high."
+       }
+      },
+      {
+       "w": "probably",
+       "ar": "يمكن",
+       "alt": {
+        "w": "maybe",
+        "ar": "يمكن",
+        "s": "Maybe he is at home."
+       }
+      },
+      {
+       "w": "problem",
+       "ar": "مشكلة",
+       "alt": {
+        "w": "trouble",
+        "ar": "مشكلة",
+        "s": "This is big trouble."
+       }
+      },
+      {
+       "w": "product",
+       "ar": "منتج",
+       "alt": {
+        "w": "thing",
+        "ar": "حاجة",
+        "s": "This thing is new."
+       }
+      },
+      {
+       "w": "programme",
+       "ar": "برنامج",
+       "alt": {
+        "w": "show",
+        "ar": "برنامج",
+        "s": "My show is at eight."
+       }
+      },
+      {
+       "w": "project",
+       "ar": "مشروع",
+       "alt": {
+        "w": "work",
+        "ar": "شغل",
+        "s": "This work is long."
+       }
+      },
+      {
+       "w": "purple",
+       "ar": "موف",
+       "alt": {
+        "w": "colour",
+        "ar": "لون",
+        "s": "My shirt has a colour."
+       }
+      },
+      {
+       "w": "quarter",
+       "ar": "ربع",
+       "alt": {
+        "w": "part",
+        "ar": "جزء",
+        "s": "It is a part past eight."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "label": "يوم 19",
+   "note": "A1: أسئلة ومطعم ويوم عادي",
+   "passages": [
+    {
+     "id": "a1d19p1",
+     "title": "سؤال وراديو",
+     "topic": "",
+     "text": "I ask a question. This car is quick. He walks quickly. The room is quiet. This book is quite good. I listen to the radio. The rain is cold. I read a book. I am a reader. Reading is good.",
+     "targets": [
+      {
+       "w": "question",
+       "ar": "سؤال",
+       "alt": {
+        "w": "ask",
+        "ar": "يسأل",
+        "s": "I ask you."
+       }
+      },
+      {
+       "w": "quick",
+       "ar": "سريع",
+       "alt": {
+        "w": "fast",
+        "ar": "سريع",
+        "s": "This car is fast."
+       }
+      },
+      {
+       "w": "quickly",
+       "ar": "بسرعة",
+       "alt": {
+        "w": "fast",
+        "ar": "بسرعة",
+        "s": "He walks fast."
+       }
+      },
+      {
+       "w": "quiet",
+       "ar": "هادي",
+       "alt": {
+        "w": "not loud",
+        "ar": "مش عالي",
+        "s": "The room is not loud."
+       }
+      },
+      {
+       "w": "quite",
+       "ar": "إلى حد ما",
+       "alt": {
+        "w": "very",
+        "ar": "جدا",
+        "s": "This book is very good."
+       }
+      },
+      {
+       "w": "radio",
+       "ar": "راديو",
+       "alt": {
+        "w": "music",
+        "ar": "مزيكا",
+        "s": "I listen to music."
+       }
+      },
+      {
+       "w": "rain",
+       "ar": "شتا",
+       "alt": {
+        "w": "water",
+        "ar": "مية",
+        "s": "The water from the sky is cold."
+       }
+      },
+      {
+       "w": "read",
+       "ar": "يقرا",
+       "alt": {
+        "w": "look at a book",
+        "ar": "يشوف كتاب",
+        "s": "I look at a book."
+       }
+      },
+      {
+       "w": "reader",
+       "ar": "قارئ",
+       "alt": {
+        "w": "person",
+        "ar": "شخص",
+        "s": "I am a person who reads."
+       }
+      },
+      {
+       "w": "reading",
+       "ar": "قراية",
+       "alt": {
+        "w": "books",
+        "ar": "كتب",
+        "s": "Books are good."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d19p2",
+     "title": "مطعم قريب",
+     "topic": "",
+     "text": "I am ready now. This is a real photo. I am really happy. This is the reason. My car is red. I relax at home. I remember your name. Please repeat the word. This is my report. The restaurant is near.",
+     "targets": [
+      {
+       "w": "ready",
+       "ar": "جاهز",
+       "alt": {
+        "w": "set",
+        "ar": "جاهز",
+        "s": "I am set now."
+       }
+      },
+      {
+       "w": "real",
+       "ar": "حقيقي",
+       "alt": {
+        "w": "true",
+        "ar": "حقيقي",
+        "s": "This is a true photo."
+       }
+      },
+      {
+       "w": "really",
+       "ar": "فعلا",
+       "alt": {
+        "w": "very",
+        "ar": "جدا",
+        "s": "I am very happy."
+       }
+      },
+      {
+       "w": "reason",
+       "ar": "سبب",
+       "alt": {
+        "w": "why",
+        "ar": "ليه",
+        "s": "This is why."
+       }
+      },
+      {
+       "w": "red",
+       "ar": "أحمر",
+       "alt": {
+        "w": "colour",
+        "ar": "لون",
+        "s": "My car has a colour."
+       }
+      },
+      {
+       "w": "relax",
+       "ar": "يرتاح",
+       "alt": {
+        "w": "rest",
+        "ar": "يرتاح",
+        "s": "I rest at home."
+       }
+      },
+      {
+       "w": "remember",
+       "ar": "يفتكر",
+       "alt": {
+        "w": "know",
+        "ar": "يعرف",
+        "s": "I know your name."
+       }
+      },
+      {
+       "w": "repeat",
+       "ar": "يكرر",
+       "alt": {
+        "w": "say",
+        "ar": "يقول",
+        "s": "Please say the word."
+       }
+      },
+      {
+       "w": "report",
+       "ar": "تقرير",
+       "alt": {
+        "w": "paper",
+        "ar": "ورق",
+        "s": "This is my paper."
+       }
+      },
+      {
+       "w": "restaurant",
+       "ar": "مطعم",
+       "alt": {
+        "w": "place to eat",
+        "ar": "مكان أكل",
+        "s": "The place to eat is near."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d19p3",
+     "title": "نتيجة ونهر",
+     "topic": "",
+     "text": "This is the result. I return at eight. I eat rice. He is rich. I ride a bike. This is the right door. The river is long. The road is clean. My room is small. My routine is simple.",
+     "targets": [
+      {
+       "w": "result",
+       "ar": "نتيجة",
+       "alt": {
+        "w": "answer",
+        "ar": "جواب",
+        "s": "This is the answer."
+       }
+      },
+      {
+       "w": "return",
+       "ar": "يرجع",
+       "alt": {
+        "w": "come back",
+        "ar": "يرجع",
+        "s": "I come back at eight."
+       }
+      },
+      {
+       "w": "rice",
+       "ar": "رز",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I eat food."
+       }
+      },
+      {
+       "w": "rich",
+       "ar": "غني",
+       "alt": {
+        "w": "with money",
+        "ar": "معاه فلوس",
+        "s": "He is a man with money."
+       }
+      },
+      {
+       "w": "ride",
+       "ar": "يركب",
+       "alt": {
+        "w": "go by",
+        "ar": "يروح بـ",
+        "s": "I go by bike."
+       }
+      },
+      {
+       "w": "right",
+       "ar": "صح / يمين",
+       "alt": {
+        "w": "correct",
+        "ar": "صح",
+        "s": "This is the correct door."
+       }
+      },
+      {
+       "w": "river",
+       "ar": "نهر",
+       "alt": {
+        "w": "water",
+        "ar": "مية",
+        "s": "The water is long."
+       }
+      },
+      {
+       "w": "road",
+       "ar": "طريق",
+       "alt": {
+        "w": "street",
+        "ar": "شارع",
+        "s": "The street is clean."
+       }
+      },
+      {
+       "w": "room",
+       "ar": "أوضة",
+       "alt": {
+        "w": "place",
+        "ar": "مكان",
+        "s": "My place is small."
+       }
+      },
+      {
+       "w": "routine",
+       "ar": "روتين",
+       "alt": {
+        "w": "my day",
+        "ar": "يومي",
+        "s": "My day is simple."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "label": "يوم 20",
+   "note": "A1: يوم السبت والمدرسة والسوق",
+   "passages": [
+    {
+     "id": "a1d20p1",
+     "title": "قاعدة وجري",
+     "topic": "",
+     "text": "This is a rule. I run every day. My friend is sad. I eat a salad. I put salt on the food. My phone is the same. I eat a sandwich. Saturday is my day off. My school is near. I study science.",
+     "targets": [
+      {
+       "w": "rule",
+       "ar": "قاعدة",
+       "alt": {
+        "w": "law",
+        "ar": "قانون",
+        "s": "This is a law."
+       }
+      },
+      {
+       "w": "run",
+       "ar": "يجري",
+       "alt": {
+        "w": "go fast",
+        "ar": "يجري",
+        "s": "I go fast every day."
+       }
+      },
+      {
+       "w": "sad",
+       "ar": "زعلان",
+       "alt": {
+        "w": "not happy",
+        "ar": "مش مبسوط",
+        "s": "My friend is not happy."
+       }
+      },
+      {
+       "w": "salad",
+       "ar": "سلطة",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I eat food."
+       }
+      },
+      {
+       "w": "salt",
+       "ar": "ملح",
+       "alt": {
+        "w": "spice",
+        "ar": "توابل",
+        "s": "I put spice on the food."
+       }
+      },
+      {
+       "w": "same",
+       "ar": "نفس",
+       "alt": {
+        "w": "like mine",
+        "ar": "زي بتاعي",
+        "s": "My phone is like mine."
+       }
+      },
+      {
+       "w": "sandwich",
+       "ar": "ساندويتش",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I eat food."
+       }
+      },
+      {
+       "w": "saturday",
+       "ar": "سبت",
+       "alt": {
+        "w": "weekend",
+        "ar": "أجازة",
+        "s": "The weekend is my day off."
+       }
+      },
+      {
+       "w": "school",
+       "ar": "مدرسة",
+       "alt": {
+        "w": "place to learn",
+        "ar": "مكان تعلم",
+        "s": "My place to learn is near."
+       }
+      },
+      {
+       "w": "science",
+       "ar": "علم",
+       "alt": {
+        "w": "study",
+        "ar": "دراسة",
+        "s": "I study a science."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d20p2",
+     "title": "بحر وقسم",
+     "topic": "",
+     "text": "He is a scientist. The sea is blue. This is my second day. Read this section. I sell my car. I send a message. Read this sentence. September is warm. My brother is seventeen. My father is seventy.",
+     "targets": [
+      {
+       "w": "scientist",
+       "ar": "عالم",
+       "alt": {
+        "w": "doctor",
+        "ar": "دكتور",
+        "s": "He is a doctor of science."
+       }
+      },
+      {
+       "w": "sea",
+       "ar": "بحر",
+       "alt": {
+        "w": "water",
+        "ar": "مية",
+        "s": "The water is blue."
+       }
+      },
+      {
+       "w": "second",
+       "ar": "تاني",
+       "alt": {
+        "w": "next",
+        "ar": "اللي بعده",
+        "s": "This is my next day."
+       }
+      },
+      {
+       "w": "section",
+       "ar": "قسم",
+       "alt": {
+        "w": "part",
+        "ar": "جزء",
+        "s": "Read this part."
+       }
+      },
+      {
+       "w": "sell",
+       "ar": "يبيع",
+       "alt": {
+        "w": "give",
+        "ar": "يدي",
+        "s": "I give my car for money."
+       }
+      },
+      {
+       "w": "send",
+       "ar": "يبعت",
+       "alt": {
+        "w": "post",
+        "ar": "يبعت",
+        "s": "I post a message."
+       }
+      },
+      {
+       "w": "sentence",
+       "ar": "جملة",
+       "alt": {
+        "w": "line",
+        "ar": "سطر",
+        "s": "Read this line."
+       }
+      },
+      {
+       "w": "september",
+       "ar": "سبتمبر",
+       "alt": {
+        "w": "autumn",
+        "ar": "خريف",
+        "s": "Autumn is warm."
+       }
+      },
+      {
+       "w": "seventeen",
+       "ar": "سبعتاشر",
+       "alt": {
+        "w": "eighteen",
+        "ar": "تمانتاشر",
+        "s": "My brother is eighteen."
+       }
+      },
+      {
+       "w": "seventy",
+       "ar": "سبعين",
+       "alt": {
+        "w": "eighty",
+        "ar": "تمانين",
+        "s": "My father is eighty."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d20p3",
+     "title": "دش وسوق",
+     "topic": "",
+     "text": "I share my food. The sheep is white. My shirt is clean. My shoe is new. The shop is open. I do the shopping. This book is short. Show me your phone. I take a shower. My friend is sick.",
+     "targets": [
+      {
+       "w": "share",
+       "ar": "يشارك",
+       "alt": {
+        "w": "give part",
+        "ar": "يدي جزء",
+        "s": "I give part of my food."
+       }
+      },
+      {
+       "w": "sheep",
+       "ar": "خروف",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "The animal is white."
+       }
+      },
+      {
+       "w": "shirt",
+       "ar": "قميص",
+       "alt": {
+        "w": "clothes",
+        "ar": "هدوم",
+        "s": "My clothes are clean."
+       }
+      },
+      {
+       "w": "shoe",
+       "ar": "جزمة",
+       "alt": {
+        "w": "clothes",
+        "ar": "هدوم",
+        "s": "My clothes are new."
+       }
+      },
+      {
+       "w": "shop",
+       "ar": "محل",
+       "alt": {
+        "w": "store",
+        "ar": "محل",
+        "s": "The store is open."
+       }
+      },
+      {
+       "w": "shopping",
+       "ar": "تسوق",
+       "alt": {
+        "w": "buying",
+        "ar": "شرا",
+        "s": "I do the buying."
+       }
+      },
+      {
+       "w": "short",
+       "ar": "قصير",
+       "alt": {
+        "w": "not long",
+        "ar": "مش طويل",
+        "s": "This book is not long."
+       }
+      },
+      {
+       "w": "show",
+       "ar": "يوري",
+       "alt": {
+        "w": "let me see",
+        "ar": "خليني أشوف",
+        "s": "Let me see your phone."
+       }
+      },
+      {
+       "w": "shower",
+       "ar": "دش",
+       "alt": {
+        "w": "wash",
+        "ar": "يستحم",
+        "s": "I wash in the bathroom."
+       }
+      },
+      {
+       "w": "sick",
+       "ar": "عيان",
+       "alt": {
+        "w": "not well",
+        "ar": "مش كويس",
+        "s": "My friend is not well."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "label": "يوم 21",
+   "note": "A1: الناس والبيت والكلام",
+   "passages": [
+    {
+     "id": "a1d21p1",
+     "title": "صوت وأغنية",
+     "topic": "",
+     "text": "My bag is similar. I sing a song. She is a singer. My sister is here. Please sit down. This situation is new. My brother is sixteen. My father is sixty. My skill is writing. Her skirt is blue.",
+     "targets": [
+      {
+       "w": "similar",
+       "ar": "زي",
+       "alt": {
+        "w": "same",
+        "ar": "نفس",
+        "s": "My bag is the same."
+       }
+      },
+      {
+       "w": "sing",
+       "ar": "يغني",
+       "alt": {
+        "w": "play music",
+        "ar": "يعمل مزيكا",
+        "s": "I play music with my voice."
+       }
+      },
+      {
+       "w": "singer",
+       "ar": "مغني",
+       "alt": {
+        "w": "star",
+        "ar": "نجم",
+        "s": "She is a music star."
+       }
+      },
+      {
+       "w": "sister",
+       "ar": "أخت",
+       "alt": {
+        "w": "brother",
+        "ar": "أخ",
+        "s": "My brother is here."
+       }
+      },
+      {
+       "w": "sit",
+       "ar": "يقعد",
+       "alt": {
+        "w": "stay",
+        "ar": "يقعد",
+        "s": "Please stay here."
+       }
+      },
+      {
+       "w": "situation",
+       "ar": "موقف",
+       "alt": {
+        "w": "case",
+        "ar": "حالة",
+        "s": "This case is new."
+       }
+      },
+      {
+       "w": "sixteen",
+       "ar": "ستاشر",
+       "alt": {
+        "w": "fifteen",
+        "ar": "خمستاشر",
+        "s": "My brother is fifteen."
+       }
+      },
+      {
+       "w": "sixty",
+       "ar": "ستين",
+       "alt": {
+        "w": "fifty",
+        "ar": "خمسين",
+        "s": "My father is fifty."
+       }
+      },
+      {
+       "w": "skill",
+       "ar": "مهارة",
+       "alt": {
+        "w": "thing I can do",
+        "ar": "حاجة بعرفها",
+        "s": "My thing I can do is writing."
+       }
+      },
+      {
+       "w": "skirt",
+       "ar": "جيبة",
+       "alt": {
+        "w": "dress",
+        "ar": "فستان",
+        "s": "Her dress is blue."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d21p2",
+     "title": "نوم وتلج",
+     "topic": "",
+     "text": "I sleep at ten. The car is slow. My room is small. A snake is long. The snow is cold. Somebody is at the door. Someone is here. I need something. My son is five. This song is nice.",
+     "targets": [
+      {
+       "w": "sleep",
+       "ar": "ينام",
+       "alt": {
+        "w": "rest",
+        "ar": "يرتاح",
+        "s": "I rest at ten."
+       }
+      },
+      {
+       "w": "slow",
+       "ar": "بطيء",
+       "alt": {
+        "w": "not fast",
+        "ar": "مش سريع",
+        "s": "The car is not fast."
+       }
+      },
+      {
+       "w": "small",
+       "ar": "صغير",
+       "alt": {
+        "w": "little",
+        "ar": "صغير",
+        "s": "My room is little."
+       }
+      },
+      {
+       "w": "snake",
+       "ar": "تعبان",
+       "alt": {
+        "w": "animal",
+        "ar": "حيوان",
+        "s": "The animal is long."
+       }
+      },
+      {
+       "w": "snow",
+       "ar": "تلج",
+       "alt": {
+        "w": "cold water",
+        "ar": "مية ساقعة",
+        "s": "The cold water from the sky is here."
+       }
+      },
+      {
+       "w": "somebody",
+       "ar": "حد",
+       "alt": {
+        "w": "a person",
+        "ar": "شخص",
+        "s": "A person is at the door."
+       }
+      },
+      {
+       "w": "someone",
+       "ar": "حد",
+       "alt": {
+        "w": "a person",
+        "ar": "شخص",
+        "s": "A person is here."
+       }
+      },
+      {
+       "w": "something",
+       "ar": "حاجة",
+       "alt": {
+        "w": "a thing",
+        "ar": "حاجة",
+        "s": "I need a thing."
+       }
+      },
+      {
+       "w": "son",
+       "ar": "ابن",
+       "alt": {
+        "w": "child",
+        "ar": "طفل",
+        "s": "My child is five."
+       }
+      },
+      {
+       "w": "song",
+       "ar": "أغنية",
+       "alt": {
+        "w": "music",
+        "ar": "مزيكا",
+        "s": "This music is nice."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d21p3",
+     "title": "شوربة واسم",
+     "topic": "",
+     "text": "I come soon. I am sorry. This sound is loud. I eat soup. We go south. This space is big. I speak English. This day is special. Please spell your name. My spelling is good.",
+     "targets": [
+      {
+       "w": "soon",
+       "ar": "قريب",
+       "alt": {
+        "w": "later",
+        "ar": "بعدين",
+        "s": "I come later."
+       }
+      },
+      {
+       "w": "sorry",
+       "ar": "آسف",
+       "alt": {
+        "w": "excuse me",
+        "ar": "معلش",
+        "s": "Excuse me."
+       }
+      },
+      {
+       "w": "sound",
+       "ar": "صوت",
+       "alt": {
+        "w": "noise",
+        "ar": "صوت",
+        "s": "This noise is loud."
+       }
+      },
+      {
+       "w": "soup",
+       "ar": "شوربة",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I eat food."
+       }
+      },
+      {
+       "w": "south",
+       "ar": "جنوب",
+       "alt": {
+        "w": "north",
+        "ar": "شمال",
+        "s": "We go north."
+       }
+      },
+      {
+       "w": "space",
+       "ar": "مساحة",
+       "alt": {
+        "w": "place",
+        "ar": "مكان",
+        "s": "This place is big."
+       }
+      },
+      {
+       "w": "speak",
+       "ar": "يتكلم",
+       "alt": {
+        "w": "talk",
+        "ar": "يتكلم",
+        "s": "I talk English."
+       }
+      },
+      {
+       "w": "special",
+       "ar": "مميز",
+       "alt": {
+        "w": "important",
+        "ar": "مهم",
+        "s": "This day is important."
+       }
+      },
+      {
+       "w": "spell",
+       "ar": "يهجّي",
+       "alt": {
+        "w": "say the letters",
+        "ar": "يقول الحروف",
+        "s": "Please say the letters of your name."
+       }
+      },
+      {
+       "w": "spelling",
+       "ar": "هجاء",
+       "alt": {
+        "w": "letters",
+        "ar": "حروف",
+        "s": "My letters are good."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "label": "يوم 22",
+   "note": "A1: رياضة ودراسة وصيف",
+   "passages": [
+    {
+     "id": "a1d22p1",
+     "title": "ماتش ومحطة",
+     "topic": "",
+     "text": "I spend money. My sport is football. Spring is nice. Please stand here. The star is bright. I start now. This statement is short. The station is near. I stay at home. The bus stop is here.",
+     "targets": [
+      {
+       "w": "spend",
+       "ar": "يصرف",
+       "alt": {
+        "w": "use money",
+        "ar": "يستخدم فلوس",
+        "s": "I use money."
+       }
+      },
+      {
+       "w": "sport",
+       "ar": "رياضة",
+       "alt": {
+        "w": "game",
+        "ar": "لعبة",
+        "s": "My game is football."
+       }
+      },
+      {
+       "w": "spring",
+       "ar": "ربيع",
+       "alt": {
+        "w": "good weather",
+        "ar": "جو حلو",
+        "s": "The good weather is nice."
+       }
+      },
+      {
+       "w": "stand",
+       "ar": "يقف",
+       "alt": {
+        "w": "be up",
+        "ar": "يقف",
+        "s": "Please be up here."
+       }
+      },
+      {
+       "w": "star",
+       "ar": "نجمة",
+       "alt": {
+        "w": "light in the sky",
+        "ar": "نور في السما",
+        "s": "The light in the sky is bright."
+       }
+      },
+      {
+       "w": "start",
+       "ar": "يبدأ",
+       "alt": {
+        "w": "begin",
+        "ar": "يبدأ",
+        "s": "I begin now."
+       }
+      },
+      {
+       "w": "statement",
+       "ar": "تصريح",
+       "alt": {
+        "w": "words",
+        "ar": "كلام",
+        "s": "This words are short."
+       }
+      },
+      {
+       "w": "station",
+       "ar": "محطة",
+       "alt": {
+        "w": "stop",
+        "ar": "موقف",
+        "s": "The stop is near."
+       }
+      },
+      {
+       "w": "stay",
+       "ar": "يفضل / يقعد",
+       "alt": {
+        "w": "be",
+        "ar": "يكون",
+        "s": "I be at home."
+       }
+      },
+      {
+       "w": "stop",
+       "ar": "يقف / موقف",
+       "alt": {
+        "w": "end",
+        "ar": "ينهي",
+        "s": "The bus ends here."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d22p2",
+     "title": "حكاية ودراسة",
+     "topic": "",
+     "text": "This story is long. My street is quiet. My brother is strong. I am a student. I study English. I like this style. My subject is science. Success is good. I put sugar in tea. Summer is hot.",
+     "targets": [
+      {
+       "w": "story",
+       "ar": "حكاية",
+       "alt": {
+        "w": "tale",
+        "ar": "حكاية",
+        "s": "This tale is long."
+       }
+      },
+      {
+       "w": "street",
+       "ar": "شارع",
+       "alt": {
+        "w": "road",
+        "ar": "طريق",
+        "s": "My road is quiet."
+       }
+      },
+      {
+       "w": "strong",
+       "ar": "قوي",
+       "alt": {
+        "w": "big",
+        "ar": "كبير",
+        "s": "My brother is big."
+       }
+      },
+      {
+       "w": "student",
+       "ar": "طالب",
+       "alt": {
+        "w": "person at school",
+        "ar": "شخص في المدرسة",
+        "s": "I am a person at school."
+       }
+      },
+      {
+       "w": "study",
+       "ar": "يدرس",
+       "alt": {
+        "w": "learn",
+        "ar": "يتعلم",
+        "s": "I learn English."
+       }
+      },
+      {
+       "w": "style",
+       "ar": "ستايل",
+       "alt": {
+        "w": "way",
+        "ar": "طريقة",
+        "s": "I like this way."
+       }
+      },
+      {
+       "w": "subject",
+       "ar": "مادة",
+       "alt": {
+        "w": "lesson",
+        "ar": "درس",
+        "s": "My lesson is science."
+       }
+      },
+      {
+       "w": "success",
+       "ar": "نجاح",
+       "alt": {
+        "w": "good result",
+        "ar": "نتيجة كويسة",
+        "s": "A good result is good."
+       }
+      },
+      {
+       "w": "sugar",
+       "ar": "سكر",
+       "alt": {
+        "w": "sweet thing",
+        "ar": "حاجة سكرية",
+        "s": "I put a sweet thing in tea."
+       }
+      },
+      {
+       "w": "summer",
+       "ar": "صيف",
+       "alt": {
+        "w": "hot time",
+        "ar": "وقت حر",
+        "s": "The hot time is hot."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d22p3",
+     "title": "شمس وسوبر ماركت",
+     "topic": "",
+     "text": "The sun is hot. Sunday is my day off. Today is sunny. The supermarket is big. I am sure. My sweater is warm. I swim in the sea. Swimming is fun. My t-shirt is white. The table is clean.",
+     "targets": [
+      {
+       "w": "sun",
+       "ar": "شمس",
+       "alt": {
+        "w": "hot star",
+        "ar": "نجم حر",
+        "s": "The hot star is hot."
+       }
+      },
+      {
+       "w": "sunday",
+       "ar": "حد",
+       "alt": {
+        "w": "weekend",
+        "ar": "أجازة",
+        "s": "The weekend is my day off."
+       }
+      },
+      {
+       "w": "sunny",
+       "ar": "مشمس",
+       "alt": {
+        "w": "with sun",
+        "ar": "فيه شمس",
+        "s": "Today is a day with sun."
+       }
+      },
+      {
+       "w": "supermarket",
+       "ar": "سوبر ماركت",
+       "alt": {
+        "w": "big shop",
+        "ar": "محل كبير",
+        "s": "The big shop is big."
+       }
+      },
+      {
+       "w": "sure",
+       "ar": "متأكد",
+       "alt": {
+        "w": "certain",
+        "ar": "متأكد",
+        "s": "I am certain."
+       }
+      },
+      {
+       "w": "sweater",
+       "ar": "بلوفر",
+       "alt": {
+        "w": "warm clothes",
+        "ar": "هدوم دافية",
+        "s": "My warm clothes are warm."
+       }
+      },
+      {
+       "w": "swim",
+       "ar": "يعوم",
+       "alt": {
+        "w": "water",
+        "ar": "مية",
+        "s": "I am in the water."
+       }
+      },
+      {
+       "w": "swimming",
+       "ar": "عوم",
+       "alt": {
+        "w": "sport",
+        "ar": "رياضة",
+        "s": "Swimming is a good sport."
+       }
+      },
+      {
+       "w": "t-shirt",
+       "ar": "تي شيرت",
+       "alt": {
+        "w": "shirt",
+        "ar": "قميص",
+        "s": "My shirt is white."
+       }
+      },
+      {
+       "w": "table",
+       "ar": "ترابيزة",
+       "alt": {
+        "w": "desk",
+        "ar": "مكتب",
+        "s": "The desk is clean."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "label": "يوم 23",
+   "note": "A1: كلام وتليفزيون وسفر",
+   "passages": [
+    {
+     "id": "a1d23p1",
+     "title": "كلام وتليفزيون",
+     "topic": "",
+     "text": "I talk to my friend. My brother is tall. I take a taxi. I drink tea. I teach English. My teacher is kind. My team is good. He is a teenager. My telephone is new. I watch television.",
+     "targets": [
+      {
+       "w": "talk",
+       "ar": "يتكلم",
+       "alt": {
+        "w": "speak",
+        "ar": "يتكلم",
+        "s": "I speak to my friend."
+       }
+      },
+      {
+       "w": "tall",
+       "ar": "طويل",
+       "alt": {
+        "w": "high",
+        "ar": "عالي",
+        "s": "My brother is high."
+       }
+      },
+      {
+       "w": "taxi",
+       "ar": "تاكسي",
+       "alt": {
+        "w": "car",
+        "ar": "عربية",
+        "s": "I take a car."
+       }
+      },
+      {
+       "w": "tea",
+       "ar": "شاي",
+       "alt": {
+        "w": "drink",
+        "ar": "مشروب",
+        "s": "I drink a hot drink."
+       }
+      },
+      {
+       "w": "teach",
+       "ar": "يدرّس",
+       "alt": {
+        "w": "show",
+        "ar": "يوري",
+        "s": "I show English to people."
+       }
+      },
+      {
+       "w": "teacher",
+       "ar": "مدرس",
+       "alt": {
+        "w": "doctor",
+        "ar": "دكتور",
+        "s": "My doctor is kind."
+       }
+      },
+      {
+       "w": "team",
+       "ar": "فريق",
+       "alt": {
+        "w": "group",
+        "ar": "مجموعة",
+        "s": "My group is good."
+       }
+      },
+      {
+       "w": "teenager",
+       "ar": "مراهق",
+       "alt": {
+        "w": "young person",
+        "ar": "شخص صغير",
+        "s": "He is a young person."
+       }
+      },
+      {
+       "w": "telephone",
+       "ar": "تليفون",
+       "alt": {
+        "w": "phone",
+        "ar": "موبايل",
+        "s": "My phone is new."
+       }
+      },
+      {
+       "w": "television",
+       "ar": "تليفزيون",
+       "alt": {
+        "w": "TV",
+        "ar": "تليفزيون",
+        "s": "I watch TV."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d23p2",
+     "title": "اختبار ومكالمة",
+     "topic": "",
+     "text": "I play tennis. The food is terrible. My test is easy. I send a text. My car is better than yours. I thank you. Thanks a lot. The theatre is near. This thing is small. Today is the third day.",
+     "targets": [
+      {
+       "w": "tennis",
+       "ar": "تنس",
+       "alt": {
+        "w": "sport",
+        "ar": "رياضة",
+        "s": "I play a sport."
+       }
+      },
+      {
+       "w": "terrible",
+       "ar": "وحش",
+       "alt": {
+        "w": "very bad",
+        "ar": "وحش جدا",
+        "s": "The food is very bad."
+       }
+      },
+      {
+       "w": "test",
+       "ar": "اختبار",
+       "alt": {
+        "w": "exam",
+        "ar": "امتحان",
+        "s": "My exam is easy."
+       }
+      },
+      {
+       "w": "text",
+       "ar": "رسالة",
+       "alt": {
+        "w": "message",
+        "ar": "رسالة",
+        "s": "I send a message."
+       }
+      },
+      {
+       "w": "than",
+       "ar": "من (في المقارنة)",
+       "alt": {
+        "w": "more",
+        "ar": "أكتر",
+        "s": "My car is more good than yours."
+       }
+      },
+      {
+       "w": "thank",
+       "ar": "يشكر",
+       "alt": {
+        "w": "say thanks",
+        "ar": "يقول شكرا",
+        "s": "I say thanks to you."
+       }
+      },
+      {
+       "w": "thanks",
+       "ar": "شكرا",
+       "alt": {
+        "w": "thank you",
+        "ar": "شكرا",
+        "s": "Thank you a lot."
+       }
+      },
+      {
+       "w": "theatre",
+       "ar": "مسرح",
+       "alt": {
+        "w": "cinema",
+        "ar": "سينما",
+        "s": "The cinema is near."
+       }
+      },
+      {
+       "w": "thing",
+       "ar": "حاجة",
+       "alt": {
+        "w": "object",
+        "ar": "حاجة",
+        "s": "This object is small."
+       }
+      },
+      {
+       "w": "third",
+       "ar": "تالت",
+       "alt": {
+        "w": "second",
+        "ar": "تاني",
+        "s": "Today is the second day."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d23p3",
+     "title": "تذكرة ومشوار",
+     "topic": "",
+     "text": "I am thirsty. My sister is thirteen. My father is thirty. I have a thousand pounds. I walk through the park. Thursday is my day off. I buy a ticket. I have time. I am tired. Read this title.",
+     "targets": [
+      {
+       "w": "thirsty",
+       "ar": "عطشان",
+       "alt": {
+        "w": "need water",
+        "ar": "عايز مية",
+        "s": "I need water."
+       }
+      },
+      {
+       "w": "thirteen",
+       "ar": "تلاتاشر",
+       "alt": {
+        "w": "fourteen",
+        "ar": "أربعتاشر",
+        "s": "My sister is fourteen."
+       }
+      },
+      {
+       "w": "thirty",
+       "ar": "تلاتين",
+       "alt": {
+        "w": "forty",
+        "ar": "أربعين",
+        "s": "My father is forty."
+       }
+      },
+      {
+       "w": "thousand",
+       "ar": "ألف",
+       "alt": {
+        "w": "a lot",
+        "ar": "كتير",
+        "s": "I have a lot of pounds."
+       }
+      },
+      {
+       "w": "through",
+       "ar": "من خلال",
+       "alt": {
+        "w": "in",
+        "ar": "في",
+        "s": "I walk in the park."
+       }
+      },
+      {
+       "w": "thursday",
+       "ar": "خميس",
+       "alt": {
+        "w": "weekend",
+        "ar": "أجازة",
+        "s": "The weekend is my day off."
+       }
+      },
+      {
+       "w": "ticket",
+       "ar": "تذكرة",
+       "alt": {
+        "w": "paper",
+        "ar": "ورق",
+        "s": "I buy a paper for the bus."
+       }
+      },
+      {
+       "w": "time",
+       "ar": "وقت",
+       "alt": {
+        "w": "moment",
+        "ar": "لحظة",
+        "s": "I have a moment."
+       }
+      },
+      {
+       "w": "tired",
+       "ar": "تعبان",
+       "alt": {
+        "w": "not fresh",
+        "ar": "مش ناشط",
+        "s": "I am not fresh."
+       }
+      },
+      {
+       "w": "title",
+       "ar": "عنوان",
+       "alt": {
+        "w": "name",
+        "ar": "اسم",
+        "s": "Read this name."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "label": "يوم 24",
+   "note": "A1: سفر ومدينة وحاجات",
+   "passages": [
+    {
+     "id": "a1d24p1",
+     "title": "قطر ومدينة",
+     "topic": "",
+     "text": "The toilet is here. I eat a tomato. I study tonight. My tooth is white. This topic is easy. He is a tourist. My town is small. The traffic is bad. The train is late. I travel by bus.",
+     "targets": [
+      {
+       "w": "toilet",
+       "ar": "حمام",
+       "alt": {
+        "w": "bathroom",
+        "ar": "حمام",
+        "s": "The bathroom is here."
+       }
+      },
+      {
+       "w": "tomato",
+       "ar": "طماطم",
+       "alt": {
+        "w": "vegetable",
+        "ar": "خضار",
+        "s": "I eat a vegetable."
+       }
+      },
+      {
+       "w": "tonight",
+       "ar": "الليلة",
+       "alt": {
+        "w": "evening",
+        "ar": "بالليل",
+        "s": "I study this evening."
+       }
+      },
+      {
+       "w": "tooth",
+       "ar": "سنة",
+       "alt": {
+        "w": "teeth",
+        "ar": "سنان",
+        "s": "My teeth are white."
+       }
+      },
+      {
+       "w": "topic",
+       "ar": "موضوع",
+       "alt": {
+        "w": "subject",
+        "ar": "موضوع",
+        "s": "This subject is easy."
+       }
+      },
+      {
+       "w": "tourist",
+       "ar": "سائح",
+       "alt": {
+        "w": "visitor",
+        "ar": "زائر",
+        "s": "He is a visitor."
+       }
+      },
+      {
+       "w": "town",
+       "ar": "بلدة",
+       "alt": {
+        "w": "city",
+        "ar": "مدينة",
+        "s": "My city is small."
+       }
+      },
+      {
+       "w": "traffic",
+       "ar": "مرور",
+       "alt": {
+        "w": "cars",
+        "ar": "عربيات",
+        "s": "The cars are bad on the road."
+       }
+      },
+      {
+       "w": "train",
+       "ar": "قطر",
+       "alt": {
+        "w": "bus",
+        "ar": "أتوبيس",
+        "s": "The bus is late."
+       }
+      },
+      {
+       "w": "travel",
+       "ar": "يسافر",
+       "alt": {
+        "w": "go",
+        "ar": "يروح",
+        "s": "I go by bus."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d24p2",
+     "title": "رحلة وجمعة",
+     "topic": "",
+     "text": "The tree is big. My trip is long. My trousers are new. This is true. Tuesday is a work day. Turn left here. I watch TV. My brother is twelve. My sister is twenty. I go twice a week.",
+     "targets": [
+      {
+       "w": "tree",
+       "ar": "شجرة",
+       "alt": {
+        "w": "plant",
+        "ar": "نبتة",
+        "s": "The plant is big."
+       }
+      },
+      {
+       "w": "trip",
+       "ar": "رحلة",
+       "alt": {
+        "w": "journey",
+        "ar": "رحلة",
+        "s": "My journey is long."
+       }
+      },
+      {
+       "w": "trousers",
+       "ar": "بنطلون",
+       "alt": {
+        "w": "jeans",
+        "ar": "جينز",
+        "s": "My jeans are new."
+       }
+      },
+      {
+       "w": "true",
+       "ar": "صح",
+       "alt": {
+        "w": "right",
+        "ar": "صح",
+        "s": "This is right."
+       }
+      },
+      {
+       "w": "tuesday",
+       "ar": "تلات",
+       "alt": {
+        "w": "monday",
+        "ar": "اتنين",
+        "s": "Monday is a work day."
+       }
+      },
+      {
+       "w": "turn",
+       "ar": "يلف",
+       "alt": {
+        "w": "go",
+        "ar": "يروح",
+        "s": "Go left here."
+       }
+      },
+      {
+       "w": "tv",
+       "ar": "تليفزيون",
+       "alt": {
+        "w": "television",
+        "ar": "تليفزيون",
+        "s": "I watch television."
+       }
+      },
+      {
+       "w": "twelve",
+       "ar": "اتناشر",
+       "alt": {
+        "w": "thirteen",
+        "ar": "تلاتاشر",
+        "s": "My brother is thirteen."
+       }
+      },
+      {
+       "w": "twenty",
+       "ar": "عشرين",
+       "alt": {
+        "w": "thirty",
+        "ar": "تلاتين",
+        "s": "My sister is thirty."
+       }
+      },
+      {
+       "w": "twice",
+       "ar": "مرتين",
+       "alt": {
+        "w": "two times",
+        "ar": "مرتين",
+        "s": "I go two times a week."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d24p3",
+     "title": "جامعة وإجازة",
+     "topic": "",
+     "text": "This type is good. Take an umbrella. My uncle is here. I understand you. My university is far. Wait until eight. My room is upstairs. This is useful. I usually walk. My vacation is in July.",
+     "targets": [
+      {
+       "w": "type",
+       "ar": "نوع",
+       "alt": {
+        "w": "kind",
+        "ar": "نوع",
+        "s": "This kind is good."
+       }
+      },
+      {
+       "w": "umbrella",
+       "ar": "شمسية",
+       "alt": {
+        "w": "coat",
+        "ar": "بالطو",
+        "s": "Take a coat."
+       }
+      },
+      {
+       "w": "uncle",
+       "ar": "عم",
+       "alt": {
+        "w": "cousin",
+        "ar": "ابن العم",
+        "s": "My cousin is here."
+       }
+      },
+      {
+       "w": "understand",
+       "ar": "يفهم",
+       "alt": {
+        "w": "know",
+        "ar": "يعرف",
+        "s": "I know what you say."
+       }
+      },
+      {
+       "w": "university",
+       "ar": "جامعة",
+       "alt": {
+        "w": "college",
+        "ar": "كلية",
+        "s": "My college is far."
+       }
+      },
+      {
+       "w": "until",
+       "ar": "لحد",
+       "alt": {
+        "w": "to",
+        "ar": "لحد",
+        "s": "Wait to eight."
+       }
+      },
+      {
+       "w": "upstairs",
+       "ar": "فوق",
+       "alt": {
+        "w": "up",
+        "ar": "فوق",
+        "s": "My room is up."
+       }
+      },
+      {
+       "w": "useful",
+       "ar": "مفيد",
+       "alt": {
+        "w": "good",
+        "ar": "كويس",
+        "s": "This is good."
+       }
+      },
+      {
+       "w": "usually",
+       "ar": "عادة",
+       "alt": {
+        "w": "often",
+        "ar": "كتير",
+        "s": "I often walk."
+       }
+      },
+      {
+       "w": "vacation",
+       "ar": "إجازة",
+       "alt": {
+        "w": "holiday",
+        "ar": "أجازة",
+        "s": "My holiday is in July."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "label": "يوم 25",
+   "note": "A1: قرية وموقع وجو",
+   "passages": [
+    {
+     "id": "a1d25p1",
+     "title": "قرية وزيارة",
+     "topic": "",
+     "text": "I eat a vegetable. I watch a video. The village is small. I visit my friend. He is a visitor. Please wait here. The waiter is kind. I wake at seven. I walk to work. The wall is white.",
+     "targets": [
+      {
+       "w": "vegetable",
+       "ar": "خضار",
+       "alt": {
+        "w": "food",
+        "ar": "أكل",
+        "s": "I eat food."
+       }
+      },
+      {
+       "w": "video",
+       "ar": "فيديو",
+       "alt": {
+        "w": "film",
+        "ar": "فيلم",
+        "s": "I watch a film."
+       }
+      },
+      {
+       "w": "village",
+       "ar": "قرية",
+       "alt": {
+        "w": "town",
+        "ar": "بلدة",
+        "s": "The town is small."
+       }
+      },
+      {
+       "w": "visit",
+       "ar": "يزور",
+       "alt": {
+        "w": "see",
+        "ar": "يشوف",
+        "s": "I see my friend."
+       }
+      },
+      {
+       "w": "visitor",
+       "ar": "زائر",
+       "alt": {
+        "w": "guest",
+        "ar": "ضيف",
+        "s": "He is a guest."
+       }
+      },
+      {
+       "w": "wait",
+       "ar": "يستنى",
+       "alt": {
+        "w": "stay",
+        "ar": "يقعد",
+        "s": "Please stay here."
+       }
+      },
+      {
+       "w": "waiter",
+       "ar": "ويتر",
+       "alt": {
+        "w": "man",
+        "ar": "راجل",
+        "s": "The man is kind."
+       }
+      },
+      {
+       "w": "wake",
+       "ar": "يصحى",
+       "alt": {
+        "w": "get up",
+        "ar": "يقوم",
+        "s": "I get up at seven."
+       }
+      },
+      {
+       "w": "walk",
+       "ar": "يمشي",
+       "alt": {
+        "w": "go",
+        "ar": "يروح",
+        "s": "I go to work."
+       }
+      },
+      {
+       "w": "wall",
+       "ar": "حيطة",
+       "alt": {
+        "w": "door",
+        "ar": "باب",
+        "s": "The door is white."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d25p2",
+     "title": "موقع وجو",
+     "topic": "",
+     "text": "The tea is warm. I wash my hands. I watch television. I drink water. This way is short. I wear a coat. The weather is nice. This website is good. Wednesday is a work day. This week is long.",
+     "targets": [
+      {
+       "w": "warm",
+       "ar": "دافي",
+       "alt": {
+        "w": "hot",
+        "ar": "سخن",
+        "s": "The tea is hot."
+       }
+      },
+      {
+       "w": "wash",
+       "ar": "يغسل",
+       "alt": {
+        "w": "clean",
+        "ar": "ينضف",
+        "s": "I clean my hands."
+       }
+      },
+      {
+       "w": "watch",
+       "ar": "يتفرج",
+       "alt": {
+        "w": "see",
+        "ar": "يشوف",
+        "s": "I see television."
+       }
+      },
+      {
+       "w": "water",
+       "ar": "مية",
+       "alt": {
+        "w": "drink",
+        "ar": "مشروب",
+        "s": "I drink a cold drink."
+       }
+      },
+      {
+       "w": "way",
+       "ar": "طريق",
+       "alt": {
+        "w": "road",
+        "ar": "طريق",
+        "s": "This road is short."
+       }
+      },
+      {
+       "w": "wear",
+       "ar": "يلبس",
+       "alt": {
+        "w": "have",
+        "ar": "يمسك",
+        "s": "I have a coat."
+       }
+      },
+      {
+       "w": "weather",
+       "ar": "جو",
+       "alt": {
+        "w": "sky",
+        "ar": "سما",
+        "s": "The sky is nice."
+       }
+      },
+      {
+       "w": "website",
+       "ar": "موقع",
+       "alt": {
+        "w": "page",
+        "ar": "صفحة",
+        "s": "This page is good."
+       }
+      },
+      {
+       "w": "wednesday",
+       "ar": "أربع",
+       "alt": {
+        "w": "tuesday",
+        "ar": "تلات",
+        "s": "Tuesday is a work day."
+       }
+      },
+      {
+       "w": "week",
+       "ar": "أسبوع",
+       "alt": {
+        "w": "month",
+        "ar": "شهر",
+        "s": "This month is long."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d25p3",
+     "title": "ويك إند ونبيت",
+     "topic": "",
+     "text": "The weekend is near. Welcome to my home. We go west. My shirt is white. His wife is a doctor. I want to win. Open the window. I drink wine. Winter is cold. I go without my bag.",
+     "targets": [
+      {
+       "w": "weekend",
+       "ar": "ويك إند",
+       "alt": {
+        "w": "holiday",
+        "ar": "أجازة",
+        "s": "The holiday is near."
+       }
+      },
+      {
+       "w": "welcome",
+       "ar": "أهلا",
+       "alt": {
+        "w": "hello",
+        "ar": "أهلا",
+        "s": "Hello to my home."
+       }
+      },
+      {
+       "w": "west",
+       "ar": "غرب",
+       "alt": {
+        "w": "left",
+        "ar": "شمال",
+        "s": "We go left."
+       }
+      },
+      {
+       "w": "white",
+       "ar": "أبيض",
+       "alt": {
+        "w": "light",
+        "ar": "فاتح",
+        "s": "My shirt is light."
+       }
+      },
+      {
+       "w": "wife",
+       "ar": "مرات",
+       "alt": {
+        "w": "woman",
+        "ar": "ست",
+        "s": "The woman is a doctor."
+       }
+      },
+      {
+       "w": "win",
+       "ar": "يكسب",
+       "alt": {
+        "w": "be first",
+        "ar": "يبقى الأول",
+        "s": "I want to be first."
+       }
+      },
+      {
+       "w": "window",
+       "ar": "شباك",
+       "alt": {
+        "w": "door",
+        "ar": "باب",
+        "s": "Open the door."
+       }
+      },
+      {
+       "w": "wine",
+       "ar": "نبيت",
+       "alt": {
+        "w": "drink",
+        "ar": "مشروب",
+        "s": "I drink a red drink."
+       }
+      },
+      {
+       "w": "winter",
+       "ar": "شتا",
+       "alt": {
+        "w": "december",
+        "ar": "ديسمبر",
+        "s": "December is cold."
+       }
+      },
+      {
+       "w": "without",
+       "ar": "من غير",
+       "alt": {
+        "w": "no",
+        "ar": "من غير",
+        "s": "I go with no bag."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "label": "يوم 26",
+   "note": "A1: كلام ووقت وناس",
+   "passages": [
+    {
+     "id": "a1d26p1",
+     "title": "كلمة وكاتب",
+     "topic": "",
+     "text": "The woman is kind. This day is wonderful. I learn a new word. I work at home. He is a good worker. The world is big. I write a letter. She is a writer. Writing is good. This answer is wrong.",
+     "targets": [
+      {
+       "w": "woman",
+       "ar": "ست",
+       "alt": {
+        "w": "lady",
+        "ar": "ست",
+        "s": "The lady is kind."
+       }
+      },
+      {
+       "w": "wonderful",
+       "ar": "رائع",
+       "alt": {
+        "w": "great",
+        "ar": "عظيم",
+        "s": "This day is great."
+       }
+      },
+      {
+       "w": "word",
+       "ar": "كلمة",
+       "alt": {
+        "w": "sentence",
+        "ar": "جملة",
+        "s": "I learn a new sentence."
+       }
+      },
+      {
+       "w": "work",
+       "ar": "شغل",
+       "alt": {
+        "w": "job",
+        "ar": "شغل",
+        "s": "My job is at home."
+       }
+      },
+      {
+       "w": "worker",
+       "ar": "عامل",
+       "alt": {
+        "w": "person",
+        "ar": "شخص",
+        "s": "He is a good person."
+       }
+      },
+      {
+       "w": "world",
+       "ar": "عالم",
+       "alt": {
+        "w": "earth",
+        "ar": "أرض",
+        "s": "The earth is big."
+       }
+      },
+      {
+       "w": "write",
+       "ar": "يكتب",
+       "alt": {
+        "w": "make",
+        "ar": "يعمل",
+        "s": "I make a letter."
+       }
+      },
+      {
+       "w": "writer",
+       "ar": "كاتب",
+       "alt": {
+        "w": "author",
+        "ar": "مؤلف",
+        "s": "She is an author."
+       }
+      },
+      {
+       "w": "writing",
+       "ar": "كتابة",
+       "alt": {
+        "w": "words",
+        "ar": "كلام",
+        "s": "Words are good."
+       }
+      },
+      {
+       "w": "wrong",
+       "ar": "غلط",
+       "alt": {
+        "w": "false",
+        "ar": "غلط",
+        "s": "This answer is false."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d26p2",
+     "title": "سنة وجيران",
+     "topic": "",
+     "text": "Yeah, I am fine. This year is good. My shirt is yellow. He is young. Do it yourself. The shop is near. I need water. See you next week. I never smoke. I still work here.",
+     "targets": [
+      {
+       "w": "yeah",
+       "ar": "أيوه",
+       "alt": {
+        "w": "yes",
+        "ar": "أيوه",
+        "s": "Yes, I am fine."
+       }
+      },
+      {
+       "w": "year",
+       "ar": "سنة",
+       "alt": {
+        "w": "time",
+        "ar": "وقت",
+        "s": "This time is good."
+       }
+      },
+      {
+       "w": "yellow",
+       "ar": "أصفر",
+       "alt": {
+        "w": "colour",
+        "ar": "لون",
+        "s": "My shirt has a colour."
+       }
+      },
+      {
+       "w": "young",
+       "ar": "صغير",
+       "alt": {
+        "w": "not old",
+        "ar": "مش كبير",
+        "s": "He is not old."
+       }
+      },
+      {
+       "w": "yourself",
+       "ar": "انت بنفسك",
+       "alt": {
+        "w": "alone",
+        "ar": "لوحدك",
+        "s": "Do it alone."
+       }
+      },
+      {
+       "w": "near",
+       "ar": "قريب",
+       "alt": {
+        "w": "close",
+        "ar": "قريب",
+        "s": "The shop is close."
+       }
+      },
+      {
+       "w": "need",
+       "ar": "محتاج",
+       "alt": {
+        "w": "want",
+        "ar": "عايز",
+        "s": "I want water."
+       }
+      },
+      {
+       "w": "next",
+       "ar": "الجاي",
+       "alt": {
+        "w": "after",
+        "ar": "بعد",
+        "s": "See you the week after."
+       }
+      },
+      {
+       "w": "never",
+       "ar": "عمرك ما",
+       "alt": {
+        "w": "not",
+        "ar": "مش",
+        "s": "I not smoke."
+       }
+      },
+      {
+       "w": "still",
+       "ar": "لسه",
+       "alt": {
+        "w": "now",
+        "ar": "دلوقتي",
+        "s": "I now work here."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d26p3",
+     "title": "مع بعض وكل يوم",
+     "topic": "",
+     "text": "Sometimes I walk to work. Today is hot. Tomorrow is Friday. Yesterday was cold. We eat together. I think so. Tell me your name. I take the bus. I put the book here. I know your name.",
+     "targets": [
+      {
+       "w": "sometimes",
+       "ar": "ساعات",
+       "alt": {
+        "w": "not always",
+        "ar": "مش دايما",
+        "s": "I not always walk to work."
+       }
+      },
+      {
+       "w": "today",
+       "ar": "النهاردة",
+       "alt": {
+        "w": "this day",
+        "ar": "النهاردة",
+        "s": "This day is hot."
+       }
+      },
+      {
+       "w": "tomorrow",
+       "ar": "بكرة",
+       "alt": {
+        "w": "next day",
+        "ar": "اليوم الجاي",
+        "s": "The next day is Friday."
+       }
+      },
+      {
+       "w": "yesterday",
+       "ar": "امبارح",
+       "alt": {
+        "w": "last day",
+        "ar": "اليوم اللي فات",
+        "s": "The last day was cold."
+       }
+      },
+      {
+       "w": "together",
+       "ar": "مع بعض",
+       "alt": {
+        "w": "each other",
+        "ar": "مع بعض",
+        "s": "We eat with each other."
+       }
+      },
+      {
+       "w": "think",
+       "ar": "يفكر",
+       "alt": {
+        "w": "guess",
+        "ar": "يخمن",
+        "s": "I guess so."
+       }
+      },
+      {
+       "w": "tell",
+       "ar": "يقول",
+       "alt": {
+        "w": "say",
+        "ar": "يقول",
+        "s": "Say your name."
+       }
+      },
+      {
+       "w": "take",
+       "ar": "ياخد",
+       "alt": {
+        "w": "go by",
+        "ar": "يروح بـ",
+        "s": "I go by bus."
+       }
+      },
+      {
+       "w": "put",
+       "ar": "يحط",
+       "alt": {
+        "w": "place",
+        "ar": "يحط",
+        "s": "I place the book here."
+       }
+      },
+      {
+       "w": "know",
+       "ar": "يعرف",
+       "alt": {
+        "w": "remember",
+        "ar": "يفتكر",
+        "s": "I remember your name."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "label": "يوم 27",
+   "note": "A1: كلمات بتتربط بالكلام اليومي",
+   "passages": [
+    {
+     "id": "a1d27p1",
+     "title": "كتير وشوية",
+     "topic": "",
+     "text": "I have a lot of books. This is my last day. This is my first class. Every day is good. I need more time. Most people like tea. I do not have much money. Many people are here. I must go now. I could help you.",
+     "targets": [
+      {
+       "w": "lot",
+       "ar": "كتير",
+       "alt": {
+        "w": "many",
+        "ar": "كتير",
+        "s": "I have many books."
+       }
+      },
+      {
+       "w": "last",
+       "ar": "آخر",
+       "alt": {
+        "w": "final",
+        "ar": "أخير",
+        "s": "This is my final day."
+       }
+      },
+      {
+       "w": "first",
+       "ar": "أول",
+       "alt": {
+        "w": "start",
+        "ar": "بداية",
+        "s": "This is my start class."
+       }
+      },
+      {
+       "w": "every",
+       "ar": "كل",
+       "alt": {
+        "w": "all",
+        "ar": "كل",
+        "s": "All days are good."
+       }
+      },
+      {
+       "w": "more",
+       "ar": "أكتر",
+       "alt": {
+        "w": "extra",
+        "ar": "زيادة",
+        "s": "I need extra time."
+       }
+      },
+      {
+       "w": "most",
+       "ar": "أغلب",
+       "alt": {
+        "w": "the big part",
+        "ar": "الجزء الكبير",
+        "s": "The big part of people like tea."
+       }
+      },
+      {
+       "w": "much",
+       "ar": "كتير",
+       "alt": {
+        "w": "a lot",
+        "ar": "كتير",
+        "s": "I do not have a lot of money."
+       }
+      },
+      {
+       "w": "many",
+       "ar": "كتير",
+       "alt": {
+        "w": "a lot of",
+        "ar": "كتير",
+        "s": "A lot of people are here."
+       }
+      },
+      {
+       "w": "must",
+       "ar": "لازم",
+       "alt": {
+        "w": "have to",
+        "ar": "لازم",
+        "s": "I have to go now."
+       }
+      },
+      {
+       "w": "could",
+       "ar": "يقدر",
+       "alt": {
+        "w": "can",
+        "ar": "يقدر",
+        "s": "I can help you."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d27p2",
+     "title": "لازم وبعدين",
+     "topic": "",
+     "text": "You should sleep early. I can swim. I stay because it is cold. Wash your hands before dinner. I walk after lunch. Come again tomorrow. I always walk. Give me another book. Do you need anything? Anyone can come.",
+     "targets": [
+      {
+       "w": "should",
+       "ar": "يفضل",
+       "alt": {
+        "w": "must",
+        "ar": "لازم",
+        "s": "You must sleep early."
+       }
+      },
+      {
+       "w": "can",
+       "ar": "يقدر",
+       "alt": {
+        "w": "be able",
+        "ar": "يعرف",
+        "s": "I be able to swim."
+       }
+      },
+      {
+       "w": "because",
+       "ar": "عشان",
+       "alt": {
+        "w": "for",
+        "ar": "عشان",
+        "s": "I stay for it is cold."
+       }
+      },
+      {
+       "w": "before",
+       "ar": "قبل",
+       "alt": {
+        "w": "early",
+        "ar": "بدري",
+        "s": "Wash your hands early dinner."
+       }
+      },
+      {
+       "w": "after",
+       "ar": "بعد",
+       "alt": {
+        "w": "later",
+        "ar": "بعدين",
+        "s": "I walk later lunch."
+       }
+      },
+      {
+       "w": "again",
+       "ar": "تاني",
+       "alt": {
+        "w": "more",
+        "ar": "أكتر",
+        "s": "Come more tomorrow."
+       }
+      },
+      {
+       "w": "always",
+       "ar": "دايما",
+       "alt": {
+        "w": "every time",
+        "ar": "كل مرة",
+        "s": "I walk every time."
+       }
+      },
+      {
+       "w": "another",
+       "ar": "تاني",
+       "alt": {
+        "w": "one more",
+        "ar": "واحد كمان",
+        "s": "Give me one more book."
+       }
+      },
+      {
+       "w": "anything",
+       "ar": "أي حاجة",
+       "alt": {
+        "w": "something",
+        "ar": "حاجة",
+        "s": "Do you need something?"
+       }
+      },
+      {
+       "w": "anyone",
+       "ar": "أي حد",
+       "alt": {
+        "w": "somebody",
+        "ar": "حد",
+        "s": "Somebody can come."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d27p3",
+     "title": "بعض وكل",
+     "topic": "",
+     "text": "I have any time today. Some people are here. All my books are new. I also like tea. I am too tired. I only have one. I just came home. I go now. Then I sleep. Yes, I am fine.",
+     "targets": [
+      {
+       "w": "any",
+       "ar": "أي",
+       "alt": {
+        "w": "some",
+        "ar": "أي",
+        "s": "I have some time today."
+       }
+      },
+      {
+       "w": "some",
+       "ar": "بعض",
+       "alt": {
+        "w": "a few",
+        "ar": "شوية",
+        "s": "A few people are here."
+       }
+      },
+      {
+       "w": "all",
+       "ar": "كل",
+       "alt": {
+        "w": "every",
+        "ar": "كل",
+        "s": "Every one of my books is new."
+       }
+      },
+      {
+       "w": "also",
+       "ar": "كمان",
+       "alt": {
+        "w": "too",
+        "ar": "كمان",
+        "s": "I like tea too."
+       }
+      },
+      {
+       "w": "too",
+       "ar": "كمان",
+       "alt": {
+        "w": "also",
+        "ar": "كمان",
+        "s": "I am also tired."
+       }
+      },
+      {
+       "w": "only",
+       "ar": "بس",
+       "alt": {
+        "w": "just",
+        "ar": "بس",
+        "s": "I just have one."
+       }
+      },
+      {
+       "w": "just",
+       "ar": "لسه",
+       "alt": {
+        "w": "only",
+        "ar": "بس",
+        "s": "I only came home."
+       }
+      },
+      {
+       "w": "now",
+       "ar": "دلوقتي",
+       "alt": {
+        "w": "today",
+        "ar": "النهاردة",
+        "s": "I go today."
+       }
+      },
+      {
+       "w": "then",
+       "ar": "بعدين",
+       "alt": {
+        "w": "after that",
+        "ar": "بعد كده",
+        "s": "After that I sleep."
+       }
+      },
+      {
+       "w": "yes",
+       "ar": "أيوه",
+       "alt": {
+        "w": "yeah",
+        "ar": "أيوه",
+        "s": "Yeah, I am fine."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "label": "يوم 28",
+   "note": "A1: آخر يوم: أفعال وحروف بتتربط بالكلام",
+   "passages": [
+    {
+     "id": "a1d28p1",
+     "title": "فوق وتحت",
+     "topic": "",
+     "text": "We talk about work. The plane flies over the city. Take off your coat. Get up now. The cat is under the table. I go out at eight. The book is on the table. I say hello. I see my friend. I get a letter.",
+     "targets": [
+      {
+       "w": "about",
+       "ar": "عن",
+       "alt": {
+        "w": "on",
+        "ar": "عن",
+        "s": "We talk on work."
+       }
+      },
+      {
+       "w": "over",
+       "ar": "فوق",
+       "alt": {
+        "w": "above",
+        "ar": "فوق",
+        "s": "The plane flies above the city."
+       }
+      },
+      {
+       "w": "off",
+       "ar": "يشيل",
+       "alt": {
+        "w": "out",
+        "ar": "بره",
+        "s": "Take out your coat."
+       }
+      },
+      {
+       "w": "up",
+       "ar": "فوق",
+       "alt": {
+        "w": "high",
+        "ar": "عالي",
+        "s": "Get high now."
+       }
+      },
+      {
+       "w": "under",
+       "ar": "تحت",
+       "alt": {
+        "w": "below",
+        "ar": "تحت",
+        "s": "The cat is below the table."
+       }
+      },
+      {
+       "w": "out",
+       "ar": "بره",
+       "alt": {
+        "w": "outside",
+        "ar": "بره",
+        "s": "I go outside at eight."
+       }
+      },
+      {
+       "w": "on",
+       "ar": "على",
+       "alt": {
+        "w": "over",
+        "ar": "فوق",
+        "s": "The book is over the table."
+       }
+      },
+      {
+       "w": "say",
+       "ar": "يقول",
+       "alt": {
+        "w": "tell",
+        "ar": "يقول",
+        "s": "I tell hello."
+       }
+      },
+      {
+       "w": "see",
+       "ar": "يشوف",
+       "alt": {
+        "w": "look at",
+        "ar": "يبص على",
+        "s": "I look at my friend."
+       }
+      },
+      {
+       "w": "get",
+       "ar": "يجيب",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take a letter."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d28p2",
+     "title": "تعالى وجرب",
+     "topic": "",
+     "text": "Come here now. I like tea. I make dinner. Try this food. I use my phone. All is well. Why are you late? I will come. Sit here. Put it there.",
+     "targets": [
+      {
+       "w": "come",
+       "ar": "يجي",
+       "alt": {
+        "w": "go",
+        "ar": "يروح",
+        "s": "Go here now."
+       }
+      },
+      {
+       "w": "like",
+       "ar": "يحب",
+       "alt": {
+        "w": "love",
+        "ar": "يحب",
+        "s": "I love tea."
+       }
+      },
+      {
+       "w": "make",
+       "ar": "يعمل",
+       "alt": {
+        "w": "do",
+        "ar": "يعمل",
+        "s": "I do dinner."
+       }
+      },
+      {
+       "w": "try",
+       "ar": "يجرب",
+       "alt": {
+        "w": "test",
+        "ar": "يختبر",
+        "s": "Test this food."
+       }
+      },
+      {
+       "w": "use",
+       "ar": "يستخدم",
+       "alt": {
+        "w": "take",
+        "ar": "ياخد",
+        "s": "I take my phone."
+       }
+      },
+      {
+       "w": "well",
+       "ar": "كويس",
+       "alt": {
+        "w": "fine",
+        "ar": "كويس",
+        "s": "All is fine."
+       }
+      },
+      {
+       "w": "why",
+       "ar": "ليه",
+       "alt": {
+        "w": "for what",
+        "ar": "لأي حاجة",
+        "s": "For what are you late?"
+       }
+      },
+      {
+       "w": "will",
+       "ar": "هيعمل",
+       "alt": {
+        "w": "going to",
+        "ar": "هيعمل",
+        "s": "I am going to come."
+       }
+      },
+      {
+       "w": "here",
+       "ar": "هنا",
+       "alt": {
+        "w": "in this place",
+        "ar": "في المكان ده",
+        "s": "Sit in this place."
+       }
+      },
+      {
+       "w": "there",
+       "ar": "هناك",
+       "alt": {
+        "w": "in that place",
+        "ar": "في المكان ده",
+        "s": "Put it in that place."
+       }
+      }
+     ]
+    },
+    {
+     "id": "a1d28p3",
+     "title": "سؤال وخلاص",
+     "topic": "",
+     "text": "This is very good. I come if you want. What is your name? When do you come? Where is my bag? Which book is new? Who is this man? How are you? Sit down now. I want tea.",
+     "targets": [
+      {
+       "w": "very",
+       "ar": "جدا",
+       "alt": {
+        "w": "really",
+        "ar": "فعلا",
+        "s": "This is really good."
+       }
+      },
+      {
+       "w": "if",
+       "ar": "لو",
+       "alt": {
+        "w": "when",
+        "ar": "لما",
+        "s": "I come when you want."
+       }
+      },
+      {
+       "w": "what",
+       "ar": "إيه",
+       "alt": {
+        "w": "which thing",
+        "ar": "أنهي حاجة",
+        "s": "Which thing is your name?"
+       }
+      },
+      {
+       "w": "when",
+       "ar": "إمتى",
+       "alt": {
+        "w": "what time",
+        "ar": "إمتى",
+        "s": "What time do you come?"
+       }
+      },
+      {
+       "w": "where",
+       "ar": "فين",
+       "alt": {
+        "w": "in what place",
+        "ar": "فين",
+        "s": "In what place is my bag?"
+       }
+      },
+      {
+       "w": "which",
+       "ar": "أنهي",
+       "alt": {
+        "w": "what",
+        "ar": "إيه",
+        "s": "What book is new?"
+       }
+      },
+      {
+       "w": "who",
+       "ar": "مين",
+       "alt": {
+        "w": "which person",
+        "ar": "مين",
+        "s": "Which person is this man?"
+       }
+      },
+      {
+       "w": "how",
+       "ar": "إزاي",
+       "alt": {
+        "w": "in what way",
+        "ar": "إزاي",
+        "s": "In what way are you?"
+       }
+      },
+      {
+       "w": "down",
+       "ar": "تحت",
+       "alt": {
+        "w": "low",
+        "ar": "تحت",
+        "s": "Sit low now."
+       }
+      },
+      {
+       "w": "want",
+       "ar": "عايز",
+       "alt": {
+        "w": "need",
+        "ar": "محتاج",
+        "s": "I need tea."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "plannedDays": 28
+}

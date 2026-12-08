@@ -1,0 +1,187 @@
+{
+  "days": [
+    {
+      "n": 12,
+      "label": "يوم 12",
+      "note": "B2: ربط الكلام والأرقام والخامات",
+      "passages": [
+        {
+          "id": "d12p1",
+          "title": "الخطة",
+          "topic": "أفكار",
+          "text": "The cost of the project will arise in two stages. The first stage is cheap; thus, we can start next month. We must finish the report, otherwise the bank will not agree. The north is dry, whereas the south has a lot of rain. The plan is difficult; nevertheless, it is possible. The new road is long; furthermore, it will take three years. The result is somewhat better than we expected. The problem is basically a problem of time, and the cost is largely a question of labour. Apparently, the council will decide next week.",
+          "targets": [
+            { "w": "arise", "ar": "ينشأ / يظهر", "alt": { "w": "come", "ar": "يجي", "s": "The cost of the project will come in two stages." } },
+            { "w": "thus", "ar": "وبكده", "alt": { "w": "so", "ar": "عشان كده", "s": "The first stage is cheap; so, we can start next month." } },
+            { "w": "otherwise", "ar": "وإلا", "alt": { "w": "if", "ar": "لو", "s": "We must finish the report; if not, the bank will not agree." } },
+            { "w": "whereas", "ar": "في حين إن", "alt": { "w": "but", "ar": "بس", "s": "The north is dry, but the south has a lot of rain." } },
+            { "w": "nevertheless", "ar": "ومع كده", "alt": { "w": "still", "ar": "برضه", "s": "The plan is difficult; still, it is possible." } },
+            { "w": "furthermore", "ar": "وكمان", "alt": { "w": "also", "ar": "كمان", "s": "The new road is long; also, it will take three years." } },
+            { "w": "somewhat", "ar": "شوية", "alt": { "w": "little", "ar": "شوية", "s": "The result is a little better than we expected." } },
+            { "w": "basically", "ar": "في الأساس", "alt": { "w": "mainly", "ar": "أساسًا", "s": "The problem is mainly a problem of time, and the cost is largely a question of labour." } },
+            { "w": "largely", "ar": "بشكل كبير", "alt": { "w": "mostly", "ar": "غالبًا", "s": "The problem is basically a problem of time, and the cost is mostly a question of labour." } },
+            { "w": "apparently", "ar": "على ما يبدو", "alt": { "w": "seems", "ar": "يبدو", "s": "It seems the council will decide next week." } }
+          ]
+        },
+        {
+          "id": "d12p2",
+          "title": "أرقام المدرسة",
+          "topic": "أرقام",
+          "text": "The maximum number of students in one class is thirty, and the minimum is twelve. The majority of them come by bus, and a small minority walk. The school is relatively new, and its scale is small. To some extent, the size of a class changes the result. Overall, the marks are good. The problem is partly a problem of space, and it is widely known in the city.",
+          "targets": [
+            { "w": "maximum", "ar": "أقصى", "alt": { "w": "most", "ar": "أكتر", "s": "The most students in one class is thirty, and the minimum is twelve." } },
+            { "w": "minimum", "ar": "أقل", "alt": { "w": "least", "ar": "أقل", "s": "The maximum number of students in one class is thirty, and the least is twelve." } },
+            { "w": "majority", "ar": "الأغلبية", "alt": { "w": "most", "ar": "معظم", "s": "Most of them come by bus, and a small minority walk." } },
+            { "w": "minority", "ar": "الأقلية", "alt": { "w": "few", "ar": "قليل", "s": "The majority of them come by bus, and a few walk." } },
+            { "w": "relatively", "ar": "نسبيًا", "alt": { "w": "quite", "ar": "إلى حد ما", "s": "The school is quite new, and its scale is small." } },
+            { "w": "scale", "ar": "حجم / نطاق", "alt": { "w": "size", "ar": "حجم", "s": "The school is relatively new, and its size is small." } },
+            { "w": "extent", "ar": "مدى", "alt": { "w": "level", "ar": "مستوى", "s": "To some level, the size of a class changes the result." } },
+            { "w": "overall", "ar": "بشكل عام", "alt": { "w": "generally", "ar": "عامة", "s": "Generally, the marks are good." } },
+            { "w": "partly", "ar": "جزئيًا", "alt": { "w": "part", "ar": "جزء", "s": "The problem is in part a problem of space, and it is widely known in the city." } },
+            { "w": "widely", "ar": "على نطاق واسع", "alt": { "w": "everywhere", "ar": "في كل مكان", "s": "The problem is partly a problem of space, and it is known everywhere in the city." } }
+          ]
+        },
+        {
+          "id": "d12p3",
+          "title": "الورشة",
+          "topic": "الخامات",
+          "text": "The bridge is made of steel, and the roof is covered with a light material. In the market I saw a dress made of silk and a box full of rubber. The flour is a fine powder, and the grain is kept in a dry room. The workers put the boxes in a pile near the door. One worker can carry a heavy load on his back. They wrap every box with paper and put a label on it. A thin wire holds the boxes together.",
+          "targets": [
+            { "w": "steel", "ar": "صلب", "alt": { "w": "metal", "ar": "معدن", "s": "The bridge is made of metal, and the roof is covered with a light material." } },
+            { "w": "silk", "ar": "حرير", "alt": { "w": "cloth", "ar": "قماش", "s": "In the market I saw a dress made of cloth and a box full of rubber." } },
+            { "w": "rubber", "ar": "مطاط", "alt": { "w": "plastic", "ar": "بلاستيك", "s": "In the market I saw a dress made of silk and a box full of plastic." } },
+            { "w": "powder", "ar": "بودرة", "alt": { "w": "dust", "ar": "تراب", "s": "The flour is a fine dust, and the grain is kept in a dry room." } },
+            { "w": "grain", "ar": "حبوب", "alt": { "w": "seed", "ar": "بذرة", "s": "The flour is a fine powder, and the seed is kept in a dry room." } },
+            { "w": "pile", "ar": "كوم", "alt": { "w": "group", "ar": "مجموعة", "s": "The workers put the boxes in a group near the door." } },
+            { "w": "load", "ar": "حمل", "alt": { "w": "weight", "ar": "وزن", "s": "One worker can carry a heavy weight on his back." } },
+            { "w": "wrap", "ar": "يلفّ", "alt": { "w": "cover", "ar": "يغطّي", "s": "They cover every box with paper and put a label on it." } },
+            { "w": "label", "ar": "لافتة / ستيكر", "alt": { "w": "name", "ar": "اسم", "s": "They wrap every box with paper and put a name on it." } },
+            { "w": "wire", "ar": "سلك", "alt": { "w": "string", "ar": "خيط", "s": "A thin string holds the boxes together." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "label": "يوم 13",
+      "note": "B2: فريق وورق وقوانين وبحث",
+      "passages": [
+        {
+          "id": "d13p1",
+          "title": "الفريق",
+          "topic": "الشغل",
+          "text": "Every participant in the session can contribute one idea. My contribution was a short list of questions. Our manager took the initiative and called a panel of three people. His leadership is calm, and he gives clear feedback after every meeting. He accepts the criticism of others, and he does not answer quickly. He wants to inspire the young team, and he says a good idea can come from anyone.",
+          "targets": [
+            { "w": "participant", "ar": "مشارك", "alt": { "w": "person", "ar": "شخص", "s": "Every person in the session can contribute one idea." } },
+            { "w": "session", "ar": "جلسة", "alt": { "w": "meeting", "ar": "اجتماع", "s": "Every participant in the meeting can contribute one idea." } },
+            { "w": "contribute", "ar": "يساهم بـ", "alt": { "w": "give", "ar": "يدي", "s": "Every participant in the session can give one idea." } },
+            { "w": "contribution", "ar": "مساهمة", "alt": { "w": "idea", "ar": "فكرة", "s": "My idea was a short list of questions." } },
+            { "w": "initiative", "ar": "مبادرة", "alt": { "w": "lead", "ar": "قيادة", "s": "Our manager took the lead and called a panel of three people." } },
+            { "w": "panel", "ar": "لجنة / مجموعة", "alt": { "w": "group", "ar": "مجموعة", "s": "Our manager took the initiative and called a group of three people." } },
+            { "w": "leadership", "ar": "قيادة", "alt": { "w": "style", "ar": "أسلوب", "s": "His style is calm, and he gives clear feedback after every meeting." } },
+            { "w": "feedback", "ar": "رأي / تقييم", "alt": { "w": "advice", "ar": "نصيحة", "s": "His leadership is calm, and he gives clear advice after every meeting." } },
+            { "w": "criticism", "ar": "نقد", "alt": { "w": "ideas", "ar": "أفكار", "s": "He accepts the ideas of others, and he does not answer quickly." } },
+            { "w": "inspire", "ar": "يلهم", "alt": { "w": "teach", "ar": "يعلّم", "s": "He wants to teach the young team, and he says a good idea can come from anyone." } }
+          ]
+        },
+        {
+          "id": "d13p2",
+          "title": "ورق المحل",
+          "topic": "القانون",
+          "text": "To open a small shop you need a permit and a licence. The regulation is clear, and the procedure takes about two weeks. There is a new scheme for young people, but the main requirement is a clear plan. The prospect of a good profit is real, but my first priority is a safe start. I cannot transfer the licence to my brother, because the contract says no.",
+          "targets": [
+            { "w": "permit", "ar": "تصريح", "alt": { "w": "paper", "ar": "ورقة", "s": "To open a small shop you need a paper and a licence." } },
+            { "w": "licence", "ar": "رخصة", "alt": { "w": "permission", "ar": "إذن", "s": "To open a small shop you need a permit and a permission." } },
+            { "w": "regulation", "ar": "لائحة / قانون", "alt": { "w": "rule", "ar": "قاعدة", "s": "The rule is clear, and the procedure takes about two weeks." } },
+            { "w": "procedure", "ar": "إجراءات", "alt": { "w": "way", "ar": "طريقة", "s": "The regulation is clear, and the way takes about two weeks." } },
+            { "w": "scheme", "ar": "برنامج / مخطط", "alt": { "w": "plan", "ar": "خطة", "s": "There is a new plan for young people, but the main requirement is a clear plan." } },
+            { "w": "requirement", "ar": "شرط / مطلب", "alt": { "w": "need", "ar": "احتياج", "s": "There is a new scheme for young people, but the main need is a clear plan." } },
+            { "w": "prospect", "ar": "احتمال / فرصة", "alt": { "w": "chance", "ar": "فرصة", "s": "The chance of a good profit is real, but my first priority is a safe start." } },
+            { "w": "priority", "ar": "أولوية", "alt": { "w": "aim", "ar": "هدف", "s": "The prospect of a good profit is real, but my first aim is a safe start." } },
+            { "w": "transfer", "ar": "ينقل / يحوّل", "alt": { "w": "give", "ar": "يدي", "s": "I cannot give the licence to my brother, because the contract says no." } },
+            { "w": "contract", "ar": "عقد", "alt": { "w": "agreement", "ar": "اتفاق", "s": "I cannot transfer the licence to my brother, because the agreement says no." } }
+          ]
+        },
+        {
+          "id": "d13p3",
+          "title": "الطيور",
+          "topic": "الدراسة",
+          "text": "The first insight came from a simple observation in the garden. I observe the birds every morning, and I detect small changes in their number. I estimate the total and calculate the average for each week. The main finding is that the number is falling. The frequency of rain is also lower this year. One measurement is not enough, so I repeat the test. This phenomenon is easy to see, but hard to explain.",
+          "targets": [
+            { "w": "insight", "ar": "فكرة عميقة", "alt": { "w": "idea", "ar": "فكرة", "s": "The first idea came from a simple observation in the garden." } },
+            { "w": "observation", "ar": "ملاحظة", "alt": { "w": "look", "ar": "نظرة", "s": "The first insight came from a simple look in the garden." } },
+            { "w": "observe", "ar": "يلاحظ / يراقب", "alt": { "w": "watch", "ar": "يراقب", "s": "I watch the birds every morning, and I detect small changes in their number." } },
+            { "w": "detect", "ar": "يكتشف", "alt": { "w": "find", "ar": "يلاقي", "s": "I observe the birds every morning, and I find small changes in their number." } },
+            { "w": "estimate", "ar": "يقدّر", "alt": { "w": "guess", "ar": "يخمّن", "s": "I guess the total and calculate the average for each week." } },
+            { "w": "calculate", "ar": "يحسب", "alt": { "w": "count", "ar": "يعدّ", "s": "I estimate the total and count the average for each week." } },
+            { "w": "finding", "ar": "نتيجة / اكتشاف", "alt": { "w": "result", "ar": "نتيجة", "s": "The main result is that the number is falling." } },
+            { "w": "frequency", "ar": "تكرار / معدّل", "alt": { "w": "number", "ar": "عدد", "s": "The number of rain is also lower this year." } },
+            { "w": "measurement", "ar": "قياس", "alt": { "w": "test", "ar": "اختبار", "s": "One test is not enough, so I repeat the test." } },
+            { "w": "phenomenon", "ar": "ظاهرة", "alt": { "w": "event", "ar": "حدث", "s": "This event is easy to see, but hard to explain." } }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "label": "يوم 14",
+      "note": "أصعب يوم: B2 عالي",
+      "passages": [
+        {
+          "id": "d14p1",
+          "title": "البلد",
+          "topic": "السياسة",
+          "text": "The country will elect a new leader next month, and he must govern a state in crisis. The conflict in the east is a serious test, and an armed group controls two towns. The defence of the border is weak, and the army cannot defend every road. At the hearing, the lawyer made a strong appeal for peace. For many people, this is a moral question, not only a political one.",
+          "targets": [
+            { "w": "elect", "ar": "ينتخب", "alt": { "w": "choose", "ar": "يختار", "s": "The country will choose a new leader next month, and he must govern a state in crisis." } },
+            { "w": "govern", "ar": "يحكم", "alt": { "w": "lead", "ar": "يقود", "s": "The country will elect a new leader next month, and he must lead a state in crisis." } },
+            { "w": "crisis", "ar": "أزمة", "alt": { "w": "problem", "ar": "مشكلة", "s": "The country will elect a new leader next month, and he must govern a state in a problem." } },
+            { "w": "conflict", "ar": "صراع", "alt": { "w": "fight", "ar": "خناق", "s": "The fight in the east is a serious test, and an armed group controls two towns." } },
+            { "w": "armed", "ar": "مسلّح", "alt": { "w": "strong", "ar": "قوي", "s": "The conflict in the east is a serious test, and a strong group controls two towns." } },
+            { "w": "defence", "ar": "دفاع", "alt": { "w": "safety", "ar": "أمان", "s": "The safety of the border is weak, and the army cannot defend every road." } },
+            { "w": "defend", "ar": "يدافع عن", "alt": { "w": "protect", "ar": "يحمي", "s": "The defence of the border is weak, and the army cannot protect every road." } },
+            { "w": "hearing", "ar": "جلسة استماع", "alt": { "w": "meeting", "ar": "اجتماع", "s": "At the meeting, the lawyer made a strong appeal for peace." } },
+            { "w": "appeal", "ar": "نداء / مناشدة", "alt": { "w": "call", "ar": "نداء", "s": "At the hearing, the lawyer made a strong call for peace." } },
+            { "w": "moral", "ar": "أخلاقي", "alt": { "w": "right", "ar": "صح", "s": "For many people, this is a right question, not only a political one." } }
+          ]
+        },
+        {
+          "id": "d14p2",
+          "title": "الفنان",
+          "topic": "الفن",
+          "text": "His artistic work is hard to describe, because every creation uses a different style. A critic wrote that he does not follow one genre, and some people criticize him for that. He can illustrate a story in a few lines, and one illustration in the book is famous. His imagination is strong, and the colours impress every visitor. He wants to master the old method before he invents a new one.",
+          "targets": [
+            { "w": "artistic", "ar": "فني", "alt": { "w": "beautiful", "ar": "جميل", "s": "His beautiful work is hard to describe, because every creation uses a different style." } },
+            { "w": "creation", "ar": "عمل / إبداع", "alt": { "w": "work", "ar": "شغل", "s": "His artistic work is hard to describe, because every work uses a different style." } },
+            { "w": "critic", "ar": "ناقد", "alt": { "w": "writer", "ar": "كاتب", "s": "A writer wrote that he does not follow one genre, and some people criticize him for that." } },
+            { "w": "criticize", "ar": "ينتقد", "alt": { "w": "blame", "ar": "يلوم", "s": "A critic wrote that he does not follow one genre, and some people blame him for that." } },
+            { "w": "genre", "ar": "نوع فني", "alt": { "w": "kind", "ar": "نوع", "s": "A critic wrote that he does not follow one kind, and some people criticize him for that." } },
+            { "w": "illustrate", "ar": "يرسم توضيحي", "alt": { "w": "draw", "ar": "يرسم", "s": "He can draw a story in a few lines, and one illustration in the book is famous." } },
+            { "w": "illustration", "ar": "رسمة / توضيح", "alt": { "w": "picture", "ar": "صورة", "s": "He can illustrate a story in a few lines, and one picture in the book is famous." } },
+            { "w": "imagination", "ar": "خيال", "alt": { "w": "mind", "ar": "عقل", "s": "His mind is strong, and the colours impress every visitor." } },
+            { "w": "impress", "ar": "يبهر", "alt": { "w": "touch", "ar": "يلمس", "s": "His imagination is strong, and the colours touch every visitor." } },
+            { "w": "master", "ar": "يتقن", "alt": { "w": "learn", "ar": "يتعلّم", "s": "He wants to learn the old method before he invents a new one." } }
+          ]
+        },
+        {
+          "id": "d14p3",
+          "title": "جدي",
+          "topic": "معنى",
+          "text": "My grandfather has a quiet faith, and he speaks about honour more than money. He says there is evil in the world, but the soul can choose good. His spiritual life is simple, and his advice is wise. He studied philosophy when he was young, and he thinks about the meaning of existence. He says every person is unique, and that hope is vital for a long life.",
+          "targets": [
+            { "w": "faith", "ar": "إيمان", "alt": { "w": "belief", "ar": "اعتقاد", "s": "My grandfather has a quiet belief, and he speaks about honour more than money." } },
+            { "w": "honour", "ar": "شرف", "alt": { "w": "respect", "ar": "احترام", "s": "My grandfather has a quiet faith, and he speaks about respect more than money." } },
+            { "w": "evil", "ar": "شر", "alt": { "w": "bad", "ar": "وحش", "s": "He says there is bad in the world, but the soul can choose good." } },
+            { "w": "soul", "ar": "روح", "alt": { "w": "heart", "ar": "قلب", "s": "He says there is evil in the world, but the heart can choose good." } },
+            { "w": "spiritual", "ar": "روحاني", "alt": { "w": "inner", "ar": "داخلي", "s": "His inner life is simple, and his advice is wise." } },
+            { "w": "wise", "ar": "حكيم", "alt": { "w": "smart", "ar": "شاطر", "s": "His spiritual life is simple, and his advice is smart." } },
+            { "w": "philosophy", "ar": "فلسفة", "alt": { "w": "ideas", "ar": "أفكار", "s": "He studied the ideas of old writers when he was young, and he thinks about the meaning of existence." } },
+            { "w": "existence", "ar": "وجود", "alt": { "w": "life", "ar": "حياة", "s": "He studied philosophy when he was young, and he thinks about the meaning of life." } },
+            { "w": "unique", "ar": "مميّز / وحيد", "alt": { "w": "special", "ar": "مميز", "s": "He says every person is special, and that hope is vital for a long life." } },
+            { "w": "vital", "ar": "حيوي / مهم جدًا", "alt": { "w": "important", "ar": "مهم", "s": "He says every person is unique, and that hope is important for a long life." } }
+          ]
+        }
+      ]
+    }
+  ]
+}
