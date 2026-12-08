@@ -1,0 +1,2331 @@
+{
+ "level": "B2B",
+ "days": [
+  {
+   "n": 1,
+   "label": "يوم 1",
+   "note": "أول يوم: الشغل والتوظيف والشركات",
+   "passages": [
+    {
+     "id": "b2bd1p1",
+     "title": "التقديم على الشغل",
+     "topic": "",
+     "text": "The company opened its hiring in March and every applicant sent a short letter before the deadline. They wanted a skilled worker, not a famous one, because a good recruit learns the language of the office in a month. The workforce is young, and the workplace has a small kitchen and a garden. A new badge is printed for every person, and the placement of the desk follows the membership of the team.",
+     "targets": [
+      "applicant",
+      "deadline",
+      "skilled",
+      "recruit",
+      "workforce",
+      "workplace",
+      "badge",
+      "placement",
+      "membership"
+     ],
+     "ar": {
+      "applicant": "متقدم للوظيفة",
+      "deadline": "الموعد النهائي",
+      "skilled": "ماهر",
+      "recruit": "يوظّف شخص / موظف جديد",
+      "workforce": "القوى العاملة / مجموع العاملين",
+      "workplace": "مكان العمل",
+      "badge": "شارة / كارنيه",
+      "placement": "توزيع / مكان الشخص في الشغل",
+      "membership": "العضوية"
+     }
+    },
+    {
+     "id": "b2bd1p2",
+     "title": "بعد سنين في الشغل",
+     "topic": "",
+     "text": "After eleven years the promotion came with a small office and a bigger bill. The accountant showed him what the incentive added to his pay, and the motivation of the team was easy to see. A good manager can motivate people without a speech, but a fair salary does the same. He is ambitious, and he talks about retirement as a far country. If the work stops being interesting, he will resign before they ask him to.",
+     "targets": [
+      "promotion",
+      "accountant",
+      "incentive",
+      "motivation",
+      "motivate",
+      "ambitious",
+      "retirement",
+      "resign"
+     ],
+     "ar": {
+      "promotion": "ترقية",
+      "accountant": "محاسب",
+      "incentive": "حافز",
+      "motivation": "الحافز / الدافع",
+      "motivate": "يحفّز / يدفع للعمل",
+      "ambitious": "طموح",
+      "retirement": "التقاعد",
+      "resign": "يستقيل"
+     }
+    },
+    {
+     "id": "b2bd1p3",
+     "title": "شركة صغيرة",
+     "topic": "",
+     "text": "A consultant came to consult the two founders of the firm before the corporation bought it. The partnership was signed in a cafe, and the ownership of the name stayed with the family. An entrepreneur with a good idea still needs assistance with the paperwork, and someone has to assign the tasks. They accomplished more in one year than the old company did in five.",
+     "targets": [
+      "consultant",
+      "consult",
+      "founder",
+      "firm",
+      "corporation",
+      "partnership",
+      "ownership",
+      "entrepreneur",
+      "assistance",
+      "assign",
+      "accomplish"
+     ],
+     "ar": {
+      "consultant": "مستشار / خبير بيقدّم رأي",
+      "consult": "يستشير / ياخد رأي خبير",
+      "founder": "مؤسس",
+      "firm": "شركة / مؤسسة",
+      "corporation": "شركة كبيرة / كيان تجاري",
+      "partnership": "شراكة",
+      "ownership": "الملكية",
+      "entrepreneur": "رجل أعمال بيبدأ مشروع بنفسه",
+      "assistance": "مساعدة",
+      "assign": "يكلّف شخص بمهمة",
+      "accomplish": "ينجز / يحقق"
+     }
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "label": "يوم 2",
+   "note": "الفلوس والأسعار والسوق",
+   "passages": [
+    {
+     "id": "b2bd2p1",
+     "title": "في السوق",
+     "topic": "",
+     "text": "Nothing in the old market is affordable for a family of five, so people wait for the Friday bargain. A stall near the gate sells furniture, and the dealer asks for a deposit before he loads the truck. The fare to the city went up twice this year, and a refund takes a month. Nobody counts a dime any more; a coffee costs a buck, and the retail chains on the main road take the rest.",
+     "targets": [
+      "affordable",
+      "bargain",
+      "stall",
+      "dealer",
+      "deposit",
+      "fare",
+      "refund",
+      "dime",
+      "buck",
+      "retail"
+     ],
+     "ar": {
+      "affordable": "في متناول اليد / سعره معقول",
+      "bargain": "صفقة رخيصة / يساوم",
+      "stall": "كشك / بسطة",
+      "dealer": "تاجر بيبيع ويشتري",
+      "deposit": "مقدم حجز / عربون",
+      "fare": "أجرة المواصلات",
+      "refund": "استرداد فلوس",
+      "dime": "عملة عشر سنتات",
+      "buck": "دولار (بالعامية)",
+      "retail": "البيع بالتجزئة"
+     }
+    },
+    {
+     "id": "b2bd2p2",
+     "title": "الشركة والأرقام",
+     "topic": "",
+     "text": "The investor looked at the asset list before he signed. The revenue of the last year was good, but inflation made every cost higher, and the mortgage on the building took the rest. Trading stopped for a week in March. The margin is small, and any bill that can exceed it is an excessive risk, so the board checks the equivalent of one month of sales before it decides.",
+     "targets": [
+      "investor",
+      "asset",
+      "revenue",
+      "inflation",
+      "mortgage",
+      "trading",
+      "margin",
+      "exceed",
+      "excessive",
+      "equivalent"
+     ],
+     "ar": {
+      "investor": "مستثمر",
+      "asset": "أصل / شيء له قيمة",
+      "revenue": "الإيرادات",
+      "inflation": "التضخم",
+      "mortgage": "رهن عقاري / قرض بيت",
+      "trading": "التجارة / البيع والشراء",
+      "margin": "هامش الربح",
+      "exceed": "يتجاوز الحد",
+      "excessive": "مبالغ فيه / زيادة عن اللزوم",
+      "equivalent": "معادل / بيساوي"
+     }
+    },
+    {
+     "id": "b2bd2p3",
+     "title": "حظ وثروة",
+     "topic": "",
+     "text": "He bought a lottery ticket with the change in his pocket and spent the evening roughly planning what he would do. A billionaire in the same street owns a precious collection, and the treasure in the museum is only a small proportion of it. The difference between the two men is considerably smaller than people think: one worked for forty years, the other waited for a number. Both of them need a considerable amount of luck.",
+     "targets": [
+      "lottery",
+      "billionaire",
+      "precious",
+      "treasure",
+      "proportion",
+      "roughly",
+      "considerably",
+      "considerable"
+     ],
+     "ar": {
+      "lottery": "يانصيب",
+      "billionaire": "ملياردير",
+      "precious": "ثمين / غالي",
+      "treasure": "كنز",
+      "proportion": "نسبة",
+      "roughly": "تقريبًا",
+      "considerably": "بشكل كبير",
+      "considerable": "كبير / معتبر"
+     }
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "label": "يوم 3",
+   "note": "البيت والمدينة والمباني",
+   "passages": [
+    {
+     "id": "b2bd3p1",
+     "title": "بيت للإيجار",
+     "topic": "",
+     "text": "The rental in the suburb was cheap because the basement was wet and the corridor had no window. The accommodation comes with two rooms, and the owner agreed to accommodate a small family for a year. A ladder stands in the corridor, and a patch of damp on the wall grows every winter. Moving day is in April, and the sidewalk outside the building is broken.",
+     "targets": [
+      "rental",
+      "suburb",
+      "basement",
+      "corridor",
+      "accommodation",
+      "accommodate",
+      "ladder",
+      "patch",
+      "moving",
+      "sidewalk"
+     ],
+     "ar": {
+      "rental": "إيجار",
+      "suburb": "ضاحية",
+      "basement": "قبو / بدروم",
+      "corridor": "ممر",
+      "accommodation": "مكان إقامة / سكن",
+      "accommodate": "يستوعب / يوفّر مكان",
+      "ladder": "سلم",
+      "patch": "رقعة / بقعة صغيرة",
+      "moving": "الانتقال من بيت لبيت",
+      "sidewalk": "رصيف"
+     }
+    },
+    {
+     "id": "b2bd3p2",
+     "title": "المدينة والبناء",
+     "topic": "",
+     "text": "The plan will restore the old harbor and rebuild the terminal before the summer. The infrastructure of the lane behind the market is older than the framework of the new buildings, and the installation of new pipes will take a month. A monument near the shore will stay where it is, and the stone wall along the water will be repaired with the same material.",
+     "targets": [
+      "restore",
+      "harbor",
+      "rebuild",
+      "terminal",
+      "infrastructure",
+      "lane",
+      "framework",
+      "installation",
+      "monument",
+      "shore"
+     ],
+     "ar": {
+      "restore": "يرمّم ويرجّع زي الأول",
+      "harbor": "ميناء",
+      "rebuild": "يبني تاني",
+      "terminal": "محطة نهاية الخط",
+      "infrastructure": "البنية الأساسية",
+      "lane": "حارة / طريق ضيق",
+      "framework": "هيكل / إطار",
+      "installation": "تركيب",
+      "monument": "نصب تذكاري",
+      "shore": "ساحل / شط"
+     }
+    },
+    {
+     "id": "b2bd3p3",
+     "title": "ع البلد",
+     "topic": "",
+     "text": "An acre of land on the cliff costs more than a house in the town, because the view is worth it. The old castle was built with brick and stone, and its wall runs alongside the road that leads to the bay. The new building is vertical and grey, and the concrete of the first floor is still wet.",
+     "targets": [
+      "acre",
+      "cliff",
+      "castle",
+      "brick",
+      "alongside",
+      "bay",
+      "vertical",
+      "concrete"
+     ],
+     "ar": {
+      "acre": "فدان (وحدة مساحة)",
+      "cliff": "جبل صخري عالي / هاوية",
+      "castle": "قلعة",
+      "brick": "طوب",
+      "alongside": "جنب / على طول",
+      "bay": "خليج",
+      "vertical": "رأسي",
+      "concrete": "خرسانة"
+     }
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "label": "يوم 4",
+   "note": "القانون والمحاكم والجريمة",
+   "passages": [
+    {
+     "id": "b2bd4p1",
+     "title": "في المحكمة",
+     "topic": "",
+     "text": "The jury heard the case for two days. The offender had robbed a small shop twice, and the theft of a phone was the smallest charge. A cop on the corner saw the robbery and wrote it down. The fraud was worse than the robbery: he took money from twelve families. The judge said the crime was shocking and unacceptable, and sent him to jail for a year.",
+     "targets": [
+      "jury",
+      "offender",
+      "rob",
+      "theft",
+      "cop",
+      "robbery",
+      "fraud",
+      "shocking",
+      "unacceptable",
+      "jail"
+     ],
+     "ar": {
+      "jury": "هيئة المحلفين",
+      "offender": "المذنب / اللي عمل الجريمة",
+      "rob": "يسرق من حد",
+      "theft": "سرقة",
+      "cop": "شرطي",
+      "robbery": "سطو / سرقة بالإكراه",
+      "fraud": "نصب / احتيال مالي",
+      "shocking": "صادم",
+      "unacceptable": "مش مقبول",
+      "jail": "السجن"
+     }
+    },
+    {
+     "id": "b2bd4p2",
+     "title": "قانون الشارع",
+     "topic": "",
+     "text": "The city decided to restrict the demonstration to one street, and every protester had to stay behind a line. A new guideline will regulate how the police handle a crowd, and the rules forbid any use of force in a peaceful march. The restriction is strict: nobody can carry a sign after ten. A law that prohibits too much is a law that nobody follows.",
+     "targets": [
+      "restrict",
+      "demonstration",
+      "protester",
+      "guideline",
+      "regulate",
+      "forbid",
+      "restriction",
+      "prohibit",
+      "strictly"
+     ],
+     "ar": {
+      "restrict": "يقيّد",
+      "demonstration": "مظاهرة",
+      "protester": "متظاهر",
+      "guideline": "إرشاد / قاعدة عامة",
+      "regulate": "ينظّم بقواعد",
+      "forbid": "يمنع",
+      "restriction": "قيد / تقييد",
+      "prohibit": "يمنع قانونًا",
+      "strictly": "بشدة / بحزم"
+     }
+    },
+    {
+     "id": "b2bd4p3",
+     "title": "ورق واتهامات",
+     "topic": "",
+     "text": "The contract needs a signature on every page to be valid, and one exception is written in the terms: a verbal promise does not count. The lawyer says the case is not a conspiracy; it is a bias that nobody wrote down. A racist comment in the office is not a crime, but it can exclude a person from the team, and a racial joke in a meeting is still a racial joke.",
+     "targets": [
+      "signature",
+      "valid",
+      "exception",
+      "terms",
+      "conspiracy",
+      "bias",
+      "racist",
+      "exclude",
+      "racial"
+     ],
+     "ar": {
+      "signature": "توقيع",
+      "valid": "ساري / صحيح",
+      "exception": "استثناء",
+      "terms": "شروط",
+      "conspiracy": "مؤامرة",
+      "bias": "تحيّز",
+      "racist": "عنصري",
+      "exclude": "يستبعد",
+      "racial": "عرقي"
+     }
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "label": "يوم 5",
+   "note": "الأخبار والإعلام",
+   "passages": [
+    {
+     "id": "b2bd5p1",
+     "title": "خبر الليلة",
+     "topic": "",
+     "text": "The broadcaster opened its evening news with a story nobody else had. The coverage took eleven minutes, and a spokesman answered with one line. A spokeswoman for the company said the same thing an hour later, and the spokesperson of the ministry said nothing at all. The publicity was worse than the scandal, and the slogan of the channel changed the next morning. An editorial is where the paper says what it thinks, and real journalism costs money.",
+     "targets": [
+      "broadcaster",
+      "coverage",
+      "spokesman",
+      "spokeswoman",
+      "spokesperson",
+      "publicity",
+      "scandal",
+      "slogan",
+      "editorial",
+      "journalism"
+     ],
+     "ar": {
+      "broadcaster": "قناة أو محطة بث",
+      "coverage": "التغطية",
+      "spokesman": "المتحدث باسم",
+      "spokeswoman": "متحدثة رسمية",
+      "spokesperson": "المتحدث باسم الجهة",
+      "publicity": "دعاية / تغطية إعلامية",
+      "scandal": "فضيحة",
+      "slogan": "شعار",
+      "editorial": "مقال افتتاحي",
+      "journalism": "الصحافة"
+     }
+    },
+    {
+     "id": "b2bd5p2",
+     "title": "الورق والشاشة",
+     "topic": "",
+     "text": "The publishing house put a preview online before the screening, and the caption under the photo said one thing while the clip said another. The reporting was careful, briefly written and broadly fair. The rating of the paper went up in March, and nobody explained why.",
+     "targets": [
+      "publishing",
+      "preview",
+      "screening",
+      "caption",
+      "clip",
+      "reporting",
+      "briefly",
+      "broadly",
+      "rating"
+     ],
+     "ar": {
+      "publishing": "النشر",
+      "preview": "عرض مبدئي / معاينة",
+      "screening": "عرض فيلم",
+      "caption": "تعليق تحت الصورة",
+      "clip": "مقطع قصير",
+      "reporting": "التغطية / إعداد التقارير",
+      "briefly": "باختصار",
+      "broadly": "بشكل عام",
+      "rating": "تقييم"
+     }
+    },
+    {
+     "id": "b2bd5p3",
+     "title": "الجدل",
+     "topic": "",
+     "text": "The forum on the website became a place of disagreement, and an observer wrote that the whole controversy was about a hidden number. A controversial claim needs more than a rumour. A genuine answer is worth more than a visible one, and a fake smile is easy to spot on camera.",
+     "targets": [
+      "forum",
+      "disagreement",
+      "observer",
+      "controversy",
+      "controversial",
+      "hidden",
+      "genuine",
+      "visible",
+      "fake"
+     ],
+     "ar": {
+      "forum": "منتدى / ساحة نقاش",
+      "disagreement": "خلاف",
+      "observer": "مراقب",
+      "controversy": "جدل",
+      "controversial": "مثير للجدل",
+      "hidden": "مخفي",
+      "genuine": "حقيقي / أصلي",
+      "visible": "ظاهر / مرئي",
+      "fake": "مزيف"
+     }
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "label": "يوم 6",
+   "note": "الكمبيوتر والإنترنت",
+   "passages": [
+    {
+     "id": "b2bd6p1",
+     "title": "على المكتب",
+     "topic": "",
+     "text": "Every morning I open the same program and click the same icon. The input comes from a phone, and the format of the file has to be right before I insert it into the database. One bug in the old version could delete a whole index, so I keep an attachment of every report in a second folder. The safe mode of the program saves a copy before anything changes.",
+     "targets": [
+      "icon",
+      "input",
+      "format",
+      "insert",
+      "database",
+      "bug",
+      "delete",
+      "index",
+      "attachment",
+      "mode"
+     ],
+     "ar": {
+      "icon": "أيقونة",
+      "input": "المدخلات",
+      "format": "صيغة الملف",
+      "insert": "يُدخل / يحط جوه",
+      "database": "قاعدة بيانات",
+      "bug": "خطأ برمجي",
+      "delete": "يمسح",
+      "index": "فهرس",
+      "attachment": "مرفق",
+      "mode": "وضع / نمط"
+     }
+    },
+    {
+     "id": "b2bd6p2",
+     "title": "الشاشة والأجهزة",
+     "topic": "",
+     "text": "The graphics on the new console are better than anything in the old machine. A small sensor inside the receiver sends a signal through one circuit, and the electronics of the whole set cost less than a laptop. A graphic from the gaming room shows how the technological change reached every house in five years.",
+     "targets": [
+      "graphics",
+      "console",
+      "sensor",
+      "receiver",
+      "circuit",
+      "electronics",
+      "graphic",
+      "gaming",
+      "technological"
+     ],
+     "ar": {
+      "graphics": "الرسومات",
+      "console": "جهاز ألعاب / كونسول",
+      "sensor": "حسّاس",
+      "receiver": "مستقبِل",
+      "circuit": "دائرة كهربية",
+      "electronics": "إلكترونيات",
+      "graphic": "رسم / صورة توضيحية",
+      "gaming": "الألعاب الإلكترونية",
+      "technological": "تكنولوجي"
+     }
+    },
+    {
+     "id": "b2bd6p3",
+     "title": "الشغل التقني",
+     "topic": "",
+     "text": "A strong password is the first rule of the office, and the programming of the site is done by one operator. The output of the machine is identical every time, which is why the work is so precise. To activate the new system you have to follow the steps precisely; a sophisticated tool still needs a simple hand.",
+     "targets": [
+      "password",
+      "programming",
+      "operator",
+      "output",
+      "identical",
+      "precise",
+      "activate",
+      "precisely",
+      "sophisticated"
+     ],
+     "ar": {
+      "password": "كلمة السر",
+      "programming": "البرمجة",
+      "operator": "مشغّل / المسؤول عن التشغيل",
+      "output": "المُخرج / الناتج",
+      "identical": "مطابق تمامًا",
+      "precise": "دقيق",
+      "activate": "يشغّل / يفعّل",
+      "precisely": "بالتحديد الدقيق",
+      "sophisticated": "متقدم / معقّد"
+     }
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "label": "يوم 7",
+   "note": "العلم والبحث",
+   "passages": [
+    {
+     "id": "b2bd7p1",
+     "title": "في المعمل",
+     "topic": "",
+     "text": "Our hypothesis was simple: one compound in the acid changes the tissue. The biological part was easy to see under the lens, and a genetic test showed which gene was responsible. We had an extract from each sample, and the evaluation of the results took eight months.",
+     "targets": [
+      "hypothesis",
+      "compound",
+      "acid",
+      "tissue",
+      "biological",
+      "genetic",
+      "gene",
+      "extract",
+      "fragment",
+      "evaluation"
+     ],
+     "ar": {
+      "hypothesis": "فرضية",
+      "compound": "مركّب",
+      "acid": "حمض",
+      "tissue": "نسيج",
+      "biological": "بيولوجي",
+      "genetic": "وراثي / جيني",
+      "gene": "جين",
+      "extract": "مقتطف / خلاصة",
+      "fragment": "شظية / جزء صغير",
+      "evaluation": "التقييم"
+     }
+    },
+    {
+     "id": "b2bd7p2",
+     "title": "الأرقام والدراسة",
+     "topic": "",
+     "text": "An analyst who measures accurately will tell you that accuracy is not the same as truth. We chose a random group, and the variation between the two halves was small. From these numbers we can derive one conclusion and infer another, but the probability of error stays the same, and the results were consistently the same in three cities.",
+     "targets": [
+      "analyst",
+      "accurately",
+      "accuracy",
+      "random",
+      "variation",
+      "derive",
+      "infer",
+      "probability",
+      "consistently"
+     ],
+     "ar": {
+      "analyst": "محلل",
+      "accurately": "بدقة",
+      "accuracy": "الدقة",
+      "random": "عشوائي",
+      "variation": "تباين / اختلاف",
+      "derive": "يستنتج من",
+      "infer": "يستشف / يستنتج",
+      "probability": "الاحتمال",
+      "consistently": "بشكل ثابت"
+     }
+    },
+    {
+     "id": "b2bd7p3",
+     "title": "العلم والتطور",
+     "topic": "",
+     "text": "His thesis about evolution was read by three people with real expertise. The evidence is evident in the formation of the bone, and a comparative study of two species shows how they evolve. To compose a paper like this takes a year, and the completion of the last chapter nearly broke him.",
+     "targets": [
+      "thesis",
+      "evolution",
+      "expertise",
+      "evident",
+      "formation",
+      "comparative",
+      "evolve",
+      "compose",
+      "completion"
+     ],
+     "ar": {
+      "thesis": "أطروحة / فكرة يبرهن عليها",
+      "evolution": "التطور",
+      "expertise": "الخبرة المتخصصة",
+      "evident": "واضح",
+      "formation": "تكوين",
+      "comparative": "مقارن",
+      "evolve": "يتطور",
+      "compose": "يؤلّف / يلحّن",
+      "completion": "الإتمام"
+     }
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "label": "يوم 8",
+   "note": "الصحة والطب",
+   "passages": [
+    {
+     "id": "b2bd8p1",
+     "title": "في المستشفى",
+     "topic": "",
+     "text": "The ambulance arrived in nine minutes and the clinic had one free bed. The physician wrote a prescription, the pharmacy sent the medication in an hour, and the surgeon came to explain the plan. The nursing team checked his oxygen twice a night, and a small pill helped him sleep. His recovery was faster than anyone expected.",
+     "targets": [
+      "ambulance",
+      "clinic",
+      "physician",
+      "pharmacy",
+      "medication",
+      "surgeon",
+      "nursing",
+      "oxygen",
+      "pill",
+      "recovery"
+     ],
+     "ar": {
+      "ambulance": "عربية إسعاف",
+      "clinic": "عيادة",
+      "physician": "طبيب باطنة",
+      "pharmacy": "صيدلية",
+      "medication": "دواء",
+      "surgeon": "جرّاح",
+      "nursing": "التمريض",
+      "oxygen": "أكسجين",
+      "pill": "حبة دواء",
+      "recovery": "الشفاء / التعافي"
+     }
+    },
+    {
+     "id": "b2bd8p2",
+     "title": "الأمراض المزمنة",
+     "topic": "",
+     "text": "Obesity is not a question of will. Good nutrition with enough protein is cheaper than any treatment, but the immune system answers a bad diet with a disorder nobody expects. Anxiety and addiction often arrive together, and depression and diabetes follow. The body keeps the bill.",
+     "targets": [
+      "obesity",
+      "nutrition",
+      "protein",
+      "immune",
+      "disorder",
+      "anxiety",
+      "addiction",
+      "depression",
+      "diabetes"
+     ],
+     "ar": {
+      "obesity": "السمنة",
+      "nutrition": "التغذية",
+      "protein": "بروتين",
+      "immune": "مناعي",
+      "disorder": "اضطراب / خلل",
+      "anxiety": "القلق",
+      "addiction": "الإدمان",
+      "depression": "اكتئاب",
+      "diabetes": "سكري"
+     }
+    },
+    {
+     "id": "b2bd8p3",
+     "title": "الوقاية",
+     "topic": "",
+     "text": "A stroke can leave a disability that no medicine heals. A disabled man in our street sees a therapist twice a week, and the vaccination programme of the city reached every child before the pandemic. A deadly disease is cheaper to prevent than to treat.",
+     "targets": [
+      "stroke",
+      "disability",
+      "disabled",
+      "heal",
+      "therapist",
+      "vaccination",
+      "vaccinate",
+      "pandemic",
+      "deadly"
+     ],
+     "ar": {
+      "stroke": "جلطة",
+      "disability": "إعاقة",
+      "disabled": "من ذوي الإعاقة",
+      "heal": "يشفي",
+      "therapist": "معالج",
+      "vaccination": "تطعيم",
+      "vaccinate": "يطعّم",
+      "pandemic": "جائحة",
+      "deadly": "قاتل"
+     }
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "label": "يوم 9",
+   "note": "البيئة والطبيعة",
+   "passages": [
+    {
+     "id": "b2bd9p1",
+     "title": "الأرض والزراعة",
+     "topic": "",
+     "text": "Agriculture in the south depends on one well, and a drought in the third year left the wheat short. The organic farm beside the river is small, but its soil feeds a whole ecosystem: the habitat of the birds and the insects that keep the fields alive. A miner who worked the same land for twenty years says the conservation plan came too late, and the greenhouse at the edge of the village is the only place where the warming is not a problem.",
+     "targets": [
+      "agriculture",
+      "drought",
+      "wheat",
+      "organic",
+      "ecosystem",
+      "habitat",
+      "miner",
+      "conservation",
+      "greenhouse",
+      "warming"
+     ],
+     "ar": {
+      "agriculture": "الزراعة",
+      "drought": "جفاف",
+      "wheat": "قمح",
+      "organic": "عضوي",
+      "ecosystem": "نظام بيئي",
+      "habitat": "الموطن الطبيعي",
+      "miner": "عامل منجم",
+      "conservation": "الحفاظ على البيئة",
+      "greenhouse": "صوبة / البيت الزجاجي",
+      "warming": "ارتفاع الحرارة"
+     }
+    },
+    {
+     "id": "b2bd9p2",
+     "title": "الكربون والهوا",
+     "topic": "",
+     "text": "Every emission of carbon adds to the same number, and the fossil fuel behind it is the reason the globe is warmer. The steam from the old factory is not the problem; the dump behind it is. The consumption of fuel in one country is not the whole picture, and a sustainable plan is cheaper than a new dump. A small footprint is easy to talk about and hard to measure, and the litter on the beach is the part everybody can see.",
+     "targets": [
+      "emission",
+      "carbon",
+      "fossil",
+      "globe",
+      "steam",
+      "dump",
+      "consumption",
+      "sustainable",
+      "footprint",
+      "litter"
+     ],
+     "ar": {
+      "emission": "انبعاث",
+      "carbon": "كربون",
+      "fossil": "أحفوري",
+      "globe": "الكرة الأرضية",
+      "steam": "بخار",
+      "dump": "مقلب زبالة",
+      "consumption": "الاستهلاك",
+      "sustainable": "مستدام",
+      "footprint": "أثر / بصمة",
+      "litter": "زبالة مرمية"
+     }
+    },
+    {
+     "id": "b2bd9p3",
+     "title": "في الجنينة",
+     "topic": "",
+     "text": "A palm tree in the garden, a rose by the door, and a jar of honey from the village: that is the whole list of what my grandmother kept. A wolf was seen near the hill last winter, a rat lives under the sink, and a worm in the soil is a good sign. She grows every herb she cooks with, and the spice she buys once a year.",
+     "targets": [
+      "palm",
+      "rose",
+      "honey",
+      "wolf",
+      "rat",
+      "worm",
+      "herb",
+      "spice"
+     ],
+     "ar": {
+      "palm": "نخلة",
+      "rose": "وردة",
+      "honey": "عسل",
+      "wolf": "ذئب",
+      "rat": "فأر",
+      "worm": "دودة",
+      "herb": "عشب / نبات عطري",
+      "spice": "توابل"
+     }
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "label": "يوم 10",
+   "note": "الدراسة والجامعة",
+   "passages": [
+    {
+     "id": "b2bd10p1",
+     "title": "الجامعة",
+     "topic": "",
+     "text": "The curriculum of the faculty is the same in every city, and English is compulsory from the first year. An elementary course is enough for the kindergarten, but the textbook for the seminar is harder than the notebook of a second-year student. The revision of one chapter takes an evening. He won a scholarship, and the certificate arrived in December.",
+     "targets": [
+      "curriculum",
+      "faculty",
+      "compulsory",
+      "elementary",
+      "kindergarten",
+      "textbook",
+      "seminar",
+      "notebook",
+      "revision",
+      "scholarship",
+      "certificate"
+     ],
+     "ar": {
+      "curriculum": "المنهج الدراسي",
+      "faculty": "كلية / هيئة تدريس",
+      "compulsory": "إجباري",
+      "elementary": "مبدئي / أساسي",
+      "kindergarten": "حضانة / روضة",
+      "textbook": "كتاب مدرسي",
+      "seminar": "حلقة دراسية / ندوة",
+      "notebook": "كشكول / دفتر",
+      "revision": "مراجعة",
+      "scholarship": "منحة دراسية",
+      "certificate": "شهادة"
+     }
+    },
+    {
+     "id": "b2bd10p2",
+     "title": "القراية والتفكير",
+     "topic": "",
+     "text": "A scholar with a curious mind reads a literary text twice, and a genius reads it once. The debate was intellectual, and the question from the front row was the one everybody is afraid of. The work is challenging, the testing is weekly, and creativity is the only part that cannot be taught; what a teacher can do is teach you to read critically.",
+     "targets": [
+      "scholar",
+      "curious",
+      "literary",
+      "genius",
+      "intellectual",
+      "challenging",
+      "testing",
+      "creativity",
+      "critically"
+     ],
+     "ar": {
+      "scholar": "باحث / عالم",
+      "curious": "فضولي / متشوق للمعرفة",
+      "literary": "أدبي",
+      "genius": "عبقرية / عبقري",
+      "intellectual": "فكري / ذهني",
+      "challenging": "صعب ومحفّز",
+      "testing": "الاختبار",
+      "creativity": "الإبداع",
+      "critically": "بنظرة نقدية"
+     }
+    },
+    {
+     "id": "b2bd10p3",
+     "title": "في الورشة",
+     "topic": "",
+     "text": "To classify a word you have to clarify what it means first, and to distinguish two ideas you need an example of each. A comprehensive answer is not always a long one. The workshop on Friday gives every student a kit and a prompt, and a peer reads the first draft.",
+     "targets": [
+      "classify",
+      "clarify",
+      "distinguish",
+      "comprehensive",
+      "workshop",
+      "kit",
+      "peer",
+      "prompt"
+     ],
+     "ar": {
+      "classify": "يصنّف",
+      "clarify": "يوضّح",
+      "distinguish": "يفرّق بين",
+      "comprehensive": "شامل",
+      "workshop": "ورشة عمل",
+      "kit": "حقيبة أدوات",
+      "peer": "زميل",
+      "prompt": "تنبيه / توجيه سريع"
+     }
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "label": "يوم 11",
+   "note": "المجتمع والهجرة",
+   "passages": [
+    {
+     "id": "b2bd11p1",
+     "title": "الهجرة واللجوء",
+     "topic": "",
+     "text": "Immigration from the south doubled in ten years, and every refugee in the camp waits for a hearing. A settler who came in 1948 lives beside an inhabitant whose family never left, and the old colony became a country with a flag. The school is the first place where the two groups integrate, and the diversity of the class is the most normal thing in it: an ethnic name changes nothing in the register. The participation of the parents in the first meeting was the only sign that anything had changed.",
+     "targets": [
+      "immigration",
+      "refugee",
+      "settler",
+      "inhabitant",
+      "colony",
+      "integrate",
+      "diversity",
+      "ethnic",
+      "participation"
+     ],
+     "ar": {
+      "immigration": "الهجرة إلى بلد",
+      "refugee": "لاجئ",
+      "settler": "مستوطن",
+      "inhabitant": "ساكن / من أهل المكان",
+      "colony": "مستعمرة",
+      "integrate": "يدمج",
+      "diversity": "التنوع",
+      "ethnic": "عرقي / إثني",
+      "participation": "مشاركة"
+     }
+    },
+    {
+     "id": "b2bd11p2",
+     "title": "الشارع والمساعدة",
+     "topic": "",
+     "text": "The homeless shelter closes in June because the city has no money for welfare. Hunger is not only a question of quantity, and a voluntary group brings bread twice a week. A donation from one family pays the rent of the hall, and a sponsorship from a shop pays the rest. A sympathetic neighbour and a box of bread can relieve the worst of it for a day. What unites the street is not a speech; it is the queue at the door. Racism is not a word people use at dinner.",
+     "targets": [
+      "homeless",
+      "welfare",
+      "hunger",
+      "voluntary",
+      "donation",
+      "sponsorship",
+      "sympathetic",
+      "relieve",
+      "unite",
+      "racism"
+     ],
+     "ar": {
+      "homeless": "بلا مأوى",
+      "welfare": "الرعاية الاجتماعية",
+      "hunger": "الجوع",
+      "voluntary": "تطوعي",
+      "donation": "يتبرع",
+      "sponsorship": "رعاية / كفالة",
+      "sympathetic": "متعاطف",
+      "relieve": "يخفف / يريّح",
+      "unite": "يوحّد",
+      "racism": "العنصرية"
+     }
+    },
+    {
+     "id": "b2bd11p3",
+     "title": "الفرق والتقاليد",
+     "topic": "",
+     "text": "The tension between the two villages is older than the road. A family that keeps to itself becomes isolated, and to isolate a child at school is worse than to hit him. A neutral answer is not always a fair one. The norm in this street is a conventional greeting, and it is now widespread enough that people say it openly.",
+     "targets": [
+      "tension",
+      "isolate",
+      "isolated",
+      "neutral",
+      "norm",
+      "convention",
+      "conventional",
+      "widespread",
+      "openly"
+     ],
+     "ar": {
+      "tension": "توتر",
+      "isolate": "يعزل",
+      "isolated": "معزول",
+      "neutral": "محايد",
+      "norm": "القاعدة السائدة",
+      "convention": "تقاليد متعارف عليها",
+      "conventional": "تقليدي",
+      "widespread": "منتشر",
+      "openly": "بشكل علني"
+     }
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "label": "يوم 12",
+   "note": "العيلة والمشاعر",
+   "passages": [
+    {
+     "id": "b2bd12p1",
+     "title": "قصة حب",
+     "topic": "",
+     "text": "They met at a wedding and the romance lasted two years. He was passionate about her work, and fond of her mother, which helped. When the divorce came, his sibling took her side, and loyalty in that family has never been about honesty. He says it is a pity, and that he is not miserable: pride is the last thing a man keeps.",
+     "targets": [
+      "romance",
+      "passionate",
+      "fond",
+      "divorce",
+      "sibling",
+      "loyal",
+      "honesty",
+      "pity",
+      "pride",
+      "miserable"
+     ],
+     "ar": {
+      "romance": "قصة حب / رومانسية",
+      "passionate": "شغوف / متحمس",
+      "fond": "مغرم بـ / متعلق بـ",
+      "divorce": "طلاق",
+      "sibling": "أخ أو أخت",
+      "loyal": "مخلص / وفي",
+      "honesty": "الصدق",
+      "pity": "شفقة / يا حرام",
+      "pride": "الكبرياء / الفخر",
+      "miserable": "بائس / تعيس"
+     }
+    },
+    {
+     "id": "b2bd12p2",
+     "title": "كلمة وحشة",
+     "topic": "",
+     "text": "The comment was nasty, and the joke after it was hilarious, which made it worse. She was furious, and he was eager to explain, desperately trying to be kind. The disappointment in her face was worse than the news, and the silence discouraged him more than any argument. It is easy to disappoint a person who trusts you, and a report like that can terrify a young team.",
+     "targets": [
+      "nasty",
+      "hilarious",
+      "furious",
+      "eager",
+      "desperately",
+      "disappointment",
+      "discourage",
+      "disappoint",
+      "terrify"
+     ],
+     "ar": {
+      "nasty": "سيئ / بغيض",
+      "hilarious": "مضحك جداً",
+      "furious": "غاضب جداً",
+      "eager": "متحمس / متلهف",
+      "desperately": "بيأس / بشدة",
+      "disappointment": "خيبة الأمل",
+      "discourage": "يحبّط",
+      "disappoint": "يخيّب الأمل",
+      "terrify": "يرعب"
+     }
+    },
+    {
+     "id": "b2bd12p3",
+     "title": "في الليل",
+     "topic": "",
+     "text": "The scare came at midnight, and the panic in the corridor woke the whole floor. Nobody dared to open the door, and the neighbour teased him about it for a week. She gave him a hug, kissed his cheek, and said it was nothing. In a casual voice she added that the whole thing was weird, and that the woman in the flat above is gorgeous.",
+     "targets": [
+      "scare",
+      "panic",
+      "dare",
+      "tease",
+      "hug",
+      "cheek",
+      "casual",
+      "weird",
+      "gorgeous"
+     ],
+     "ar": {
+      "scare": "خوف مفاجئ",
+      "panic": "هلع",
+      "dare": "يتجرأ",
+      "tease": "يتنمّر / يضحك على حد",
+      "hug": "حضن",
+      "cheek": "خد",
+      "casual": "عادي / غير رسمي",
+      "weird": "غريب",
+      "gorgeous": "جميل جدًا"
+     }
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "label": "يوم 13",
+   "note": "كلمات متقدمة: التفكير والتعلم",
+   "passages": [
+    {
+     "id": "b2bd13p1",
+     "title": "في الفصل",
+     "topic": "",
+     "text": "The teacher had an accent from the south and a talent for making an abstract idea simple. The class could absorb a rule in ten minutes if the example was good. An aged student in the front row asked for an adequate explanation, and she had to adjust the plan. Do not anticipate the question; check your assumption first, and assure the class that nobody is late. Awareness of the level of the room is half the work.",
+     "targets": [
+      "accent",
+      "abstract",
+      "absorb",
+      "adequate",
+      "adjust",
+      "aged",
+      "anticipate",
+      "assumption",
+      "assure",
+      "awareness"
+     ],
+     "ar": {
+      "accent": "لكنة",
+      "abstract": "مجرد / غير ملموس",
+      "absorb": "يستوعب / يمتص",
+      "adequate": "كافٍ",
+      "adjust": "يعدّل",
+      "aged": "مُسن / كبير في السن",
+      "anticipate": "يتوقع",
+      "assumption": "افتراض",
+      "assure": "يطمّن",
+      "awareness": "الوعي / الإدراك"
+     }
+    },
+    {
+     "id": "b2bd13p2",
+     "title": "حكاية الجد",
+     "topic": "",
+     "text": "Her ancestor came from a village that no longer exists, and the word alien in his papers meant something else then. The whole story is altogether amusing now: a man who could not read an arrow on a sign, and an artwork of his own that hung in a shop for forty years. What is astonishing is that he was athletic at seventy.",
+     "targets": [
+      "ancestor",
+      "alien",
+      "altogether",
+      "amusing",
+      "arrow",
+      "artwork",
+      "astonishing",
+      "athletic"
+     ],
+     "ar": {
+      "ancestor": "جد / سلف",
+      "alien": "غريب / أجنبي",
+      "altogether": "بشكل عام / كليًا",
+      "amusing": "مضحك / مسلي",
+      "arrow": "سهم",
+      "artwork": "عمل فني",
+      "astonishing": "مذهل",
+      "athletic": "رياضي"
+     }
+    },
+    {
+     "id": "b2bd13p3",
+     "title": "مدرسة الباليه",
+     "topic": "",
+     "text": "The ballet school opens annually in September, and a balloon in the hall is the only decoration. The children barely fit in the small room, and a basket of shoes sits by the door. A short animation plays on a screen during the break, and the teacher, who accidentally called one girl by the wrong name, apologised twice. The programme is balanced: additionally, the class moves to the garden in May.",
+     "targets": [
+      "ballet",
+      "balloon",
+      "barely",
+      "basket",
+      "animation",
+      "annually",
+      "accidentally",
+      "apology",
+      "balanced",
+      "additionally"
+     ],
+     "ar": {
+      "ballet": "باليه",
+      "balloon": "بالونة",
+      "barely": "بالعافية",
+      "basket": "سلة",
+      "animation": "رسوم متحركة",
+      "annually": "سنوياً",
+      "accidentally": "بالصدفة / بالغلط",
+      "apology": "اعتذار",
+      "balanced": "متوازن",
+      "additionally": "بالإضافة"
+     }
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "label": "يوم 14",
+   "note": "كلمات متقدمة: البيت والمجتمع",
+   "passages": [
+    {
+     "id": "b2bd14p1",
+     "title": "بيت على القناة",
+     "topic": "",
+     "text": "A bat lives in the roof of the cabin beside the canal. Besides the noise, there is a cave under the bank, and a candle in the window is the only light. The brake of the old car is bound to fail one day, and a blanket on the seat is all the heating there is.",
+     "targets": [
+      "bat",
+      "beside",
+      "besides",
+      "cabin",
+      "canal",
+      "cave",
+      "candle",
+      "brake",
+      "bound",
+      "blanket"
+     ],
+     "ar": {
+      "bat": "خفاش",
+      "beside": "جنب",
+      "besides": "بالإضافة لكده",
+      "cabin": "كابينة / مقصورة",
+      "canal": "قناة مائية",
+      "cave": "كهف",
+      "candle": "شمعة",
+      "brake": "فرامل",
+      "bound": "مؤكد إنه هيحصل",
+      "blanket": "بطانية"
+     }
+    },
+    {
+     "id": "b2bd14p2",
+     "title": "آخر دقيقة",
+     "topic": "",
+     "text": "The championship was decided by one chase in the last minute. A bold bid for the ball, a colorful crowd, and a cheer that lasted a minute. A collector beside me said the coincidence of two brothers in the same final was the best thing he had seen, and that the money was beneficial to the small club.",
+     "targets": [
+      "championship",
+      "chase",
+      "bold",
+      "bid",
+      "colorful",
+      "cheer",
+      "collector",
+      "coincidence",
+      "beneficial"
+     ],
+     "ar": {
+      "championship": "بطولة",
+      "chase": "يطارد",
+      "bold": "جسور / جريء",
+      "bid": "محاولة / عرض",
+      "colorful": "مليان ألوان",
+      "cheer": "يهتف / يشجّع",
+      "collector": "جامع تحف",
+      "coincidence": "صدفة",
+      "beneficial": "مفيد"
+     }
+    },
+    {
+     "id": "b2bd14p3",
+     "title": "الكتاب والمسرح",
+     "topic": "",
+     "text": "The book about the bombing was written by a commander who could not name the civilization he destroyed. A comedian and a comic writer made a show of it, and the composer of the music said the piece would comprise three parts. To chop the story into scenes is easy; to live with the certainty of what happened is not.",
+     "targets": [
+      "bombing",
+      "commander",
+      "civilization",
+      "comedian",
+      "comic",
+      "composer",
+      "comprise",
+      "chop",
+      "certainty"
+     ],
+     "ar": {
+      "bombing": "قصف",
+      "commander": "قائد عسكري",
+      "civilization": "حضارة",
+      "comedian": "كوميديان",
+      "comic": "كوميدي / هزلي",
+      "composer": "ملحّن",
+      "comprise": "يتكوّن من",
+      "chop": "يقطع",
+      "certainty": "يقين"
+     }
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "label": "يوم 15",
+   "note": "كلمات متقدمة: المجتمع والدولة",
+   "passages": [
+    {
+     "id": "b2bd15p1",
+     "title": "شرح مش واضح",
+     "topic": "",
+     "text": "His explanation caused more confusion than the problem itself, and consequently nobody knew what to do. He tried to convey the idea with a drawing, but a convincing answer needs a number. At the counter of the small shop he lost his cue, and the crack in his voice was the only sign that he could not cope. Craft is the part that takes years, and convenience is the part nobody notices.",
+     "targets": [
+      "confusion",
+      "consequently",
+      "convey",
+      "convincing",
+      "counter",
+      "cue",
+      "crack",
+      "cope",
+      "craft",
+      "convenience"
+     ],
+     "ar": {
+      "confusion": "لبس / ارتباك",
+      "consequently": "وبالتالي",
+      "convey": "ينقل معنى",
+      "convincing": "مقنع",
+      "counter": "منضدة البيع / الكاشير",
+      "cue": "إشارة",
+      "crack": "شرخ",
+      "cope": "يتحمل / يتعامل",
+      "craft": "حرفة / صنعة",
+      "convenience": "سهولة / راحة"
+     }
+    },
+    {
+     "id": "b2bd15p2",
+     "title": "على سطح المركب",
+     "topic": "",
+     "text": "The boy in the cowboy hat spent the cruise on the deck, in the darkness, watching the water. A cute child with a dairy ice cream fell asleep in a chair. His father, a defender of democracy in a small party, said the democratic argument is always slower than the shout.",
+     "targets": [
+      "cowboy",
+      "cruise",
+      "deck",
+      "darkness",
+      "cute",
+      "dairy",
+      "defender",
+      "democracy",
+      "democratic"
+     ],
+     "ar": {
+      "cowboy": "راعي بقر",
+      "cruise": "رحلة بحرية",
+      "deck": "سطح السفينة",
+      "darkness": "ظلام",
+      "cute": "لطيف",
+      "dairy": "منتجات الألبان",
+      "defender": "مدافع",
+      "democracy": "الديمقراطية",
+      "democratic": "ديمقراطي"
+     }
+    },
+    {
+     "id": "b2bd15p3",
+     "title": "قبل القطر",
+     "topic": "",
+     "text": "The train will depart at six, and the plan is dependent on one bus. The destruction of the old market was the beginning of a long argument. He will devote two years to it with a determination that is distinct from stubbornness. Two people can differ and still be friends; a distant cousin is not a stranger, and noise should not distract you from either.",
+     "targets": [
+      "depart",
+      "dependent",
+      "destruction",
+      "devote",
+      "determination",
+      "distinct",
+      "differ",
+      "distant",
+      "distract"
+     ],
+     "ar": {
+      "depart": "يغادر / يرحل",
+      "dependent": "معتمد على",
+      "destruction": "الدمار",
+      "devote": "يكرّس",
+      "determination": "إصرار",
+      "distinct": "مميّز / مختلف",
+      "differ": "يختلف",
+      "distant": "بعيد",
+      "distract": "يشتّت الانتباه"
+     }
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "label": "يوم 16",
+   "note": "كلمات متقدمة: الشغل والاقتصاد",
+   "passages": [
+    {
+     "id": "b2bd16p1",
+     "title": "قبل الاختبار",
+     "topic": "",
+     "text": "Please do not disturb the class during the test. The duration of the dive was forty seconds, and the water was so dull that a dot of colour on the surface was easy to see. A diverse team is more dynamic than a dominant one, and the economics of the project changed dramatically in a year.",
+     "targets": [
+      "disturb",
+      "duration",
+      "dive",
+      "dull",
+      "dot",
+      "diverse",
+      "dynamic",
+      "dominant",
+      "economics",
+      "dramatically"
+     ],
+     "ar": {
+      "disturb": "يزعج",
+      "duration": "المدة",
+      "dive": "يغطس / ينطلق",
+      "dull": "باهت / ممل",
+      "dot": "نقطة",
+      "diverse": "أقلية",
+      "dynamic": "متغيّر / تفاعلي",
+      "dominant": "مسيطر",
+      "economics": "علم الاقتصاد",
+      "dramatically": "بشكل كبير ومفاجئ"
+     }
+    },
+    {
+     "id": "b2bd16p2",
+     "title": "في القاعة الأنيقة",
+     "topic": "",
+     "text": "An economist will tell you that a market works efficiently only when the rules are clear. He put his elbow on the table in a very elegant room and said the empire was entertaining and expensive. To eliminate the waste is cheaper than to embrace a new plan, and an enjoyable evening is not a policy.",
+     "targets": [
+      "economist",
+      "efficiently",
+      "elbow",
+      "elegant",
+      "empire",
+      "entertaining",
+      "eliminate",
+      "embrace",
+      "enjoyable"
+     ],
+     "ar": {
+      "economist": "خبير اقتصادي",
+      "efficiently": "بكفاءة",
+      "elbow": "كوع",
+      "elegant": "أنيق",
+      "empire": "إمبراطورية",
+      "entertaining": "مسلي",
+      "eliminate": "يقضي على",
+      "embrace": "يعتنق / يحضن",
+      "enjoyable": "ممتع"
+     }
+    },
+    {
+     "id": "b2bd16p3",
+     "title": "الخطة والرحلات",
+     "topic": "",
+     "text": "The envelope on the desk held the plan for the new era. To equip a team for an expedition to an exotic place is essentially a question of weight, and when the volcano began to erupt the expansion stopped. The ethic of the work did not change.",
+     "targets": [
+      "envelope",
+      "era",
+      "equip",
+      "expedition",
+      "exotic",
+      "essentially",
+      "erupt",
+      "expansion",
+      "ethic"
+     ],
+     "ar": {
+      "envelope": "مظروف",
+      "era": "عصر / حقبة",
+      "equip": "يجهّز",
+      "expedition": "رحلة استكشافية",
+      "exotic": "غريب وجاذب",
+      "essentially": "في الأساس",
+      "erupt": "يثور (بركان)",
+      "expansion": "توسّع",
+      "ethic": "قيمة أخلاقية / سلوك مهني"
+     }
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "label": "يوم 17",
+   "note": "كلمات متقدمة: الشهرة والعمل",
+   "passages": [
+    {
+     "id": "b2bd17p1",
+     "title": "بعد الحريقة",
+     "topic": "",
+     "text": "The firefighter said the exposure to smoke was the real danger, and the extensive damage began with one firework. The fabric of the old cinema was a fabulous red, and the extension of the building was pure fantasy. To exploit a crisis for fame is the oldest trick in the book.",
+     "targets": [
+      "firefighter",
+      "exposure",
+      "extensive",
+      "firework",
+      "fabric",
+      "fabulous",
+      "extension",
+      "fantasy",
+      "exploit",
+      "fame"
+     ],
+     "ar": {
+      "firefighter": "رجل إطفاء",
+      "exposure": "التعرض",
+      "extensive": "واسع",
+      "firework": "ألعاب نارية",
+      "fabric": "قماش / نسيج",
+      "fabulous": "رائع",
+      "extension": "امتداد / توسعة",
+      "fantasy": "خيال",
+      "exploit": "يستغل",
+      "fame": "شهرة"
+     }
+    },
+    {
+     "id": "b2bd17p2",
+     "title": "توقعات السوق",
+     "topic": "",
+     "text": "He firmly believes the forecast, and a follower of his channel believes it twice. A fool with a loud voice is not a leader. The foundation of the house was formerly a shop, and only a fraction of it is fortunate enough to have a garden. The flavor of the bread is the only thing that has not changed.",
+     "targets": [
+      "firmly",
+      "forecast",
+      "follower",
+      "fool",
+      "foundation",
+      "formerly",
+      "fraction",
+      "fortunate",
+      "flavor"
+     ],
+     "ar": {
+      "firmly": "بثبات",
+      "forecast": "توقعات",
+      "follower": "متابع / تابع",
+      "fool": "أحمق",
+      "foundation": "أساس",
+      "formerly": "سابقاً",
+      "fraction": "جزء صغير",
+      "fortunate": "محظوظ",
+      "flavor": "طعم / نكهة"
+     }
+    },
+    {
+     "id": "b2bd17p3",
+     "title": "حياة عادية",
+     "topic": "",
+     "text": "A frequent visitor will fulfill the promise he made in the spring. He works full-time and buys a gallon of milk every week. His brother is gay, and he says it genuinely does not matter; the gesture of the hand said more than the sentence. Globalization made the golden age of the small shop short.",
+     "targets": [
+      "frequent",
+      "fulfill",
+      "full-time",
+      "gallon",
+      "gay",
+      "genuinely",
+      "gesture",
+      "globalization",
+      "golden"
+     ],
+     "ar": {
+      "frequent": "متكرر",
+      "fulfill": "ينجز / يحقق",
+      "full-time": "دوام كامل",
+      "gallon": "جالون",
+      "gay": "مثلي",
+      "genuinely": "بصدق",
+      "gesture": "إيماءة / حركة باليد",
+      "globalization": "العولمة",
+      "golden": "ذهبي"
+     }
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "label": "يوم 18",
+   "note": "كلمات متقدمة: المؤسسات والثقة",
+   "passages": [
+    {
+     "id": "b2bd18p1",
+     "title": "في المقر",
+     "topic": "",
+     "text": "The headquarters of the company is also a healthcare centre for the staff. An inspector came with a helmet and a list, and the plan was to implement a new innovation in the same month. An innovative idea needs a simple form, but the info on the form was incorrect, and even the id number was wrong.",
+     "targets": [
+      "headquarters",
+      "healthcare",
+      "helmet",
+      "inspector",
+      "implement",
+      "innovation",
+      "innovative",
+      "info",
+      "incorrect",
+      "id"
+     ],
+     "ar": {
+      "headquarters": "المقر الرئيسي",
+      "healthcare": "الرعاية الصحية",
+      "helmet": "خوذة",
+      "inspector": "مفتش",
+      "implement": "ينفّذ / يطبّق",
+      "innovation": "ابتكار",
+      "innovative": "مبتكر",
+      "info": "معلومات",
+      "incorrect": "غير صحيح",
+      "id": "هوية / بطاقة تعريف"
+     }
+    },
+    {
+     "id": "b2bd18p2",
+     "title": "قصة المدينة",
+     "topic": "",
+     "text": "The historian stood on his hip, hung the map on a hook, and said the goodness of a city is greatly overrated. Hence the argument about the old market, and hopefully a better plan. The illusion of agreement was the real problem, and the implication was clear to everyone in the room.",
+     "targets": [
+      "historian",
+      "hip",
+      "hook",
+      "goodness",
+      "greatly",
+      "hence",
+      "hopefully",
+      "illusion",
+      "implication"
+     ],
+     "ar": {
+      "historian": "مؤرخ",
+      "hip": "ورك",
+      "hook": "خطاف",
+      "goodness": "طيب / يا إلهي",
+      "greatly": "بشكل كبير",
+      "hence": "ومن هنا / لذلك",
+      "hopefully": "إن شاء الله / على أمل",
+      "illusion": "وهم",
+      "implication": "ما يترتب عليه / مضمون ضمني"
+     }
+    },
+    {
+     "id": "b2bd18p3",
+     "title": "الورق والحبر",
+     "topic": "",
+     "text": "To incorporate the new rule you need independence from the old office, and an indication that the change is inevitable. Inevitably, the staff will inherit the same habits. The ink on the first page was still wet, and the answer came instantly, as if the whole thing had been decided in an instant.",
+     "targets": [
+      "incorporate",
+      "independence",
+      "indication",
+      "inevitable",
+      "inevitably",
+      "inherit",
+      "ink",
+      "instant",
+      "instantly"
+     ],
+     "ar": {
+      "incorporate": "يدمج",
+      "independence": "الاستقلال",
+      "indication": "مؤشر",
+      "inevitable": "حتمي",
+      "inevitably": "بشكل حتمي",
+      "inherit": "يورث / يرث",
+      "ink": "حبر",
+      "instant": "فوري / لحظة",
+      "instantly": "في الحال"
+     }
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "label": "يوم 19",
+   "note": "كلمات متقدمة: التواصل والصناعة",
+   "passages": [
+    {
+     "id": "b2bd19p1",
+     "title": "رحلة الطيارة",
+     "topic": "",
+     "text": "The jet began its landing in the worst lighting of the year. Lately he has flown twice a month, and the interval between two flights was four days. A legend in the airline says a lifetime of flying teaches you one thing: the lens of the window is not a screen. Likewise, the seat is not a bed, literally.",
+     "targets": [
+      "jet",
+      "landing",
+      "lighting",
+      "lately",
+      "interval",
+      "legend",
+      "lifetime",
+      "lens",
+      "likewise",
+      "literally"
+     ],
+     "ar": {
+      "jet": "طائرة نفاثة",
+      "landing": "هبوط",
+      "lighting": "إضاءة",
+      "lately": "حديثاً / في الفترة الأخيرة",
+      "interval": "فاصل زمني",
+      "legend": "أسطورة / حكاية",
+      "lifetime": "مدى الحياة",
+      "lens": "عدسة",
+      "likewise": "وبالمثل",
+      "literally": "حرفيًا"
+     }
+    },
+    {
+     "id": "b2bd19p2",
+     "title": "الشغل والصورة",
+     "topic": "",
+     "text": "The team has to interact with the client twice a week, and the interaction was the real problem: his interpretation of the brief had one limitation, because it was written for a logo, not for a song. A lyric and a makeup of the same brand share the same making. A marker on the wall said the deadline had moved.",
+     "targets": [
+      "interact",
+      "interaction",
+      "interpretation",
+      "limitation",
+      "logo",
+      "lyric",
+      "makeup",
+      "making",
+      "marker"
+     ],
+     "ar": {
+      "interact": "يتفاعل",
+      "interaction": "تفاعل",
+      "interpretation": "تفسير / تأويل",
+      "limitation": "حد / قيد",
+      "logo": "شعار",
+      "lyric": "كلمات الأغنية",
+      "makeup": "مكياج / تكوين",
+      "making": "صناعة / عمل",
+      "marker": "علامة / قلم تحديد"
+     }
+    },
+    {
+     "id": "b2bd19p3",
+     "title": "المصنع والماراثون",
+     "topic": "",
+     "text": "The factory began to manufacture parts for a marathon in the spring, and the manufacturing line was old. His mate, a mechanic, said the mechanical problem was a small mechanism that nobody could see. They had to invade the storeroom to find it, and the invasion took ten minutes.",
+     "targets": [
+      "manufacture",
+      "manufacturing",
+      "marathon",
+      "mate",
+      "mechanic",
+      "mechanical",
+      "mechanism",
+      "invade",
+      "invasion"
+     ],
+     "ar": {
+      "manufacture": "يصنّع",
+      "manufacturing": "التصنيع",
+      "marathon": "ماراثون",
+      "mate": "رفيق",
+      "mechanic": "ميكانيكي",
+      "mechanical": "ميكانيكي",
+      "mechanism": "آلية",
+      "invade": "يجتاح",
+      "invasion": "غزو"
+     }
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "label": "يوم 20",
+   "note": "كلمات متقدمة: المدينة والصحة",
+   "passages": [
+    {
+     "id": "b2bd20p1",
+     "title": "الميدالية",
+     "topic": "",
+     "text": "The medal was the most memorable thing of the season, and the metaphor in his speech was a modest one: a race, not a war. Moreover, the monster in the monthly report is the mosquito: one bite and the whole camp is ill. The motion of the crowd at the mosque door was slow and quiet.",
+     "targets": [
+      "medal",
+      "memorable",
+      "metaphor",
+      "modest",
+      "moreover",
+      "monster",
+      "monthly",
+      "mosquito",
+      "motion",
+      "mosque"
+     ],
+     "ar": {
+      "medal": "ميدالية",
+      "memorable": "يستحق الذكر",
+      "metaphor": "استعارة",
+      "modest": "متواضع",
+      "moreover": "علاوة على ذلك",
+      "monster": "وحش",
+      "monthly": "شهري",
+      "mosquito": "بعوضة",
+      "motion": "حركة",
+      "mosque": "مسجد"
+     }
+    },
+    {
+     "id": "b2bd20p2",
+     "title": "النهر والقرية",
+     "topic": "",
+     "text": "The myth that a naked man needs nothing is a myth of the rich. To navigate the river you need a local guide, and the navigation of the old canal is harder than it looks. A nearby village has water, and the necessity of a new well started a negotiation. The newly elected council had to negotiate with the same families.",
+     "targets": [
+      "myth",
+      "naked",
+      "navigate",
+      "navigation",
+      "nearby",
+      "necessity",
+      "negotiation",
+      "newly",
+      "negotiate"
+     ],
+     "ar": {
+      "myth": "أسطورة",
+      "naked": "عريان",
+      "navigate": "يتنقل / يوجّه",
+      "navigation": "الملاحة / التوجيه",
+      "nearby": "قريب",
+      "necessity": "ضرورة",
+      "negotiation": "مفاوضات",
+      "newly": "حديثًا",
+      "negotiate": "يتفاوض"
+     }
+    },
+    {
+     "id": "b2bd20p3",
+     "title": "الكاتب",
+     "topic": "",
+     "text": "A nickel is worth nothing until you have none. The novelist says the obstacle is not the plot but the occupation: he worked nights for years. Nowadays the old opera house is occupied by a market, and the ongoing repairs are the only sign of change. He stays optimistic.",
+     "targets": [
+      "nickel",
+      "novelist",
+      "obstacle",
+      "occupation",
+      "nowadays",
+      "opera",
+      "occupy",
+      "ongoing",
+      "optimistic"
+     ],
+     "ar": {
+      "nickel": "عملة نيكل صغيرة",
+      "novelist": "روائي",
+      "obstacle": "عقبة",
+      "occupation": "احتلال",
+      "nowadays": "في أيامنا دي",
+      "opera": "صورة شخصية",
+      "occupy": "يحتل",
+      "ongoing": "مستمر",
+      "optimistic": "متفائل"
+     }
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "label": "يوم 21",
+   "note": "كلمات متقدمة: الفريق والقرار",
+   "passages": [
+    {
+     "id": "b2bd21p1",
+     "title": "الاستعراض",
+     "topic": "",
+     "text": "The orchestra played in the parade in a black outfit, and the packet of tickets was sold overnight. An outstanding player had to overcome a parallel problem: his part-time job at the same hour. Patience is the only skill a conductor cannot teach.",
+     "targets": [
+      "orchestra",
+      "parade",
+      "outfit",
+      "packet",
+      "overnight",
+      "outstanding",
+      "overcome",
+      "parallel",
+      "part-time",
+      "patience"
+     ],
+     "ar": {
+      "orchestra": "أوركسترا",
+      "parade": "استعراض",
+      "outfit": "طقم هدوم",
+      "packet": "كيس / عبوة صغيرة",
+      "overnight": "بين ليلة وضحاها",
+      "outstanding": "متميز",
+      "overcome": "يتغلب على",
+      "parallel": "موازي",
+      "part-time": "دوام جزئي",
+      "patience": "الصبر"
+     }
+    },
+    {
+     "id": "b2bd21p2",
+     "title": "قرار الماتش",
+     "topic": "",
+     "text": "After a short pause the penalty was given, and the crowd could perceive the referee's doubt. Perception is not proof. A portion of the field was permanently closed, and the decision could potentially precede the report. Nothing about the match was predictable.",
+     "targets": [
+      "pause",
+      "penalty",
+      "perceive",
+      "perception",
+      "permanently",
+      "portion",
+      "potentially",
+      "precede",
+      "predictable"
+     ],
+     "ar": {
+      "pause": "توقف قصير",
+      "penalty": "ضربة جزاء",
+      "perceive": "يدرك",
+      "perception": "إدراك",
+      "permanently": "بشكل دائم",
+      "portion": "حصة / كمية الطعام",
+      "potentially": "من المحتمل",
+      "precede": "يسبق",
+      "predictable": "متوقع"
+     }
+    },
+    {
+     "id": "b2bd21p3",
+     "title": "الانتخابات",
+     "topic": "",
+     "text": "His preference for the presidential candidate was primarily a matter of family, and prior experience made it probable that he would vote. To proceed with a progressive plan needs a psychological argument, not only a promising number.",
+     "targets": [
+      "preference",
+      "presidential",
+      "primarily",
+      "prior",
+      "probable",
+      "proceed",
+      "progressive",
+      "promising",
+      "psychological"
+     ],
+     "ar": {
+      "preference": "تفضيل",
+      "presidential": "رئاسي",
+      "primarily": "في الأساس",
+      "prior": "قبل / سابق",
+      "probable": "محتمل",
+      "proceed": "يُكمل / يتقدم",
+      "progressive": "تدريجي / تقدمي",
+      "promising": "واعد",
+      "psychological": "نفسي"
+     }
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "label": "يوم 22",
+   "note": "كلمات متقدمة: الشغل والرياضة",
+   "passages": [
+    {
+     "id": "b2bd22p1",
+     "title": "على الرصيف",
+     "topic": "",
+     "text": "The punk band on the rail platform was a puzzle to the guard, and the questionnaire in his hand was about radiation. In a recession, he reckons, recognition is worth less than a ticket. The pursuit of a reasonably cheap flat took a year.",
+     "targets": [
+      "punk",
+      "rail",
+      "puzzle",
+      "questionnaire",
+      "radiation",
+      "recession",
+      "reckon",
+      "recognition",
+      "pursuit",
+      "reasonably"
+     ],
+     "ar": {
+      "punk": "بونك (ستايل موسيقى)",
+      "rail": "سكة حديد",
+      "puzzle": "لغز",
+      "questionnaire": "استبيان",
+      "radiation": "إشعاع",
+      "recession": "كساد اقتصادي",
+      "reckon": "يعتقد / يحسب",
+      "recognition": "تقدير / اعتراف",
+      "pursuit": "السعي ورا حاجة",
+      "reasonably": "بشكل معقول"
+     }
+    },
+    {
+     "id": "b2bd22p2",
+     "title": "ورق النادي",
+     "topic": "",
+     "text": "The referee signed the registration form and felt relieved. A remarkable resolution followed: the club would reinforce the fence and hold the games. He sent a résumé of two pages for the part-time job there, which was ridiculous and risky at the same time.",
+     "targets": [
+      "referee",
+      "registration",
+      "relieved",
+      "remarkable",
+      "resolution",
+      "reinforce",
+      "résumé",
+      "ridiculous",
+      "risky"
+     ],
+     "ar": {
+      "referee": "حكم المباراة",
+      "registration": "تسجيل",
+      "relieved": "مرتاح / ارتاح",
+      "remarkable": "جدير بالملاحظة",
+      "resolution": "قرار / حل",
+      "reinforce": "يعزّز / يقوّي",
+      "ridiculous": "سخيف",
+      "risky": "فيه مخاطرة",
+      "résumé": "سيرة ذاتية"
+     }
+    },
+    {
+     "id": "b2bd22p3",
+     "title": "الموسم",
+     "topic": "",
+     "text": "A rival team lost its rocket of a striker, and the ruin of the season was complete. The satisfaction of the job seeker was real, though he was severely tired. In the worst scenario he starts from scratch, and a sexy offer is not always a good one.",
+     "targets": [
+      "rival",
+      "rocket",
+      "ruin",
+      "satisfaction",
+      "scenario",
+      "scratch",
+      "seeker",
+      "severely",
+      "sexy"
+     ],
+     "ar": {
+      "rival": "منافس",
+      "rocket": "صاروخ",
+      "ruin": "خراب / يخرّب",
+      "satisfaction": "الرضا",
+      "scenario": "سيناريو",
+      "scratch": "يخربش / من الصفر",
+      "seeker": "باحث عن",
+      "severely": "بشدة",
+      "sexy": "جذاب"
+     }
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "label": "يوم 23",
+   "note": "كلمات متقدمة: الحاجة والبحث",
+   "passages": [
+    {
+     "id": "b2bd23p1",
+     "title": "نقص في المستشفى",
+     "topic": "",
+     "text": "The ward was shaped like a short-term plan: a shortage of beds, and shortly after, a shortage of staff. The significance of the skull X-ray was not clear, and the so-called spare room was somehow full. Sometime in the night the numbers changed.",
+     "targets": [
+      "shaped",
+      "short-term",
+      "shortage",
+      "shortly",
+      "significance",
+      "skull",
+      "so-called",
+      "somehow",
+      "sometime",
+      "spare"
+     ],
+     "ar": {
+      "shaped": "على شكل",
+      "short-term": "قصير المدى",
+      "shortage": "نقص",
+      "shortly": "بعد قليل",
+      "significance": "أهمية",
+      "skull": "جمجمة",
+      "so-called": "اللي بيتسمى",
+      "somehow": "بطريقة ما",
+      "sometime": "في وقت ما",
+      "spare": "احتياطي / يوفر"
+     }
+    },
+    {
+     "id": "b2bd23p2",
+     "title": "مباراة الجمهور",
+     "topic": "",
+     "text": "The club began to specialize in one position and to specify every move, which was spectacular for the spectator but not for the coach. He could only speculate, and the speculation filled the stands. One bad pass and the water would spill, in spite of the plan, and spoil the evening.",
+     "targets": [
+      "specialize",
+      "specify",
+      "spectacular",
+      "spectator",
+      "speculate",
+      "speculation",
+      "spill",
+      "spite",
+      "spoil"
+     ],
+     "ar": {
+      "specialize": "يتخصص",
+      "specify": "يحدد بالتفصيل",
+      "spectacular": "مذهل",
+      "spectator": "متفرج",
+      "speculate": "يخمّن / يتكهن",
+      "speculation": "تكهن",
+      "spill": "يقلب / يسكب",
+      "spite": "غل / عناد",
+      "spoil": "يفسد / يدلل"
+     }
+    },
+    {
+     "id": "b2bd23p3",
+     "title": "الخطة",
+     "topic": "",
+     "text": "Her stance on the project was clear: strengthen the team steadily, stimulate the new staff, and keep a stunning first month. The subsequent reports were good, and subsequently the suffering of the first weeks looked sufficient to prove the point.",
+     "targets": [
+      "stance",
+      "strengthen",
+      "steadily",
+      "stimulate",
+      "stunning",
+      "subsequent",
+      "subsequently",
+      "suffering",
+      "sufficient"
+     ],
+     "ar": {
+      "stance": "موقف",
+      "strengthen": "يقوّي",
+      "steadily": "بثبات",
+      "stimulate": "يحفّز",
+      "stunning": "مذهل الجمال",
+      "subsequent": "لاحق",
+      "subsequently": "بعدها",
+      "suffering": "معاناة",
+      "sufficient": "كافٍ"
+     }
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "label": "يوم 24",
+   "note": "كلمات متقدمة: الأحداث والزمن",
+   "passages": [
+    {
+     "id": "b2bd24p1",
+     "title": "بعد العاصفة",
+     "topic": "",
+     "text": "The super storm left one survivor from the boat, and the rescue team had to suspend the search for a while. He could only swallow and tackle the rope with a torn tag on his shirt. A tattoo on his arm was the only tap on the shoulder he remembered from the teen who pulled him out.",
+     "targets": [
+      "super",
+      "survival",
+      "survivor",
+      "suspend",
+      "swallow",
+      "tackle",
+      "tag",
+      "tap",
+      "tattoo",
+      "teen"
+     ],
+     "ar": {
+      "super": "خارق / ممتاز",
+      "survivor": "ناجٍ",
+      "suspend": "يوقف مؤقتاً",
+      "swallow": "يبلع",
+      "tackle": "يتعامل مع / يعترض",
+      "tag": "بطاقة / علامة",
+      "tap": "ينقر / حنفية",
+      "tattoo": "وشم",
+      "teen": "مراهق",
+      "survival": "البقاء"
+     }
+    },
+    {
+     "id": "b2bd24p2",
+     "title": "المعبد",
+     "topic": "",
+     "text": "The temple was temporarily closed after the terror warning, and the tendency to blame terrorism was terribly strong in the territory. A thorough report on the terrorist threat came later, and every room was checked.",
+     "targets": [
+      "temple",
+      "temporarily",
+      "tendency",
+      "terribly",
+      "territory",
+      "terror",
+      "terrorism",
+      "terrorist",
+      "thorough"
+     ],
+     "ar": {
+      "temple": "معبد",
+      "temporarily": "مؤقتًا",
+      "tendency": "نزعة / ميل",
+      "terribly": "بشدة / بشكل سيئ",
+      "territory": "أرض / إقليم",
+      "terror": "رعب",
+      "terrorism": "إرهاب",
+      "terrorist": "إرهابي",
+      "thorough": "شامل ودقيق"
+     }
+    },
+    {
+     "id": "b2bd24p3",
+     "title": "الدورة",
+     "topic": "",
+     "text": "He checked the timeline thoroughly, thumb on the phone, because the timing of the tournament mattered. You could trace the old tragedy in the tragic story of the club, and that trait was hard to lose.",
+     "targets": [
+      "thoroughly",
+      "timeline",
+      "thumb",
+      "timing",
+      "tournament",
+      "trace",
+      "tragedy",
+      "tragic",
+      "trait"
+     ],
+     "ar": {
+      "thoroughly": "تمامًا وبالتفصيل",
+      "timeline": "جدول زمني",
+      "thumb": "إبهام",
+      "timing": "التوقيت",
+      "tournament": "دورة / بطولة",
+      "trace": "يتتبع / يقتفي",
+      "tragedy": "مأساة",
+      "tragic": "مأساوي",
+      "trait": "صفة"
+     }
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "label": "يوم 25",
+   "note": "كلمات متقدمة: الأخبار والأسفار",
+   "passages": [
+    {
+     "id": "b2bd25p1",
+     "title": "البث",
+     "topic": "",
+     "text": "The station had to transmit the news from the tribe, where a trap in the river had triggered a real crisis. A trillion is hard to imagine, and every troop sent there had to undergo a long wait. The ultimate uncertainty was the water itself.",
+     "targets": [
+      "transmit",
+      "tribe",
+      "trap",
+      "trigger",
+      "trillion",
+      "troop",
+      "undergo",
+      "ultimate",
+      "uncertainty"
+     ],
+     "ar": {
+      "transmit": "ينقل / يبث",
+      "tribe": "قبيلة",
+      "trap": "فخ",
+      "trigger": "يحرّض / يسبب",
+      "trillion": "تريليون",
+      "troop": "قوات",
+      "undergo": "يخضع لـ",
+      "ultimate": "الأقصى / النهائي",
+      "uncertainty": "عدم يقين"
+     }
+    },
+    {
+     "id": "b2bd25p2",
+     "title": "بعد الموجة",
+     "topic": "",
+     "text": "The village had to undertake a new plan after the tsunami, and the story began to unfold slowly. It was unfortunate that unity was not universal, and the usage of the old boats became useless from one viewpoint. A villain was easy to find, whoever he was.",
+     "targets": [
+      "undertake",
+      "tsunami",
+      "unfold",
+      "unfortunate",
+      "unity",
+      "universal",
+      "usage",
+      "useless",
+      "viewpoint",
+      "villain"
+     ],
+     "ar": {
+      "undertake": "يتولى / يقوم بـ",
+      "tsunami": "تسونامي",
+      "unfold": "يتكشف",
+      "unfortunate": "مؤسف",
+      "unity": "الوحدة",
+      "universal": "عالمي",
+      "usage": "الاستخدام",
+      "useless": "بلا فايدة",
+      "viewpoint": "وجهة نظر",
+      "villain": "شرير"
+     }
+    },
+    {
+     "id": "b2bd25p3",
+     "title": "السفر",
+     "topic": "",
+     "text": "His visa was refused, and the voting on the appeal was weekly, so he could only wander the airport and whisper to whoever would listen. The wisdom of waiting was the only thing left, and he had to withdraw before the season, with a wrist full of papers.",
+     "targets": [
+      "visa",
+      "voting",
+      "weekly",
+      "wander",
+      "whisper",
+      "whoever",
+      "wisdom",
+      "withdraw",
+      "wrist"
+     ],
+     "ar": {
+      "visa": "تأشيرة",
+      "voting": "التصويت",
+      "weekly": "أسبوعي",
+      "wander": "يتجول بلا هدف",
+      "whisper": "يهمس",
+      "whoever": "أي حد",
+      "wisdom": "الحكمة",
+      "withdraw": "ينسحب",
+      "wrist": "رسغ"
+     }
+    }
+   ]
+  }
+ ],
+ "plannedDays": 25
+}

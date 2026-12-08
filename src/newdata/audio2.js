@@ -21,7 +21,7 @@ fs.mkdirSync(wordsDir, { recursive: true });
 fs.mkdirSync(passDir, { recursive: true });
 
 const read = (p) => JSON.parse(fs.readFileSync(path.join(dir, p), 'utf8'));
-const tracks = ['A1', 'A2', 'B1', 'B2']
+const tracks = ['A1', 'A2', 'B1', 'B2', 'B2B']
     .map((l) => (fs.existsSync(path.join(dir, 'tracks', l + '.json')) ? read('tracks/' + l + '.json') : null))
     .filter(Boolean);
 

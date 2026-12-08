@@ -17,7 +17,7 @@ const path = require('path');
 
 const dir = __dirname;
 const proj = path.resolve(dir, '..', '..');
-const cache = '/downloads/audio-cache';
+const cache = '/downloads/audio-cacheT';
 const wordsDir = path.join(cache, 'words');
 const passDir = path.join(cache, 'passages');
 const outDir = path.join(proj, 'src', 'audio', 'packs');
@@ -31,14 +31,14 @@ const extras = fs.existsSync(path.join(dir, 'extras.json'))
 
 const words = new Set();
 const passages = [];
-for (const lvl of ['A1', 'A2', 'B1', 'B2']) {
+for (const lvl of ['A1', 'A2', 'B1', 'B2', 'B2B', 'C1']) {
     const f = path.join(dir, 'tracks', lvl + '.json');
     if (!fs.existsSync(f)) continue;
     const t = JSON.parse(fs.readFileSync(f, 'utf8'));
     for (const d of t.days) {
         for (const p of d.passages) {
             passages.push({ id: p.id, text: p.text });
-            for (const x of p.targets) words.add(x.w.toLowerCase());
+            for (const x of p.targets) words.add((typeof x === 'string' ? x : x.w).toLowerCase());
         }
     }
 }

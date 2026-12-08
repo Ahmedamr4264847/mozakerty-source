@@ -2,13 +2,19 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ALTS } from './alts';
 import { OX, type OxDay, type OxPassage } from './oxfordData';
 import { CONSOL, type ConsolQ } from './consolidation';
+import { REV_PASSAGES } from './reviewPassages';
+import { SPACED } from './spaced';
+import { PASSAGE_QS } from './passageQs';
+import { SENT } from './sentences';
+import { ruleAt, ruleById, rulesOf, type GrammarQ, type GrammarRule, type GrammarVideo } from './grammar';
 import { EXTRAS, LEVEL_INFO, LEVEL_ORDER, TEST_Q, TRACKS, type Level } from './tracks';
 import { EXTRA_AUDIO, PASSAGE_AUDIO, WORD_AUDIO } from './audioPacks';
-import { play, prefetchKeys, setWarmEnabled, warm, type Player } from './audio';
+import { play, playRange, prefetchKeys, setWarmEnabled, warm, type Player } from './audio';
 import { phoneSpeak } from './speech';
 import { Callout, Closing, FileButton, FileCard, Group, Header, Paragraph, useLocalState } from '@instinct/files';
+import { cloudPayload, loadFirebase, mergeData, type Fb } from './fb';
 
-type Word = { id: number; en: string; ar: string; uses: number; own?: boolean };
+type Word = { id: number; en: string; ar: string; uses: number; own?: boolean; s?: string };
 type ReviewState = { known: string[]; unknown: string[] };
 // A level can count the material before the day he started on: either he claimed those words
 // (choice) or earned them in a short test. The record says which, so the counter shows the two
@@ -19,66 +25,88 @@ type Carry = { how: 'test' | 'choice'; score?: number; total?: number };
 type Tests = { half?: boolean; half2?: boolean; level?: boolean; cum?: boolean };
 type Data = { words: Word[]; next: number; days: Record<string, number[]>; oxDay: number; sel: string; review: Record<string, ReviewState>; doneDays: number[]; known: string[]; autoDays: number[]; level?: Level | null; startedAt?: string; finishedAt?: string; carry?: Carry; carryLater?: boolean; tests?: Tests };
 
+// B2 used to be two levels (B2 and B2 الجزء التاني). They are one level now, 45 days, with the old
+// part two sitting on days 21-45. Progress saved under the part-two keys is moved into the merged
+// level once, before anything renders, so nothing he already did is lost. The old keys are left as
+// they are: they are never read again, and leaving them makes a rollback harmless.
+function migrateMergedLevels() {
+    try {
+        const K = 'rts.v2.';
+        if (localStorage.getItem(K + 'B2.merged') === '1') return;
+        const read = (key: string) => { try { const v = localStorage.getItem(K + key); return v ? JSON.parse(v) : null; } catch { return null; } };
+        const partCore = read('B2B.core');
+        const partWords: any[] = [];
+        for (let i = 0; i < CHUNKS; i++) {
+            const c = read('B2B.words.' + i);
+            if (Array.isArray(c)) partWords.push(...c);
+        }
+        if (!partCore && !partWords.length) return;
+        const SHIFT = 20;
+        const core = read('B2.core') || {};
+        const shiftNum = (n: number) => (Number.isFinite(n) ? n + SHIFT : n);
+        // core.days is keyed by calendar date (the step ticks for a given day), so the two lists
+        // merge on their own keys with the merged level's own entries winning.
+        const days = { ...((partCore?.days) || {}), ...(core.days || {}) };
+        const doneDays = Array.from(new Set([...(core.doneDays || []), ...((partCore?.doneDays || []).map(shiftNum))]));
+        const autoDays = Array.from(new Set([...(core.autoDays || []), ...((partCore?.autoDays || []).map(shiftNum))]));
+        const partSel = parseInt(String(partCore?.sel || 'd1').replace(/^d/, ''), 10);
+        const sel = core.sel && core.sel !== 'd1' ? core.sel : (Number.isFinite(partSel) ? 'd' + shiftNum(partSel) : 'd1');
+        const oxDay = core.oxDay && core.oxDay > 1 ? core.oxDay : shiftNum(partCore?.oxDay || 1);
+        const merged = { ...core, sel, oxDay, days, doneDays, autoDays };
+        localStorage.setItem(K + 'B2.core', JSON.stringify(merged));
+        // Words: his own list and the part-two list, in order, back into the fixed chunks.
+        const words: any[] = [];
+        for (let i = 0; i < CHUNKS; i++) {
+            const c = read('B2.words.' + i);
+            if (Array.isArray(c)) words.push(...c);
+        }
+        const all = [...words, ...partWords];
+        for (let i = 0; i < CHUNKS; i++) localStorage.setItem(K + 'B2.words.' + i, JSON.stringify(all.slice(i * WORD_CHUNK, (i + 1) * WORD_CHUNK)));
+        const known = Array.from(new Set([...(read('B2.known') || []), ...(read('B2B.known') || [])]));
+        localStorage.setItem(K + 'B2.known', JSON.stringify(known));
+        const rev = { ...(read('B2B.review') || {}), ...(read('B2.review') || {}) };
+        localStorage.setItem(K + 'B2.review', JSON.stringify(rev));
+        localStorage.setItem(K + 'B2.merged', '1');
+        if (localStorage.getItem(K + 'ui')) {
+            try {
+                const ui = JSON.parse(localStorage.getItem(K + 'ui') || '{}');
+                if (ui && ui.level === 'B2B') localStorage.setItem(K + 'ui', JSON.stringify({ ...ui, level: 'B2' }));
+            } catch { /* leave the saved choice alone */ }
+        }
+    } catch { /* a blocked storage must never stop the page from loading */ }
+}
 const TARGET = 5;
-// Entries in the C1 section of the Oxford 5000 by CEFR level PDF, counted from the list itself.
-const C1_WORDS = 1313;
-const MAX_WORDS = 800;
+// Progress is stored as a fixed list of word chunks (see useLevelStore): WORD_CHUNK words per
+// chunk, CHUNKS chunks per level. A1 is the widest level at 840 words, so the capacity has to
+// sit above that, and the add-word cap is the capacity itself: anything the page accepts has to
+// survive a reload.
+const WORD_CHUNK = 200;
+const CHUNKS = 10;
+const MAX_WORDS = WORD_CHUNK * CHUNKS;
+// Runs once, before the first render, so the merged B2 level already holds any part-two progress.
+migrateMergedLevels();
 // Every count the page shows is computed from what is actually here: no round numbers and
 // nothing aspirational. TRACK_WORDS are the words taught in the days; the extra section at
 // the end of each level is counted on its own.
 const TRACK_WORDS = LEVEL_ORDER.reduce((n, l) => n + LEVEL_INFO[l].words, 0);
+const lvlName = (l: (typeof LEVEL_ORDER)[number]) => LEVEL_INFO[l].name;
+// The intro says how many levels there are in words; it is counted, so a merge cannot leave it stale.
+const STAGE_COUNT: Record<number, string> = { 1: 'مرحلة واحدة', 2: 'مرحلتين', 3: 'تلات مراحل', 4: 'أربع مراحل', 5: 'خمس مراحل', 6: 'ست مراحل', 7: 'سبع مراحل' };
 const EXTRA_WORDS = LEVEL_ORDER.reduce((n, l) => n + EXTRAS[l].length, 0);
 const PAGE_WORDS = TRACK_WORDS + EXTRA_WORDS;
 const PAGE_DAYS = LEVEL_ORDER.reduce((n, l) => n + LEVEL_INFO[l].days, 0);
 const EMPTY: Data = { words: [], next: 1, days: {}, oxDay: 1, sel: 'd1', review: {}, doneDays: [], known: [], autoDays: [], level: null };
 
-// Swap a word he already knows for the alternate written for that exact slot, so the
-// sentence still reads as normal English and the new word is still an Oxford 3000 word.
-function applyKnown(p: OxPassage, known: Set<string>): { p: OxPassage; changed: boolean } {
-    const alts = ALTS[p.id];
-    if (!alts) return { p, changed: false };
-    let text = p.text;
-    let changed = false;
-    const targets = [...p.targets];
-    const ar: Record<string, string> = { ...p.ar };
-    for (const w of p.targets) {
-        if (!known.has(w.toLowerCase())) continue;
-        const a = alts[w];
-        if (!a) continue;
-        if (a.s) {
-            const parts = text.match(/[^.]+?\.\s*|[^.]+$/g) || [text];
-            const at = parts.findIndex(x => new RegExp('\\b' + w + '\\b', 'i').test(x));
-            if (at < 0) continue;
-            parts[at] = a.s + ' ';
-            text = parts.join('').replace(/\s+$/, '');
-        } else {
-            text = text.replace(new RegExp('\\b' + w + '\\b', 'gi'), m => (m[0] === m[0].toUpperCase() ? a.w[0].toUpperCase() + a.w.slice(1) : a.w));
-        }
-        const i = targets.indexOf(w);
-        if (i >= 0) targets[i] = a.w;
-        ar[a.w] = a.ar;
-        changed = true;
-    }
-    return { p: { ...p, text, targets, ar }, changed };
-}
-
 const STEPS = [
-    { id: 1, title: 'اسمع القطع', min: 10, text: 'اسمع قطع اليوم التلاتة من غير ما تبص على النص. اسمع كل واحدة مرتين.' },
+    { id: 1, title: 'اسمع القطع', min: 10, text: 'اسمع قطع اليوم كلها من غير ما تبص على النص. اسمع كل واحدة مرتين.' },
     { id: 2, title: 'قلّد النطق', min: 15, text: 'اسمع جملة وقولها بصوت عالي بنفس النغمة والسرعة. كرر لحد ما تبقى زيها.' },
-    { id: 3, title: 'اقرا واختار كلماتك', min: 10, text: 'اقرا القطع التلاتة. الكلمات اللي عليها خلفية هي كلمات اليوم، اضغط على أي واحدة تشوف معناها.' },
+    { id: 3, title: 'اقرا واختار كلماتك', min: 10, text: 'اقرا قطع اليوم كلها. الكلمات اللي عليها خلفية هي كلمات اليوم، اضغط على أي واحدة تشوف معناها.' },
     { id: 4, title: 'استخدم كل كلمة في كلامك', min: 20, text: 'قول جمل من عندك بكل كلمة بصوتك. كل مرة تستخدمها فعلاً اضغط زرار الكلمة في كلماتي.' },
     { id: 5, title: 'راجع', min: 5, text: 'بص على كلمات اليوم وقول كل واحدة في جملة تانية.' },
 ];
 
 const FOCUS = ['قواعد', 'سمع', 'قراءة', 'كتابة', 'كلام', 'مراجعة'];
 const DAY_NAMES = ['الأحد', 'الإثنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'];
-
-const PATH = [
-    { level: 'A2', from: 0, note: 'مكانك دلوقتي' },
-    { level: 'B1', from: 100, note: '' },
-    { level: 'B2', from: 250, note: '' },
-    { level: 'C1', from: 450, note: '' },
-];
 
 function cairoToday() {
     // Intl can be missing or restricted on some in-app browsers; never let the date kill the page.
@@ -96,14 +124,17 @@ function cairoToday() {
     }
 }
 
-type NavItem = { key: string; label: string; type: 'day' | 'review' | 'month'; from: number; to: number };
+type NavItem = { key: string; label: string; type: 'day' | 'review' | 'month' | 'grammar'; from: number; to: number; rule?: string };
 
 const MONTH_DAYS = 30;
 
-function buildNav(days: OxDay[]): NavItem[] {
+function buildNav(days: OxDay[], level: Level): NavItem[] {
     const items: NavItem[] = [];
     days.forEach(d => {
         items.push({ key: 'd' + d.n, label: d.label, type: 'day', from: d.n, to: d.n });
+        // A grammar rule sits between the days, at the point of the level where it is taught.
+        const g = ruleAt(level, d.n);
+        if (g) items.push({ key: 'g' + g.id, label: 'جرامر', type: 'grammar', from: d.n, to: d.n, rule: g.id });
         if (d.n % 5 === 0) items.push({ key: 'r' + d.n / 5, label: 'مراجعة', type: 'review', from: d.n - 4, to: d.n });
     });
     // A short review over the days after the last five-day block (A1 days 26-28, B1 days 21-23),
@@ -142,12 +173,124 @@ const STOP_ICON = (
     </svg>
 );
 
-function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary = true, prefetch = true, inlineAr = false }: { p: OxPassage; p0: OxPassage; tapped: string | null; onTap: (w: string | null) => void; onAdd: (en: string, ar: string) => void; onKnow?: (w: string) => void; changed?: boolean; glossary?: boolean; prefetch?: boolean; inlineAr?: boolean }) {
+// The three questions on a day's own passage. Same shape and same right/wrong feedback as the
+// questions on the review passages, then the percentage at the end. Nothing is recorded and
+// nothing gates the next day: it is here so the reading is checked right after it.
+function PassageQuiz({ qs }: { qs: ConsolQ[] }) {
+    const [round, setRound] = useState(0);
+    const [picked, setPicked] = useState<Record<number, number>>({});
+    // The options are shuffled once per question, so the right one is not always first. The
+    // shuffled position of the right answer is kept, so the marking and the count stay correct.
+    const order = useMemo(() => qs.map(q => {
+        const pairs = shuffle(q.opts.map((t, j) => ({ t, ok: j === q.a })));
+        return { opts: pairs.map(x => x.t), a: pairs.findIndex(x => x.ok) };
+    }), [qs, round]);
+    const answered = qs.filter((_, i) => picked[i] !== undefined).length;
+    const right = qs.filter((_, i) => picked[i] === order[i].a).length;
+    const done = answered === qs.length;
+    return <div className="rts-pqs">
+        <div className="rts-pqs-head">
+            <span className="rts-pqs-title">أسئلة على القطعة</span>
+            <span className="rts-pqs-count">{qs.length} أسئلة</span>
+        </div>
+        {qs.map((q, i) => {
+            const choice = picked[i];
+            return <div key={i} className="rts-exam-q">
+                <span className="rts-exam-step">سؤال {i + 1} من {qs.length}</span>
+                <p className="rts-exam-word" dir="ltr" style={{ fontSize: 15, fontWeight: 600 }}>{q.q}</p>
+                <div className="rts-exam-opts">
+                    {order[i].opts.map((opt, oi) => {
+                        const isRight = oi === order[i].a;
+                        const isPicked = choice === oi;
+                        const cls = choice === undefined ? 'rts-opt' : isRight ? 'rts-opt is-right' : isPicked ? 'rts-opt is-wrong' : 'rts-opt is-off';
+                        return <button key={opt} type="button" dir="ltr" className={cls} disabled={choice !== undefined}
+                            onClick={() => setPicked(prev => ({ ...prev, [i]: oi }))}>{opt}</button>;
+                    })}
+                </div>
+            </div>;
+        })}
+        {done && <p className="rts-exam-score">جبت <b>{right}</b> من {qs.length}، ودي <b>{Math.round((right / qs.length) * 100)}%</b></p>}
+        {done && <p className="rts-hint">{right === qs.length ? 'كله صح.' : 'اقرا القطعة تاني وشوف الكلمات اللي غلطت فيها.'}</p>}
+        {done && <div className="rts-rev-actions"><FileButton variant="secondary" compact onClick={() => { setPicked({}); setRound(r => r + 1); }}>الأسئلة تاني</FileButton></div>}
+    </div>;
+}
+
+// Shadowing: the recorded passage is played one sentence at a time, so he hears a sentence and
+// repeats it. The offsets are the pauses already inside the same recorded clip, so nothing here
+// uses the device voice. A speed control slows the clip down and a loop keeps one sentence going.
+function splitSents(text: string): string[] {
+    const out: string[] = [];
+    let cur = '';
+    for (let i = 0; i < text.length; i++) {
+        const ch = text[i];
+        cur += ch;
+        if ((ch === '.' || ch === '!' || ch === '?') && /\s/.test(text[i + 1] ?? ' ')) {
+            if (cur.trim()) out.push(cur.trim());
+            cur = '';
+        }
+    }
+    if (cur.trim()) out.push(cur.trim());
+    return out;
+}
+
+function ShadowPanel({ p }: { p: OxPassage }) {
+    const sents = useMemo(() => splitSents(p.text), [p.text]);
+    const spans = SENT[p.id];
+    const [at, setAt] = useState(0);
+    const [rate, setRate] = useState(1);
+    const [loop, setLoop] = useState(false);
+    const [playing, setPlaying] = useState(false);
+    const [msg, setMsg] = useState('');
+    const player = useRef<Player | null>(null);
+    const fits = !!spans && spans.length === sents.length;
+    const stopAll = () => { player.current?.stop(); player.current = null; setPlaying(false); };
+    useEffect(() => () => { player.current?.stop(); }, []);
+    // Changing the sentence, the speed or the loop starts from a clean state, so a sentence
+    // never carries on playing after he has moved to another one.
+    useEffect(() => { player.current?.stop(); player.current = null; setPlaying(false); setMsg(''); }, [at, rate, loop]);
+    if (!fits) return null;
+    const playNow = () => {
+        player.current?.stop();
+        const [a, b] = spans[at];
+        setMsg('');
+        player.current = playRange('p:' + p.id, a, b, rate, loop,
+            () => setPlaying(true),
+            () => setPlaying(false),
+            () => { setPlaying(false); setMsg('التسجيل مشتغلش. جرب تاني.'); });
+    };
+    return <div className="rts-shadow">
+        <div className="rts-shadow-head">
+            <span className="rts-shadow-title">شدووينج</span>
+            <span className="rts-shadow-count">جملة {at + 1} من {sents.length}</span>
+        </div>
+        <p className="rts-hint">اسمع الجملة، وبعدين قولها بصوت عالي، وبعد كده اللي بعدها.</p>
+        <p className="rts-shadow-sent" dir="ltr" lang="en">{sents[at]}</p>
+        <div className="rts-shadow-actions">
+            {playing
+                ? <FileButton variant="secondary" compact onClick={stopAll}>وقف</FileButton>
+                : <FileButton variant="primary" compact onClick={playNow}>{loop ? 'اسمع وكرر' : 'اسمع الجملة'}</FileButton>}
+            <FileButton variant="secondary" compact onClick={() => setAt(i => Math.max(0, i - 1))}>اللي قبلها</FileButton>
+            <FileButton variant="secondary" compact onClick={() => setAt(i => Math.min(sents.length - 1, i + 1))}>اللي بعدها</FileButton>
+        </div>
+        <div className="rts-shadow-row">
+            <span className="rts-shadow-label">السرعة</span>
+            {[1, 0.75, 0.5].map(r => <button key={r} type="button" className={rate === r ? 'rts-chip is-on' : 'rts-chip'} onClick={() => setRate(r)}>{r}×</button>)}
+        </div>
+        <div className="rts-shadow-row">
+            <span className="rts-shadow-label">كرر الجملة</span>
+            <button type="button" className={loop ? 'rts-chip is-on' : 'rts-chip'} onClick={() => setLoop(l => !l)}>{loop ? 'شغال' : 'مقفول'}</button>
+        </div>
+        {msg && <p className="rts-note" role="status">{msg}</p>}
+    </div>;
+}
+
+function OxCard({ p, tapped, onTap, onAdd, onKnow, glossary = true, prefetch = true, inlineAr = false, qs }: { p: OxPassage; tapped: string | null; onTap: (w: string | null) => void; onAdd: (en: string, ar: string) => void; onKnow?: (w: string, ar: string, s: string) => void; glossary?: boolean; prefetch?: boolean; inlineAr?: boolean; qs?: ConsolQ[] }) {
     const [speakMsg, setSpeakMsg] = useState('');
     const [playing, setPlaying] = useState(false);
     const [loading, setLoading] = useState(false);
     const [hidden, setHidden] = useState(false);
     const [wordMsg, setWordMsg] = useState('');
+    const [shadow, setShadow] = useState(false);
     const [wordState, setWordState] = useState<'idle' | 'loading' | 'playing'>('idle');
     const passage = useRef<{ stop: () => void } | null>(null);
     const word = useRef<{ stop: () => void } | null>(null);
@@ -156,11 +299,13 @@ function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary
     // the next line on its own when the word is a highlighted button.
     const pieces: { w?: string; tail?: string; text?: string }[] = [];
     {
-        const tokens = p.text.split(/([A-Za-z']+)/);
+        // A hyphen or an apostrophe inside a word keeps it whole, so "t-shirt", "wi-fi" and
+        // "o'clock" are one tappable word and not two.
+        const tokens = p.text.split(/([A-Za-z][A-Za-z'\u2019-]*)/);
         for (let i = 0; i < tokens.length; i++) {
             const t = tokens[i];
             if (!t) continue;
-            if (/^[A-Za-z']+$/.test(t)) {
+            if (/^[A-Za-z][A-Za-z'\u2019-]*$/.test(t)) {
                 let tail = '';
                 const next = tokens[i + 1];
                 if (next) {
@@ -171,29 +316,81 @@ function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary
             } else pieces.push({ text: t });
         }
     }
-    // After "عارفها" the panel follows the word that is now in the passage, not the old one.
-    const [swap, setSwap] = useState<{ from: string; to: string } | null>(null);
-    const [flash, setFlash] = useState<string | null>(null);
-    const flashTimer = useRef<number | null>(null);
-    useEffect(() => { setSwap(null); }, [tapped]);
+    // An entry written as more than one word ("ice cream", "because of", "per cent") is merged
+    // back into one tappable piece, so a tap on it opens that entry's meaning instead of only the
+    // first word's. Longer entries win when they overlap.
+    {
+        const norm = (s: string) => s.toLowerCase().replace(/\u2019/g, "'");
+        const phrases = p.targets.map(norm).filter(t => t.includes(' ')).sort((a, b) => b.split(' ').length - a.split(' ').length);
+        for (const ph of phrases) {
+            const parts = ph.split(' ');
+            const widx: number[] = [];
+            pieces.forEach((pc, i) => { if (pc.w) widx.push(i); });
+            for (let s = 0; s + parts.length <= widx.length; s++) {
+                let ok = true;
+                for (let k = 0; k < parts.length; k++) {
+                    const pc = pieces[widx[s + k]];
+                    if (!pc.w || norm(pc.w) !== parts[k]) { ok = false; break; }
+                }
+                if (!ok) continue;
+                const first = widx[s];
+                const last = widx[s + parts.length - 1];
+                const label = parts.map((_, k) => pieces[widx[s + k]].w).join(' ');
+                pieces[first] = { w: label, tail: pieces[last].tail };
+                for (let k = 1; k < parts.length; k++) pieces[widx[s + k]] = { text: '' };
+                break;
+            }
+        }
+    }
+    // "عارفها" files the sentence written for the word into his own words; the word itself stays
+    // in the passage unchanged and stays in the quizzes, so the recorded passage audio still fits.
+    const [savedWord, setSavedWord] = useState<string | null>(null);
     // A note from the last word's audio ("التسجيل مشتغلش...") must not follow him to the next word.
     useEffect(() => {
         setWordMsg('');
         setWordState('idle');
+        setSavedWord(null);
         if (word.current) { word.current.stop(); word.current = null; }
     }, [tapped]);
-    useEffect(() => () => { if (flashTimer.current) window.clearTimeout(flashTimer.current); }, []);
-    const shown = swap ? swap.to : tapped;
+    const shown = tapped;
     const shownAr = shown ? meaningOf(p, shown) : '';
     const passageAudio = PASSAGE_AUDIO[p.id];
     const wordAudio = shown ? (WORD_AUDIO[shown] ?? WORD_AUDIO[shown.toLowerCase()]) : undefined;
-    const alt = tapped && p0 && ALTS[p0.id] ? ALTS[p0.id][tapped] : undefined;
-    const canKnow = !!(tapped && !swap && alt);
+    const alt = tapped ? ALTS[p.id]?.[tapped] : undefined;
+    const canKnow = !!(tapped && alt);
     // Plain words (not one of the day's 30) can be saved to كلماتي; a stored meaning is used
     // when the page has one, otherwise the same live Google Translate lookup the pasted-text
     // section uses. Nothing is added without a meaning.
     const [gloss, setGloss] = useState<{ state: 'idle' | 'loading' | 'ok' | 'error'; text: string }>({ state: 'idle', text: '' });
     useEffect(() => { setGloss({ state: 'idle', text: '' }); }, [tapped]);
+    // The meaning panel is pinned to the bottom of the screen while it is open, so room is kept
+    // under the page for it: everything stays reachable and nothing hides behind it.
+    const dock = useRef<HTMLDivElement | null>(null);
+    useEffect(() => {
+        if (!tapped) return;
+        const el = dock.current;
+        // The page scrolls inside #root on the published site and inside the window in the File
+        // preview, so the room for the panel goes on whichever element actually scrolls.
+        let host: HTMLElement = document.body;
+        for (let n: HTMLElement | null = el?.parentElement ?? null; n; n = n.parentElement) {
+            const cs = getComputedStyle(n);
+            if ((cs.overflowY === 'auto' || cs.overflowY === 'scroll') && n.scrollHeight > n.clientHeight + 1) { host = n; break; }
+        }
+        const prev = host.style.paddingBottom;
+        const fit = () => {
+            const h = el ? el.getBoundingClientRect().height : 0;
+            host.style.paddingBottom = h ? Math.round(h) + 16 + 'px' : prev;
+        };
+        document.body.classList.add('rts-dock-open');
+        fit();
+        const ro = typeof ResizeObserver !== 'undefined' && el ? new ResizeObserver(fit) : null;
+        if (ro && el) ro.observe(el);
+        return () => {
+            if (ro) ro.disconnect();
+            document.body.classList.remove('rts-dock-open');
+            host.style.paddingBottom = prev;
+        };
+    }, [tapped]);
     const isTarget = !!(shown && targets.has(shown));
     const fetchGloss = async () => {
         if (!tapped) return;
@@ -216,11 +413,8 @@ function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary
     };
     const doKnow = () => {
         if (!tapped || !alt) return;
-        onKnow?.(tapped);
-        setSwap({ from: tapped, to: alt.w });
-        setFlash(alt.w.toLowerCase());
-        if (flashTimer.current) window.clearTimeout(flashTimer.current);
-        flashTimer.current = window.setTimeout(() => setFlash(null), 2400);
+        onKnow?.(tapped, alt.ar || meaningOf(p, tapped), alt.s ?? '');
+        setSavedWord(tapped);
     };
 
     // Load the recording before it is needed, so the press plays straight away.
@@ -237,9 +431,9 @@ function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary
     const speak = () => {
         if (playing || loading) { stopAll(); setSpeakMsg(''); return; }
         setSpeakMsg('');
-        if (!passageAudio || changed) {
+        if (!passageAudio) {
             const r = phoneSpeak(p.text, 0.8);
-            setSpeakMsg(r.ok ? (changed ? 'القطعة دي فيها كلمة اتغيّرت، فبسمعك بصوت التليفون.' : '') : r.msg);
+            setSpeakMsg(r.ok ? '' : r.msg);
             return;
         }
         setLoading(true);
@@ -276,6 +470,7 @@ function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary
         <div className="rts-ox-head">
             <span className="rts-ox-title">{p.title}</span>
             <span className="rts-ox-side">
+                {SENT[p.id] && <button type="button" className={shadow ? 'rts-hide is-on' : 'rts-hide'} onClick={() => { setShadow(v => !v); onTap(null); }}>{shadow ? 'اقفل الشدووينج' : 'شدووينج'}</button>}
                 <button type="button" className="rts-hide" onClick={() => { setHidden(h => !h); onTap(null); }}>{hidden ? 'اظهر القطعة' : 'اخفي القطعة'}</button>
             </span>
         </div>
@@ -291,21 +486,24 @@ function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary
                 ? <button
                     key={i}
                     type="button"
-                    className={[targets.has(piece.w.toLowerCase()) ? 'rts-ox-word' : 'rts-ox-plain', tapped === piece.w.toLowerCase() ? 'is-on' : '', flash && piece.w.toLowerCase() === flash ? 'is-flash' : ''].join(' ').trim()}
+                    className={[targets.has(piece.w.toLowerCase()) ? 'rts-ox-word' : 'rts-ox-plain', tapped === piece.w.toLowerCase() ? 'is-on' : ''].join(' ').trim()}
                     onClick={() => onTap(tapped === piece.w.toLowerCase() ? null : piece.w.toLowerCase())}
                 >{piece.w}{piece.tail}</button>
                 : <span key={i}>{piece.text}</span>)}
             {inlineAr && p.targets.length > 0 && <span className="rts-inline-glosses" aria-hidden="true">{p.targets.map(t => <span key={t} className="rts-inline-gloss"><bdi dir="ltr">{t}</bdi> {meaningOf(p, t)}</span>)}</span>}
         </p>
-        {tapped && <div className="rts-meaning" role="status">
+        {shadow && <ShadowPanel p={p} />}
+        {tapped && <div className="rts-dock" ref={dock}>
+            <div className="rts-meaning rts-meaning-docked" role="status" aria-live="polite">
             <div className="rts-meaning-top">
                 <bdi className="rts-en" dir="ltr">{shown}</bdi>
                 <button type="button" className="rts-say" onClick={() => speakWord(shown as string)} aria-label={`اسمع نطق ${shown}`}>{wordState === 'loading' ? 'بيجيب الصوت...' : wordState === 'playing' ? 'بيشتغل... دوس توقف' : 'اسمع النطق'}</button>
+                <button type="button" className="rts-dock-close" onClick={() => onTap(null)}>خلاص</button>
             </div>
             {wordState === 'loading' && <span className="rts-loading-note">لحظة، بجهّز الصوت...</span>}
             {wordMsg && <span className="rts-note">{wordMsg}</span>}
             {shownAr && <span className="rts-meaning-ar">{shownAr}</span>}
-            {swap && <span className="rts-swap-note">بدلنا <bdi dir="ltr">{swap.from}</bdi> بـ <bdi dir="ltr">{swap.to}</bdi>، والكلمة الجديدة اتعلّمت في القطعة.</span>}
+            {savedWord && <span className="rts-swap-note">الجملة اتحفظت في الكلمات الفرعية. الكلمة زي ما هي في القطعة وفي الأسئلة.</span>}
             {isTarget
                 ? (onKnow && canKnow && <div className="rts-meaning-actions">
                     <FileButton variant="secondary" compact onClick={doKnow}>عارفها</FileButton>
@@ -321,10 +519,12 @@ function OxCard({ p, p0, tapped, onTap, onAdd, onKnow, changed = false, glossary
                     {gloss.state === 'ok' && <span className="rts-note">المعنى ده من ترجمة جوجل، مش من قاموس القطع.</span>}
                     {gloss.state === 'error' && <span className="rts-note">الترجمة مجابتش معنى. جرب تاني، والكلمة مش هتتضاف من غير معنى.</span>}
                 </>}
+            </div>
         </div>}
         {glossary && <ul className="rts-ox-list">
             {p.targets.map(t => <li key={t}><bdi className="rts-en" dir="ltr">{t}</bdi><span className="rts-ox-ar">{meaningOf(p, t)}</span></li>)}
         </ul>}
+        {qs && qs.length > 0 && <PassageQuiz qs={qs} />}
         </>}
     </div>;
 }
@@ -347,8 +547,18 @@ function ReviewTest({ consol, qs, words, span, onAdd, onAddOne }: {
     const used = new Set(consol.flatMap(p => p.targets.map(t => t.toLowerCase())));
     const rest = words.filter(w => !used.has(w.en.toLowerCase()));
     const qList = consol.flatMap(p => (qs[p.id] ?? []).map((q, i) => ({ ...q, key: p.id + ':' + i })));
+    // Options are shuffled once per question, so the right one is not always first. The shuffled
+    // position of the right answer is kept, so the marking and the count stay correct.
+    const optOrder = useMemo(() => {
+        const map: Record<string, { opts: string[]; a: number }> = {};
+        consol.forEach(p => (qs[p.id] ?? []).forEach((q, i) => {
+            const pairs = shuffle(q.opts.map((t, j) => ({ t, ok: j === q.a })));
+            map[p.id + ':' + i] = { opts: pairs.map(x => x.t), a: pairs.findIndex(x => x.ok) };
+        }));
+        return map;
+    }, [consol, qs, round]);
     const answered = qList.filter(q => picked[q.key] !== undefined);
-    const right = qList.filter(q => picked[q.key] === q.a);
+    const right = qList.filter(q => picked[q.key] === (optOrder[q.key]?.a ?? q.a));
     const retake = () => { setPicked({}); setRound(r => r + 1); };
     return <>
         {consol.length > 0 && <>
@@ -363,11 +573,11 @@ function ReviewTest({ consol, qs, words, span, onAdd, onAddOne }: {
                 </ul>
             </div>}
             <p className="rts-sub">قطع كبيرة من كلمات الأيام دي</p>
-            <p className="rts-hint">قطعة طويلة فيها أغلب الكلمات اللي خدتها في الأيام دي. اقراها الأول وبعدين جاوب على أسئلتها. دوس على أي كلمة عليها خلفية تشوف معناها.</p>
+            <p className="rts-hint">قطعة طويلة فيها أغلب الكلمات اللي خدتها في الأيام دي. اقراها الأول وبعدين جاوب على أسئلتها. دوس على أي كلمة عليها خلفية تشوف معناها، والمعنى بيفضل على الشاشة لحد ما تدوس خلاص.</p>
             {consol.map(p => {
                 const pq = qs[p.id] ?? [];
                 return <div key={p.id}>
-                    <OxCard p={p} p0={p} glossary={false} prefetch={false}
+                    <OxCard p={p} glossary={false} prefetch={false}
                         tapped={tap && tap.pid === p.id ? tap.word : null}
                         onTap={w => setTap(w ? { pid: p.id, word: w } : null)}
                         onAdd={onAddOne} />
@@ -378,8 +588,8 @@ function ReviewTest({ consol, qs, words, span, onAdd, onAddOne }: {
                             <span className="rts-exam-step">سؤال {i + 1} من {pq.length}</span>
                             <p className="rts-exam-word" dir="ltr" style={{ fontSize: 15, fontWeight: 600 }}>{q.q}</p>
                             <div className="rts-exam-opts">
-                                {q.opts.map((opt, oi) => {
-                                    const isRight = oi === q.a;
+                                {(optOrder[key]?.opts ?? q.opts).map((opt, oi) => {
+                                    const isRight = oi === (optOrder[key]?.a ?? q.a);
                                     const isPicked = choice === oi;
                                     const cls = choice === undefined ? 'rts-opt' : isRight ? 'rts-opt is-right' : isPicked ? 'rts-opt is-wrong' : 'rts-opt is-off';
                                     return <button key={opt} type="button" dir="ltr" className={cls} disabled={choice !== undefined}
@@ -505,7 +715,7 @@ function ExamBlock({ words, span, onAdd }: { words: QuizWord[]; span: number; on
         </div>
         {finished
             ? <>
-                <p className="rts-exam-score">جبت <b>{quiz.length - wrong.length}</b> من {quiz.length}</p>
+                <p className="rts-exam-score">جبت <b>{quiz.length - wrong.length}</b> من {quiz.length}، ودي <b>{Math.round(((quiz.length - wrong.length) / quiz.length) * 100)}%</b></p>
                 {wrong.length > 0
                     ? <>
                         <p className="rts-hint">الكلمات اللي غلطت فيها:</p>
@@ -612,7 +822,7 @@ function CarryBlock({ parts, carry, onChoice, onTest, onLater }: { parts: Part[]
             </div>
             {finished
                 ? <>
-                    <p className="rts-exam-score">جبت <b>{score}</b> من {quiz.length}</p>
+                    <p className="rts-exam-score">جبت <b>{score}</b> من {quiz.length}، ودي <b>{Math.round((score / quiz.length) * 100)}%</b></p>
                     <p className="rts-hint">{passed
                         ? 'عدّيت الاختبار، فالكلمات دي اتحسبت في العدّاد على إنها متعلمة.'
                         : `محتاج ${need} من ${quiz.length} عشان تتحسب. لسه متحسبتش، وجرب تاني براحتك.`}</p>
@@ -648,7 +858,7 @@ function CarryBlock({ parts, carry, onChoice, onTest, onLater }: { parts: Part[]
         <p className="rts-carry-head">{names}: <span className={carry.how === 'choice' ? 'rts-tag is-choice' : 'rts-tag is-test'}>{carry.how === 'choice' ? 'محسوبة بالاختيار' : 'محسوبة بالاختبار'}</span></p>
         <p className="rts-hint">{carry.how === 'choice'
             ? `${total} كلمة ضفتها من غير ما تذاكرها، فالعدّاد بيعرضها على إنها محسوبة بالاختيار ومش مذاكرة.`
-            : `عدّيت اختبار ${carry.total} سؤال بنتيجة ${carry.score} من ${carry.total}، فـ${total} كلمة اتحسبت.`}</p>
+            : `عدّيت اختبار ${carry.total} سؤال بنتيجة ${carry.score} من ${carry.total} (${Math.round((carry.score / carry.total) * 100)}%)، فـ${total} كلمة اتحسبت.`}</p>
         {carry.how === 'choice' && <div className="rts-carry-actions"><FileButton variant="secondary" onClick={start}>اختبر نفسك فيها بدل كده</FileButton></div>}
     </div>;
 
@@ -684,7 +894,7 @@ function TestGate({ title, words, count, onPass }: { title: string; words: QuizW
         </div>
         {finished
             ? <>
-                <p className="rts-exam-score">جبت <b>{score}</b> من {quiz.length}</p>
+                <p className="rts-exam-score">جبت <b>{score}</b> من {quiz.length}، ودي <b>{Math.round((score / quiz.length) * 100)}%</b></p>
                 <p className="rts-hint">{passed ? 'عدّيت الاختبار.' : `محتاج ${need} من ${quiz.length}. لسه في مكانك، وجرب تاني بأسئلة جديدة.`}</p>
                 <div className="rts-rev-actions">
                     {passed
@@ -710,6 +920,30 @@ function TestGate({ title, words, count, onPass }: { title: string; words: QuizW
     </div>;
 }
 
+// Sign-in and sync for the whole page. Signed out, progress lives in the browser only and the
+// page works exactly as before; signed in, the same progress is also kept in the account.
+type Cloud = {
+    ready: boolean;
+    busy: boolean;
+    uid: string | null;
+    email: string | null;
+    error: string;
+    checking: boolean;
+    skipped: boolean;
+    signIn: () => void;
+    skip: () => void;
+    emailAuth: (email: string, password: string, create: boolean) => Promise<string>;
+    phoneSend: (number: string) => Promise<string>;
+    phoneVerify: (code: string) => Promise<string>;
+    signOut: () => void;
+};
+
+// The page runs in two places: the published site, and the File preview, which serves every
+// build from a fresh *.instinctusercontent.com address. Google sign-in only accepts an address
+// registered in the project, so the preview keeps the local-only flow and says where the account
+// features live, instead of opening a window that cannot finish.
+const CAN_SIGN_IN = typeof location === 'undefined' ? false : !/(^|\.)instinctusercontent\.com$/i.test(location.hostname);
+
 type Store = {
     data: Data;
     setData: (next: Data | ((d: Data) => Data)) => void;
@@ -717,27 +951,31 @@ type Store = {
     saved: { ready: boolean };
     all: Record<Level, Data>;
     setCarry: (l: Level, carry: Carry | undefined, later?: boolean) => void;
+    cloud: Cloud;
 };
 
 // The host saves one small value per key (about 16KB each), so each level track keeps its
 // own keys: switching level never writes over another level's progress.
 type Core = { next: number; oxDay: number; sel: string; days: Record<string, number[]>; doneDays: number[]; autoDays: number[]; mid?: boolean; startedAt?: string; finishedAt?: string; carry?: Carry; carryLater?: boolean; tests?: Tests };
 const EMPTY_CORE: Core = { next: 1, oxDay: 1, sel: 'd1', days: {}, doneDays: [], autoDays: [] };
-const WORD_CHUNK = 200;
-const CHUNKS = 4;
 
 function useLevelStore(lv: Level) {
     const pre = 'rts.v2.' + lv + '.';
     const [core, setCore, sCore] = useLocalState<Core>(pre + 'core', EMPTY_CORE);
-    const [c0, setC0, k0] = useLocalState<Word[]>(pre + 'words.0', []);
-    const [c1, setC1, k1] = useLocalState<Word[]>(pre + 'words.1', []);
-    const [c2, setC2, k2] = useLocalState<Word[]>(pre + 'words.2', []);
-    const [c3, setC3, k3] = useLocalState<Word[]>(pre + 'words.3', []);
+    // A fixed number of chunk keys is part of the saved format: always CHUNKS hooks, in order, so
+    // word 201 lands in the same key on every load. Keys 0-3 are the ones earlier versions wrote,
+    // so progress saved before this change reads back exactly as it was; the rest start empty.
+    const chunks: Word[][] = [];
+    const setters: any[] = [];
+    let chunksReady = true;
+    for (let i = 0; i < CHUNKS; i++) {
+        const [value, setValue, meta] = useLocalState<Word[]>(pre + 'words.' + i, []) as any;
+        chunks.push(value as Word[]);
+        setters.push(setValue);
+        chunksReady = chunksReady && !!(meta && meta.ready);
+    }
     const [known, setKnown, kK] = useLocalState<string[]>(pre + 'known', []);
     const [review, setReview, kR] = useLocalState<Record<string, ReviewState>>(pre + 'review', {});
-
-    const chunks = [c0, c1, c2, c3];
-    const setters = [setC0, setC1, setC2, setC3];
     const data: Data = {
         next: core?.next ?? 1,
         oxDay: core?.oxDay ?? 1,
@@ -766,7 +1004,7 @@ function useLevelStore(lv: Level) {
         setReview(d.review ?? {});
         setCore({ next: d.next, oxDay: d.oxDay, sel: d.sel, days: d.days ?? {}, doneDays: d.doneDays ?? [], autoDays: d.autoDays ?? [], mid: d.mid, startedAt: d.startedAt, finishedAt: d.finishedAt, carry: d.carry, carryLater: d.carryLater, tests: d.tests });
     };
-    const ready = !!(sCore.ready && k0.ready && k1.ready && k2.ready && k3.ready && kK.ready && kR.ready);
+    const ready = !!(sCore.ready && chunksReady && kK.ready && kR.ready);
     return { data, setData, ready };
 }
 
@@ -776,7 +1014,8 @@ function HostStore({ render }: { render: (store: Store) => React.ReactElement })
     const a2 = useLevelStore('A2');
     const b1 = useLevelStore('B1');
     const b2 = useLevelStore('B2');
-    const byLevel = { A1: a1, A2: a2, B1: b1, B2: b2 };
+    const c1 = useLevelStore('C1');
+    const byLevel = { A1: a1, A2: a2, B1: b1, B2: b2, C1: c1 };
     // The chosen level is held in React state so the screen changes on the tap itself; the
     // saved value only decides what the page opens on next time.
     const [level, setLevelState] = useState<Level | null>(null);
@@ -785,7 +1024,7 @@ function HostStore({ render }: { render: (store: Store) => React.ReactElement })
         if (pulled.current || !sUi.ready) return;
         pulled.current = true;
         const l = ui && ui.level;
-        if (l === 'A1' || l === 'A2' || l === 'B1' || l === 'B2') setLevelState(l);
+        if (l && LEVEL_ORDER.indexOf(l as Level) >= 0) setLevelState(l as Level);
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [sUi.ready]);
     const active = level ? byLevel[level] : b1;
@@ -799,19 +1038,261 @@ function HostStore({ render }: { render: (store: Store) => React.ReactElement })
     };
     const data: Data = { ...active.data, level };
     const saved = { ready: !!(sUi.ready && active.ready) };
-    const all = { A1: a1.data, A2: a2.data, B1: b1.data, B2: b2.data };
+    const all = { A1: a1.data, A2: a2.data, B1: b1.data, B2: b2.data, C1: c1.data };
     const setCarry = (l: Level, carry: Carry | undefined, later?: boolean) => {
         byLevel[l].setData(d => ({ ...d, carry, carryLater: later }));
     };
-    return render({ data, setData, setLevel, saved, all, setCarry });
+
+    // ---- account: Google sign-in, and the account copy of the progress ----
+    const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1'];
+    const [whoPref, setWhoPref, sWho] = useLocalState<{ uid?: string; email?: string }>('rts.v2.signin.who', {});
+    const [skipPref, setSkipPref] = useLocalState<{ v?: boolean }>('rts.v2.signin.skip', {});
+    const [acct, setAcct] = useState<{ busy: boolean; uid: string | null; email: string | null; error: string }>({ busy: false, uid: null, email: null, error: '' });
+    const fbRef = useRef<Fb | null>(null);
+    const uidRef = useRef<string | null>(null);
+    const syncOn = useRef(false);
+    const mergedFor = useRef('');
+    const booted = useRef(false);
+    const timers = useRef<Record<string, any>>({});
+    const written = useRef<Record<string, string>>({});
+    const levelsRef = useRef(byLevel);
+    levelsRef.current = byLevel;
+    const uiRef = useRef(ui);
+    uiRef.current = ui;
+
+    const writeLevel = (lv: Level) => {
+        const fb = fbRef.current;
+        const uid = uidRef.current;
+        if (!fb || !uid) return;
+        const payload = cloudPayload(levelsRef.current[lv].data);
+        const sig = JSON.stringify(payload);
+        if (sig === written.current[lv]) return;
+        written.current[lv] = sig;
+        fb.setDoc(fb.doc(fb.db, 'users', uid, 'levels', lv), payload).catch((e: any) => {
+            written.current[lv] = '';
+            console.warn('rts-sync-failed', lv, e && (e.code || e.message));
+        });
+    };
+    const queueWrite = (lv: Level) => {
+        if (!syncOn.current) return;
+        clearTimeout(timers.current[lv]);
+        timers.current[lv] = setTimeout(() => writeLevel(lv), 1500);
+    };
+
+    const startSync = async (fb: Fb, user: any) => {
+        const uid = user.uid;
+        uidRef.current = uid;
+        if (mergedFor.current !== uid) {
+            mergedFor.current = uid;
+            for (const lv of LEVELS) {
+                try {
+                    const snap = await fb.getDoc(fb.doc(fb.db, 'users', uid, 'levels', lv));
+                    if (snap.exists()) byLevel[lv].setData((d: Data) => mergeData(d, snap.data()));
+                } catch (e: any) {
+                    console.warn('rts-pull-failed', lv, e && (e.code || e.message));
+                }
+            }
+        }
+        syncOn.current = true;
+        setWhoPref({ uid, email: user.email || '' });
+        setAcct({ busy: false, uid, email: user.email || '', error: '' });
+        LEVELS.forEach(lv => { written.current[lv] = ''; queueWrite(lv); });
+    };
+
+    // Loads the SDK once and keeps one auth listener for the life of the page, so both the
+    // Google button and the email form land in the same place: startSync.
+    const prepare = async (): Promise<Fb | null> => {
+        let fb: Fb;
+        try {
+            fb = await loadFirebase();
+        } catch {
+            setAcct(c => ({ ...c, busy: false, error: 'مش قادر أوصل لخدمة تسجيل الدخول دلوقتي. جرب تاني.' }));
+            return null;
+        }
+        fbRef.current = fb;
+        if (!fb.__wired) {
+            fb.__wired = true;
+            fb.onAuthStateChanged(fb.auth, (user: any) => {
+                if (user) startSync(fb, user);
+                else {
+                    syncOn.current = false;
+                    uidRef.current = null;
+                    mergedFor.current = '';
+                    setAcct({ busy: false, uid: null, email: null, error: '' });
+                }
+            });
+        }
+        return fb;
+    };
+
+    // Email and password, either an existing account or a new one. The messages are written for
+    // the two mistakes that actually happen: a wrong password, and an address already in use.
+    const emailAuth = async (email: string, password: string, create: boolean): Promise<string> => {
+        setAcct(c => ({ ...c, busy: true, error: '' }));
+        const fb = await prepare();
+        if (!fb) return 'offline';
+        try {
+            if (create) await fb.createUserWithEmailAndPassword(fb.auth, email.trim(), password);
+            else await fb.signInWithEmailAndPassword(fb.auth, email.trim(), password);
+            return '';
+        } catch (e: any) {
+            const code = (e && (e.code || '')) || '';
+            const msg = code === 'auth/email-already-in-use'
+                ? 'الإيميل ده معمول عليه حساب قبل كده. اعمل دخول بدل ما تعمل حساب جديد.'
+                : code === 'auth/weak-password'
+                    ? 'الباسورد لازم 6 حروف أو أرقام على الأقل.'
+                    : code === 'auth/invalid-email'
+                        ? 'الإيميل مش مكتوب صح.'
+                        : code === 'auth/too-many-requests'
+                            ? 'محاولات كتير على نفس الحساب. استنى شوية وجرب تاني.'
+                            : code === 'auth/operation-not-allowed'
+                                ? 'الدخول بالإيميل مش مفعّل دلوقتي. جرب بجوجل.'
+                                : code === 'auth/network-request-failed'
+                                    ? 'النت واقع. جرب تاني.'
+                                    : 'الإيميل أو الباسورد غلط. جرب تاني.';
+            setAcct(c => ({ ...c, busy: false, error: msg }));
+            return msg;
+        }
+    };
+
+    const boot = async (interactive: boolean) => {
+        setAcct(c => ({ ...c, busy: true, error: '' }));
+        const fb = await prepare();
+        if (!fb || !interactive) return;
+        try {
+            const provider = new fb.GoogleAuthProvider();
+            provider.setCustomParameters({ prompt: 'select_account' });
+            await fb.signInWithPopup(fb.auth, provider);
+        } catch (e: any) {
+            const code = (e && (e.code || '')) || '';
+            const msg = code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request'
+                ? 'قفلت نافذة جوجل قبل ما تخلص. جرب تاني، أو كمّل بـ بعدين.'
+                : code === 'auth/popup-blocked'
+                    ? 'المتصفح منع نافذة جوجل. افتح الصفحة في تاب لوحدها وجرب تاني، أو كمّل بـ بعدين.'
+                    : code === 'auth/unauthorized-domain'
+                        ? 'الدومين اللي فاتح منه الصفحة مش متسجل في إعدادات جوجل. جرب من لينك الصفحة الأساسي، أو كمّل بـ بعدين.'
+                        : 'تسجيل الدخول مقفش. جرب تاني، أو كمّل بـ بعدين.';
+            setAcct(c => ({ ...c, busy: false, error: msg }));
+        }
+    };
+
+    useEffect(() => {
+        if (booted.current || !sWho.ready || !whoPref || !whoPref.uid) return;
+        booted.current = true;
+        boot(false);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [sWho.ready]);
+
+    useEffect(() => {
+        LEVELS.forEach(lv => queueWrite(lv));
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [a1.data, a2.data, b1.data, b2.data]);
+
+    useEffect(() => {
+        if (!syncOn.current) return;
+        const t = setTimeout(() => {
+            const fb = fbRef.current;
+            const uid = uidRef.current;
+            if (!fb || !uid) return;
+            fb.setDoc(fb.doc(fb.db, 'users', uid), { level: (uiRef.current && uiRef.current.level) || null, updatedAt: Date.now() }).catch(() => {});
+        }, 1500);
+        return () => clearTimeout(t);
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, [ui]);
+
+    // Phone sign-in: an SMS code with an invisible reCAPTCHA behind it. The verifier is built on
+    // the first send and kept, because Firebase wants the same one for the retry of a code.
+    const phoneConfirm = useRef<any>(null);
+    const phoneVerifier = useRef<any>(null);
+    const phoneError = (code: string) => code === 'auth/billing-not-enabled'
+        ? 'الدخول بالرقم محتاج المشروع يكون على خطة Blaze بحساب فاتورة. الرسالة مش هتتبعت قبل كده.'
+        : code === 'auth/invalid-phone-number'
+            ? 'الرقم مش مكتوب صح. اكتبه بالكود الدولي، مثل +201234567890.'
+            : code === 'auth/invalid-verification-code'
+                ? 'الكود غلط. جرب تاني.'
+                : code === 'auth/code-expired'
+                    ? 'الكود خلص وقته. اطلب كود جديد.'
+                    : code === 'auth/too-many-requests'
+                        ? 'محاولات كتير. استنى شوية وجرب تاني.'
+                        : code === 'auth/quota-exceeded'
+                            ? 'حد الرسايل خلص دلوقتي. جرب تاني بعد شوية.'
+                            : code === 'auth/operation-not-allowed'
+                                ? 'الدخول بالرقم مش مفعّل دلوقتي.'
+                                : code === 'auth/captcha-check-failed'
+                                    ? 'التحقق الأمني مقفش. جرب تاني.'
+                                    : code === 'auth/network-request-failed'
+                                        ? 'النت واقع. جرب تاني.'
+                                        : 'مقدرتش أكمل بالرقم دلوقتي. جرب تاني.';
+    const phoneSend = async (number: string): Promise<string> => {
+        setAcct(c => ({ ...c, busy: true, error: '' }));
+        const fb = await prepare();
+        if (!fb) return 'offline';
+        try {
+            if (!phoneVerifier.current) {
+                phoneVerifier.current = new fb.RecaptchaVerifier(fb.auth, 'rts-recaptcha', { size: 'invisible' });
+            }
+            phoneConfirm.current = await fb.signInWithPhoneNumber(fb.auth, number, phoneVerifier.current);
+            return '';
+        } catch (e: any) {
+            const code = (e && (e.code || '')) || '';
+            const msg = phoneError(code);
+            phoneVerifier.current = null;
+            setAcct(c => ({ ...c, busy: false, error: msg }));
+            return msg;
+        }
+    };
+    const phoneVerify = async (code: string): Promise<string> => {
+        setAcct(c => ({ ...c, busy: true, error: '' }));
+        if (!phoneConfirm.current) {
+            const msg = 'اطلب كود جديد الأول.';
+            setAcct(c => ({ ...c, busy: false, error: msg }));
+            return msg;
+        }
+        try {
+            await phoneConfirm.current.confirm(code.trim());
+            return '';
+        } catch (e: any) {
+            const ec = (e && (e.code || '')) || '';
+            const msg = phoneError(ec);
+            setAcct(c => ({ ...c, busy: false, error: msg }));
+            return msg;
+        }
+    };
+
+    const cloud: Cloud = {
+        ready: true,
+        busy: acct.busy,
+        uid: acct.uid,
+        email: acct.email,
+        error: acct.error,
+        checking: !sWho.ready || (!!(whoPref && whoPref.uid) && !acct.uid && !acct.error),
+        skipped: !!(skipPref && skipPref.v),
+        signIn: () => { setSkipPref({ v: false }); boot(true); },
+        skip: () => { setSkipPref({ v: true }); setAcct(c => ({ ...c, error: '' })); },
+        emailAuth,
+        phoneSend,
+        phoneVerify,
+        signOut: () => {
+            const fb = fbRef.current;
+            syncOn.current = false;
+            uidRef.current = null;
+            mergedFor.current = '';
+            setWhoPref({});
+            setAcct({ busy: false, uid: null, email: null, error: '' });
+            if (fb) { try { fb.signOut(fb.auth); } catch { /* already out */ } }
+        },
+    };
+
+    return render({ data, setData, setLevel, saved, all, setCarry, cloud });
 }
 
 function MemoryStore({ render }: { render: (store: Store) => React.ReactElement }) {
     const [data, setData] = useState<Data>(EMPTY);
     const saved = useRef({ ready: true });
     const setLevel = (l: Level | null, startDay?: number) => setData(d => ({ ...d, level: l, sel: l && startDay ? 'd' + startDay : d.sel, oxDay: startDay ?? d.oxDay, mid: !!startDay && startDay > 1 }));
-    const all = { A1: data, A2: data, B1: data, B2: data };
-    return render({ data, setData, saved: saved.current, setLevel, all });
+    const all = { A1: data, A2: data, B1: data, B2: data, C1: data };
+    const cloud: Cloud = { ready: true, busy: false, uid: null, email: null, error: '', checking: false, skipped: true, signIn: () => {}, skip: () => {}, emailAuth: async () => '', phoneSend: async () => '', phoneVerify: async () => '', signOut: () => {} };
+    return render({ data, setData, saved: saved.current, setLevel, all, setCarry: () => {}, cloud });
 }
 
 // If the host's storage hook throws (blocked storage in an in-app browser, or a missing API),
@@ -823,16 +1304,25 @@ class StoreBoundary extends React.Component<{ fallback: () => React.ReactElement
     render() { return this.state.failed ? this.props.fallback() : this.props.children; }
 }
 
+// One small line at the foot of every screen: his developer contact, with the address as a
+// mailto link so a tap opens the mail app. The wording is his own, kept as he wrote it.
+function DevFooter() {
+    return <p className="rts-dev-footer" dir="rtl">
+        <span>لو عندك مشكله او استفسار بخصوص الصفحه تواصل مع المطور </span>
+        <a href="mailto:ahmedamrhassan38@gmail.com" dir="ltr">ahmedamrhassan38@gmail.com</a>
+    </p>;
+}
+
 export function App() {
     return (
-        <StoreBoundary fallback={() => <MemoryStore render={s => <AppInner store={s} />} />}>
-            <HostStore render={s => <AppInner store={s} />} />
+        <StoreBoundary fallback={() => <MemoryStore render={s => <><AppInner store={s} /><DevFooter /></>} />}>
+            <HostStore render={s => <><AppInner store={s} /><DevFooter /></>} />
         </StoreBoundary>
     );
 }
 
 
-const NEXT_LEVEL: Record<Level, Level | null> = { A1: 'A2', A2: 'B1', B1: 'B2', B2: null };
+const NEXT_LEVEL: Record<Level, Level | null> = { A1: 'A2', A2: 'B1', B1: 'B2', B2: 'C1', C1: null };
 
 function daysBetween(a: string, b: string): number {
     const d1 = new Date(a + 'T00:00:00').getTime();
@@ -858,7 +1348,7 @@ function LevelDone({ level, days, words, ownWords, startedAt, finishedAt, onNext
     const span = startedAt && finishedAt ? daysBetween(startedAt, finishedAt) : 0;
     const when = span > 0 ? `في ${span} ${span === 1 ? 'يوم' : span === 2 ? 'يومين' : span <= 10 ? 'أيام' : 'يوم'}` : '';
     return <div className="rts-done-card">
-        <p className="rts-done-hero">مبروك يا بطل، قدرت تخلص المستوى {level}{when ? ' ' + when : ''}، وانت دلوقتي جاهز تدخل المستوى اللي بعده.</p>
+        <p className="rts-done-hero">مبروك يا بطل، قدرت تخلص المستوى {lvlName(level)}{when ? ' ' + when : ''}، وانت دلوقتي جاهز تدخل المستوى اللي بعده.</p>
         <div className="rts-done-nums">
             <Stat value={String(words)} label="كلمة عدّت عليك" />
             <Stat value={String(days)} label="يوم خلصتهم" />
@@ -866,8 +1356,8 @@ function LevelDone({ level, days, words, ownWords, startedAt, finishedAt, onNext
         </div>
         <p className="rts-done-extra">{ownWords > 0 ? `من عندك: ${ownWords} كلمة زيادة على القايمة الأساسية.` : 'لسه مضفتش كلمات من عندك. أي كلمة تضيفها هتظهر هنا لوحدها.'}</p>
         {next
-            ? <div className="rts-level-actions"><FileButton variant="primary" compact onClick={() => onNext(next)}>ابدأ مستوى {next}</FileButton></div>
-            : <p className="rts-done-hero">خلصت كل المستويات اللي عندنا. اللي بعده هو Oxford 5000: قسم C1 فيه {C1_WORDS} كلمة، ولسه مش مبني هنا.</p>}
+            ? <div className="rts-level-actions"><FileButton variant="primary" compact onClick={() => onNext(next)}>ابدأ مستوى {lvlName(next)}</FileButton></div>
+            : <p className="rts-done-hero">خلصت كل المستويات اللي عندنا، ودي قايمة أكسفورد 5000 كلها.</p>}
     </div>;
 }
 
@@ -875,14 +1365,202 @@ function LevelDone({ level, days, words, ownWords, startedAt, finishedAt, onNext
 // half, which is also the day the "من النص" start opens on.
 function midDay(l: Level): number {
     const info = LEVEL_INFO[l];
-    return Math.max(1, Math.ceil(info.days / 2) + 1);
+    // A level that was merged from two parts keeps its own boundary (B2: days 1-20, then 21-45).
+    return info.split ?? Math.max(1, Math.ceil(info.days / 2) + 1);
+}
+
+
+// ---- the quick review offered before a fresh start ----
+// The stretch of study that sits right before the starting point he picked: the first half of the
+// same level when he starts from the middle, otherwise the second half of the level before it.
+// A1 from the very first day has nothing before it, so no review is offered there.
+type Seg = { level: Level; label: string; days: number[] };
+
+function segDays(l: Level, from: number, to: number): number[] {
+    return TRACKS[l].map(d => d.n).filter(n => n >= from && n <= to);
+}
+
+function prevSegment(l: Level, startDay?: number): Seg | null {
+    const mid = midDay(l);
+    if (startDay && startDay > 1) {
+        return { level: l, label: `النص الأول من ${l}`, days: segDays(l, 1, Math.min(mid - 1, TRACKS[l].length)) };
+    }
+    const idx = LEVEL_ORDER.indexOf(l);
+    if (idx <= 0) return null;
+    const prev = LEVEL_ORDER[idx - 1];
+    return { level: prev, label: `النص التاني من ${prev}`, days: segDays(prev, midDay(prev), TRACKS[prev].length) };
+}
+
+function segWords(seg: Seg): QuizWord[] {
+    const set = new Set(seg.days);
+    return TRACKS[seg.level]
+        .filter(d => set.has(d.n))
+        .flatMap(d => d.passages.flatMap(p => p.targets.map(t => ({ en: t, ar: meaningOf(p, t) }))));
+}
+
+// Every word of the stretch, in importance order: the ones he marked مش عارفها first, most-marked
+// first, then the rest in the order the track teaches them. No cap, so the review covers the whole
+// half-level rather than a sample of it.
+function rankWords(words: QuizWord[], wrong: Record<string, number>): QuizWord[] {
+    const seen = new Set<string>();
+    const list: QuizWord[] = [];
+    words.forEach(w => { if (w.en && w.ar && !seen.has(w.en)) { seen.add(w.en); list.push(w); } });
+    const score = (w: QuizWord) => wrong[w.en] ?? wrong[w.en.toLowerCase()] ?? 0;
+    const hit = list.filter(w => score(w) > 0).sort((a, b) => score(b) - score(a));
+    const rest = list.filter(w => score(w) === 0);
+    return [...hit, ...rest];
+}
+
+// The review reading for a stretch: one short passage written from fifty of that stretch's own
+// words, kept at the level it belongs to. Nothing is picked at runtime, so the question can quote
+// exactly what the review carries.
+function segKey(seg: Seg): string {
+    return seg.level + ':' + (seg.label.indexOf('التاني') >= 0 ? '2' : '1');
+}
+
+function reviewPassage(seg: Seg, words: QuizWord[]): OxPassage | null {
+    const rp = REV_PASSAGES[segKey(seg)];
+    if (!rp) return null;
+    const ar: Record<string, string> = {};
+    words.forEach(w => { ar[w.en.toLowerCase()] = w.ar; });
+    const toks = new Set(rp.text.toLowerCase().match(/[a-z']+/g) ?? []);
+    const present = rp.words.map(w => w.toLowerCase()).filter(w => toks.has(w) && ar[w]);
+    return { id: segKey(seg), title: rp.title, topic: '', text: rp.text, targets: present, ar };
+}
+
+// The sentence of the passage that carries the word, so the question asks what the word means where
+// he has just read it, not in a list.
+function sentenceWith(text: string, w: string): string {
+    const safe = w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const hit = new RegExp('\\b' + safe + '\\b', 'i');
+    // A sentence ends at . ! or ? even when a closing quote or bracket comes after it, so a
+    // question never opens on the tail of the sentence before it or on a stray quote mark.
+    const parts = text.match(/[^.!?]+(?:[.!?]+["'”’)\]]*|$)/g) ?? [text];
+    return parts.map(s => s.trim()).find(s => s && hit.test(s)) || '';
+}
+
+type CtxQ = { word: string; sentence: string; ar: string; options: string[] };
+
+function contextQuiz(words: QuizWord[], passages: OxPassage[]): CtxQ[] {
+    const out: CtxQ[] = [];
+    const seen = new Set<string>();
+    const allowed = new Set(passages.flatMap(p => p.targets));
+    words.forEach(w => {
+        if (seen.has(w.en) || !allowed.has(w.en.toLowerCase())) return;
+        const sentence = passages.map(p => sentenceWith(p.text, w.en)).find(Boolean);
+        if (!sentence) return;
+        const opts = [w.ar];
+        shuffle(words.filter(x => x.ar !== w.ar)).forEach(x => { if (opts.length < 4 && !opts.includes(x.ar)) opts.push(x.ar); });
+        if (opts.length < 4) return;
+        seen.add(w.en);
+        out.push({ word: w.en, sentence, ar: w.ar, options: shuffle(opts) });
+    });
+    return out;
+}
+
+// How many words the review really carries for a stretch, so the question and the review agree.
+function reviewCount(seg: Seg, words: QuizWord[]): number {
+    const p = reviewPassage(seg, words);
+    return p ? contextQuiz(words, [p]).length : 0;
+}
+
+// The review itself: the passage, then one question for each of its words, in importance order (his
+// مش عارفها marks first), cut into batches so a longer run still has stopping points. It is a
+// warm-up, not a test: it ends with a score and one way forward.
+const REVIEW_BATCH = 25;
+
+function SegmentReview({ seg, words, onDone, onAddWord }: { seg: Seg; words: QuizWord[]; onDone: () => void; onAddWord: (en: string, ar: string) => void }) {
+    const passage = useMemo(() => reviewPassage(seg, words), [seg.level, seg.label]);
+    const ctx = useMemo(() => (passage ? contextQuiz(words, [passage]) : []), [passage]);
+    const [tap, setTap] = useState<string | null>(null);
+    const [step, setStep] = useState(0);
+    const [choice, setChoice] = useState<string | null>(null);
+    const [wrong, setWrong] = useState(0);
+    const [batchOk, setBatchOk] = useState(-1);
+    const total = ctx.length;
+    const q = ctx[step];
+    const finished = total > 0 && step >= total;
+    const atBatch = step > 0 && step < total && step % REVIEW_BATCH === 0 && batchOk !== step;
+    const score = total - wrong;
+    if (!passage) return null;
+    return <div className="rts-exam">
+        <div className="rts-exam-head">
+            <span className="rts-exam-title">مراجعة {seg.label}</span>
+            <span className="rts-exam-count">{total} كلمة</span>
+        </div>
+        <p className="rts-hint">اقرا القطعة الأول: كل كلمة عليها خلفية معناها موجود. بعدين جاوب على أسئلة كلماتها.</p>
+        <OxCard p={passage} glossary={false} prefetch={false} tapped={tap} onTap={setTap} onAdd={onAddWord} />
+        <p className="rts-sub">أسئلة على كلمات القطعة</p>
+        {total === 0
+            ? <p className="rts-hint">مفيش أسئلة كلمات على الجزء ده.</p>
+            : atBatch
+                ? <>
+                    <p className="rts-exam-score">خلصت <b>{step}</b> من {total}</p>
+                    <p className="rts-hint">فاضل {total - step} كلمة. تقدر تكمّل، أو تدخل {seg.level} دلوقتي وتكمّل المراجعة بعدين.</p>
+                    <div className="rts-rev-actions">
+                        <FileButton variant="primary" onClick={() => setBatchOk(step)}>كمّل</FileButton>
+                        <FileButton variant="secondary" onClick={onDone}>ادخل {seg.level}</FileButton>
+                    </div>
+                </>
+                : finished
+                    ? <>
+                        <p className="rts-exam-score">جبت <b>{score}</b> من {total}، ودي <b>{Math.round((score / total) * 100)}%</b></p>
+                        <p className="rts-hint">دي مراجعة سريعة بس، مش اختبار. الكلمات دي هتقابلك في الأيام الجديدة.</p>
+                        <div className="rts-rev-actions"><FileButton variant="primary" onClick={onDone}>يلا نبدأ</FileButton></div>
+                    </>
+                    : <>
+                        <div className="rts-exam-q">
+                            <span className="rts-exam-step">كلمة {step + 1} من {total}</span>
+                            <p className="rts-exam-word" dir="ltr" style={{ fontSize: 16, fontWeight: 600 }}>{q.sentence}</p>
+                            <p className="rts-hint" dir="ltr">What does “{q.word}” mean here?</p>
+                            <div className="rts-exam-opts">
+                                {q.options.map(opt => {
+                                    const isPicked = choice === opt;
+                                    const isRight = opt === q.ar;
+                                    const cls = !choice ? 'rts-opt' : isRight ? 'rts-opt is-right' : isPicked ? 'rts-opt is-wrong' : 'rts-opt is-off';
+                                    return <button key={opt} type="button" className={cls} disabled={!!choice} onClick={() => { if (choice) return; setChoice(opt); if (opt !== q.ar) setWrong(w => w + 1); }}>{opt}</button>;
+                                })}
+                            </div>
+                        </div>
+                        {choice && <div className="rts-rev-actions"><FileButton variant="primary" onClick={() => { setChoice(null); setStep(st => st + 1); }}>{step + 1 === total ? 'شوف النتيجة' : 'السؤال اللي بعده'}</FileButton></div>}
+                    </>}
+    </div>;
+}
+
+// The two-choice question and the review itself, kept in one place because they open from the level
+// picker and again from inside a level.
+function ReviewOfferCard({ seg, count, onReview, onSkip }: { seg: Seg; count: number; onReview: () => void; onSkip: () => void }) {
+    return <FileCard lang="ar" dir="rtl">
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title="مراجعة سريعة قبل ما تبدأ؟" intro={`تحب تراجع ${count} كلمة من ${seg.label} في قطعة قصيرة وأسئلة عليها؟`} />
+        <Group label="قبل ما تبدأ" heading={seg.label}>
+            <p className="rts-hint">قطعة قصيرة من كلمات الجزء اللي فات، وأسئلة على كلماتها. الكلمات اللي علّمت إنك مش عارفها بتيجي الأول. تقدر تدخل المستوى في أي وقت.</p>
+            <div className="rts-level-actions">
+                <FileButton variant="primary" onClick={onReview}>أعمل المراجعة</FileButton>
+                <FileButton variant="secondary" onClick={onSkip}>لا</FileButton>
+            </div>
+        </Group>
+    </FileCard>;
+}
+
+function ReviewScreen({ seg, words, onDone, onAddWord }: { seg: Seg; words: QuizWord[]; onDone: () => void; onAddWord: (en: string, ar: string) => void }) {
+    return <FileCard lang="ar" dir="rtl">
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title="مراجعة سريعة" intro={`قطعة من كلمات ${seg.label} وأسئلة عليها. خلصها وهتدخل المستوى على طول.`} />
+        <Group label="قبل ما تبدأ" heading={seg.label}>
+            <SegmentReview seg={seg} words={words} onAddWord={onAddWord} onDone={onDone} />
+        </Group>
+    </FileCard>;
 }
 
 function LevelTest({ onDone, onBack }: { onDone: (l: Level, mid: boolean) => void; onBack: () => void }) {
+    // Options shuffled once per question, so the right one is not always on top.
+    const [opts, setOpts] = useState<string[][]>(() => TEST_Q.map(x => shuffle(x.opts)));
     const [step, setStep] = useState(0);
     const [choice, setChoice] = useState<string | null>(null);
     const [answers, setAnswers] = useState<{ level: Level; ok: boolean }[]>([]);
     const q = TEST_Q[step];
+    const qOpts = opts[step] ?? (q ? q.opts : []);
     const done = step >= TEST_Q.length;
     const pick = (opt: string) => {
         if (choice) return;
@@ -924,7 +1602,7 @@ function LevelTest({ onDone, onBack }: { onDone: (l: Level, mid: boolean) => voi
         <div className="rts-exam-q">
             <bdi className="rts-exam-word" dir="ltr">{q.w}</bdi>
             <div className="rts-exam-opts">
-                {q.opts.map(opt => {
+                {qOpts.map(opt => {
                     const cls = !choice ? 'rts-opt' : opt === q.ar ? 'rts-opt is-right' : choice === opt ? 'rts-opt is-wrong' : 'rts-opt is-off';
                     return <button key={opt} type="button" className={cls} disabled={!!choice} onClick={() => pick(opt)}>{opt}</button>;
                 })}
@@ -945,24 +1623,21 @@ function LevelIntro({ onNext, audioOff, onAudioToggle }: { onNext: () => void; a
         <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <div className="rts-intro">
             <h1 className="rts-intro-title">كلمات أكسفورد</h1>
-            <p className="rts-intro-lead">قائمة أكسفورد 3000 (الصفحة دي فيها منها <bdi dir="ltr">{PAGE_WORDS}</bdi> بالظبط) هي الكلمات الأساسية في الإنجليزي. أكسفورد عملتها بعد ما فحصت أكتر من مليارين كلمة من الكلام والكتابة الحقيقية، وطلعت منها الكلمات اللي بتتكرر أكتر وبتغطي الاستخدام اليومي.</p>
+            <p className="rts-intro-lead">قايمة أكسفورد 3000 هي الكلمات الأساسية في الإنجليزي، وزوّدنا عليها باقي قسم B2 وقسم C1 من قايمة أكسفورد 5000، فالصفحة دي فيها <bdi dir="ltr">{PAGE_WORDS}</bdi> كلمة. أكسفورد عملتها بعد ما فحصت أكتر من مليارين كلمة من الكلام والكتابة الحقيقية، وطلعت منها الكلمات اللي بتتكرر أكتر وبتغطي الاستخدام اليومي.</p>
             <div className="rts-intro-block">
-                <p className="rts-intro-kicker">أربع مراحل</p>
+                <p className="rts-intro-kicker">{STAGE_COUNT[LEVEL_ORDER.length]}</p>
                 <h2 className="rts-intro-head">الكلمات مقسومة على مستويات</h2>
                 <div className="rts-bands">
-                    {(['A1', 'A2', 'B1', 'B2'] as const).map(l => <div className="rts-band" key={l}>
+                    {LEVEL_ORDER.map(l => <div className="rts-band" key={l}>
                         <span className="rts-band-name" dir="ltr">{l}</span>
                         <bdi className="rts-band-count" dir="ltr">{LEVEL_INFO[l].words}</bdi>
                         <span className="rts-band-unit">كلمة</span>
                     </div>)}
                 </div>
-                <p className="rts-intro-body">لو عرفت الكلمات دي كلها، تكون غطيت الكلمات الأساسية في الإنجليزي لحد مستوى <bdi dir="ltr">B2</bdi>.</p>
-                <p className="rts-intro-body">الصفحة كلها فيها <bdi dir="ltr">{PAGE_WORDS}</bdi> كلمة: <bdi dir="ltr">{TRACK_WORDS}</bdi> في أيام المستويات، و<bdi dir="ltr">{EXTRA_WORDS}</bdi> كلمة زيادة في آخر كل مستوى، على <bdi dir="ltr">{PAGE_DAYS}</bdi> يوم.</p>
+                <p className="rts-intro-body">لو عرفت الكلمات دي كلها، تكون غطيت الكلمات الأساسية في الإنجليزي لحد مستوى <bdi dir="ltr">C1</bdi>.</p>
+                <p className="rts-intro-body">الصفحة كلها فيها <bdi dir="ltr">{TRACK_WORDS}</bdi> كلمة، على <bdi dir="ltr">{PAGE_DAYS}</bdi> يوم.</p>
             </div>
-            <div className="rts-intro-block">
-                <p className="rts-intro-kicker">بعد كده</p>
-                <p className="rts-intro-body">قائمة أكسفورد 5000 بتضيف <bdi dir="ltr">2000</bdi> كلمة كمان، وتوصّلك لحد <bdi dir="ltr">C1</bdi>.</p>
-            </div>
+            
             <div className="rts-intro-note">
                 <p>الكلمات لوحدها مش بتخليك <bdi dir="ltr">C1</bdi>. المستوى بيتقاس بالكلام والسمع والقراءة كمان. الكلمات هي البنزين، مش المستوى نفسه.</p>
             </div>
@@ -1001,15 +1676,445 @@ function ExtraCard({ x }: { x: { w: string; ar: string; ex: string } }) {
     </div>;
 }
 
-function LevelPicker({ onPick, audioOff, onAudioToggle, startAtIntro = true, lastDay }: { onPick: (l: Level, startDay?: number) => void; audioOff: boolean; onAudioToggle: () => void; startAtIntro?: boolean; lastDay?: Record<Level, number> }) {
+// The step between the intro and the level picker: sign in with Google, or بعدين to carry on
+// without an account. Progress is never blocked on this: signed out the page keeps working and
+// keeps everything in the browser.
+// The step between the intro and the level picker. There is no skip: the account is where the
+// progress is kept. Two ways in, the Google button or an email and password form, and one line
+// that says exactly what went wrong.
+function SignInGate({ cloud, onDone }: { cloud: Cloud; onDone: () => void }) {
+    const [mode, setMode] = useState<'choice' | 'email' | 'phone' | 'code'>('choice');
+    const [email, setEmail] = useState('');
+    const [pass, setPass] = useState('');
+    const [cc, setCc] = useState('+20');
+    const [num, setNum] = useState('');
+    const [code, setCode] = useState('');
+    const [local, setLocal] = useState('');
+    useEffect(() => { if (cloud.uid) onDone(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, [cloud.uid]);
+    const back = () => { setLocal(''); setMode('choice'); };
+    const submitEmail = async (create: boolean) => {
+        if (!email.trim() || !pass) { setLocal('اكتب الإيميل والباسورد الأول.'); return; }
+        setLocal('');
+        const err = await cloud.emailAuth(email, pass, create);
+        if (!err) onDone();
+    };
+    const fullNumber = () => {
+        const digits = (cc.replace(/[^\d]/g, '') ? '+' + cc.replace(/[^\d]/g, '') : '') + num.replace(/[^\d]/g, '').replace(/^0+/, '');
+        return digits;
+    };
+    const sendCode = async () => {
+        if (!num.trim()) { setLocal('اكتب رقم الموبايل الأول.'); return; }
+        setLocal('');
+        const err = await cloud.phoneSend(fullNumber());
+        if (!err) { setCode(''); setMode('code'); }
+    };
+    const verifyCode = async () => {
+        if (!code.trim()) { setLocal('اكتب الكود اللي وصلك.'); return; }
+        setLocal('');
+        const err = await cloud.phoneVerify(code);
+        if (!err) onDone();
+    };
+    const heading = mode === 'choice' ? 'اختار طريقة الدخول' : mode === 'email' ? 'الدخول بالإيميل' : mode === 'phone' ? 'الدخول برقم الموبايل' : 'اكتب الكود';
+    return <FileCard lang="ar" dir="rtl">
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title="تقدّمك في حسابك" intro="كل كلمة تخلصها بتتحفظ في حسابك، وتلاقي تقدمك زي ما هو لو فتحت الصفحة من أي جهاز تاني." />
+        <Group label="حسابك" heading={heading}>
+            {mode === 'choice' && <>
+                <button type="button" className="rts-google" onClick={cloud.signIn} disabled={cloud.busy}>
+                    <svg className="rts-google-g" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                        <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+                        <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+                        <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+                        <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+                    </svg>
+                    <span className="rts-google-label">{cloud.busy ? 'بفتح جوجل...' : 'سجّل بجوجل'}</span>
+                </button>
+                <button type="button" className="rts-email-btn" onClick={() => { setLocal(''); setMode('email'); }}><span>Email</span></button>
+                <div className="rts-skip-row"><FileButton variant="secondary" compact onClick={() => { cloud.skip(); onDone(); }}>بعدين</FileButton></div>
+            </>}
+            {mode === 'email' && <>
+                <div className="rts-auth-form">
+                    <label className="rts-label">الإيميل
+                        <input className="rts-input" type="email" inputMode="email" autoComplete="email" dir="ltr" value={email} onChange={e => setEmail(e.target.value)} />
+                    </label>
+                    <label className="rts-label">الباسورد
+                        <input className="rts-input" type="password" autoComplete="current-password" dir="ltr" value={pass} onChange={e => setPass(e.target.value)} />
+                    </label>
+                </div>
+                <div className="rts-auth-actions">
+                    <FileButton variant="primary" onClick={() => submitEmail(false)}>{cloud.busy ? 'بيدخل...' : 'دخول'}</FileButton>
+                    <FileButton variant="secondary" onClick={() => submitEmail(true)}>{cloud.busy ? 'بيجهّز الحساب...' : 'اعمل حساب جديد'}</FileButton>
+                </div>
+                <button type="button" className="rts-auth-back" onClick={back}>رجوع</button>
+            </>}
+            {mode === 'phone' && <>
+                <div className="rts-auth-form">
+                    <label className="rts-label">كود الدولة
+                        <input className="rts-input" type="tel" inputMode="tel" dir="ltr" value={cc} onChange={e => setCc(e.target.value)} />
+                    </label>
+                    <label className="rts-label">رقم الموبايل
+                        <input className="rts-input" type="tel" inputMode="tel" autoComplete="tel" dir="ltr" value={num} onChange={e => setNum(e.target.value)} />
+                    </label>
+                </div>
+                <div className="rts-auth-actions">
+                    <FileButton variant="primary" onClick={sendCode}>{cloud.busy ? 'بيبعت الكود...' : 'ابعت الكود'}</FileButton>
+                </div>
+                <div id="rts-recaptcha" />
+                <button type="button" className="rts-auth-back" onClick={back}>رجوع</button>
+            </>}
+            {mode === 'code' && <>
+                <div className="rts-auth-form">
+                    <label className="rts-label">الكود اللي وصلك في رسالة
+                        <input className="rts-input" type="text" inputMode="numeric" autoComplete="one-time-code" dir="ltr" value={code} onChange={e => setCode(e.target.value)} />
+                    </label>
+                </div>
+                <div className="rts-auth-actions">
+                    <FileButton variant="primary" onClick={verifyCode}>{cloud.busy ? 'بيتأكد...' : 'تأكيد'}</FileButton>
+                    <FileButton variant="secondary" onClick={() => { setCode(''); setLocal(''); setMode('phone'); }}>ابعت كود تاني</FileButton>
+                </div>
+                <div id="rts-recaptcha" />
+                <button type="button" className="rts-auth-back" onClick={back}>رجوع</button>
+            </>}
+            {(local || cloud.error) && <p className="rts-note" role="status">{local || cloud.error}</p>}
+        </Group>
+    </FileCard>;
+}
+
+// Shown for the moment it takes to restore a session, so a returning reader never sees the
+// sign-in screen flash before their own progress opens.
+function CheckingCard() {
+    return <FileCard lang="ar" dir="rtl">
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Group label="حسابك" heading="بنجهّز حسابك">
+            <p className="rts-hint" role="status">لحظة واحدة وبنفتح تقدمك...</p>
+        </Group>
+    </FileCard>;
+}
+
+// ---- the grammar track ------------------------------------------------------
+// Its own section, opened from the level picker: explanation in Arabic, examples in English, then
+// practice with the same right/wrong shape as the meaning quiz. It keeps no record and touches
+// nothing of the word flow, so his progress there is exactly as it was.
+function GrammarQuiz({ qs }: { qs: GrammarQ[] }) {
+    // The options are shuffled once per question, so the right one is not always first. The answer
+    // is still matched by its text, so the feedback and the score stay correct.
+    const [order, setOrder] = useState<GrammarQ[]>(() => qs.map(q => ({ ...q, opts: shuffle(q.opts) })));
+    const [step, setStep] = useState(0);
+    const [choice, setChoice] = useState<string | null>(null);
+    const [wrong, setWrong] = useState(0);
+    const finished = step >= order.length;
+    const q = order[step];
+    const restart = () => { setOrder(qs.map(q => ({ ...q, opts: shuffle(q.opts) }))); setStep(0); setChoice(null); setWrong(0); };
+    const pick = (opt: string) => {
+        if (choice) return;
+        setChoice(opt);
+        if (opt !== q.right) setWrong(w => w + 1);
+    };
+    return <div className="rts-exam">
+        <div className="rts-exam-head">
+            <span className="rts-exam-title">تمرين على الموضوع</span>
+            <span className="rts-exam-count">{qs.length} أسئلة</span>
+        </div>
+        {finished
+            ? <>
+                <p className="rts-exam-score">جبت <b>{qs.length - wrong}</b> من {qs.length}، ودي <b>{Math.round(((qs.length - wrong) / qs.length) * 100)}%</b></p>
+                <p className="rts-hint">{wrong === 0 ? 'كله صح. جرب تاني بعد شوية عشان تتأكد إنها مش حفظ لحظي.' : 'ارجع للشرح فوق واقرا الجزء اللي غلطت فيه، وبعدين جرب تاني.'}</p>
+                <div className="rts-rev-actions"><FileButton variant="secondary" compact onClick={restart}>التمرين تاني</FileButton></div>
+            </>
+            : <>
+                <div className="rts-exam-q">
+                    <span className="rts-exam-step">سؤال {step + 1} من {qs.length}</span>
+                    <p className="rts-gr-ask">{q.ask}</p>
+                    {q.en && <p className="rts-gr-sent" dir="ltr">{q.en}</p>}
+                    <div className="rts-exam-opts">
+                        {q.opts.map(opt => {
+                            const picked = choice === opt;
+                            const isRight = opt === q.right;
+                            const cls = !choice ? 'rts-opt' : isRight ? 'rts-opt is-right' : picked ? 'rts-opt is-wrong' : 'rts-opt is-off';
+                            return <button key={opt} type="button" className={cls} disabled={!!choice} onClick={() => pick(opt)} dir={/[\u0600-\u06FF]/.test(opt) ? 'rtl' : 'ltr'}>{opt}</button>;
+                        })}
+                    </div>
+                </div>
+                {choice && <>
+                    <p className={`rts-msg${choice === q.right ? ' is-ok' : ''}`} role="status">{choice === q.right ? 'صح. ' : `لأ، الصح: ${q.right}. `}{q.why}</p>
+                    <div className="rts-rev-actions">
+                        <FileButton variant="primary" compact onClick={() => { setChoice(null); setStep(x => x + 1); }}>{step + 1 === qs.length ? 'شوف النتيجة' : 'السؤال اللي بعده'}</FileButton>
+                    </div>
+                </>}
+            </>}
+    </div>;
+}
+
+function GrammarVideoBox({ v }: { v: GrammarVideo }) {
+    return <div className="rts-gr-video">
+        <div className="rts-gr-frame">
+            <iframe
+                src={`https://www.youtube.com/embed/${v.id}?rel=0&modestbranding=1&playsinline=1`}
+                title={v.title}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+            />
+        </div>
+        <p className="rts-gr-video-cap">فيديو الشرح: <bdi dir="ltr">{v.title}</bdi> — {v.channel}</p>
+        <p className="rts-hint">لو الفيديو مش ظاهر هنا، <a className="rts-gr-video-alt" href={`https://www.youtube.com/watch?v=${v.id}`} target="_blank" rel="noreferrer">افتحه على يوتيوب</a>.</p>
+        <p className="rts-hint">{v.why}</p>
+    </div>;
+}
+
+// One rule, as it appears both inside the level (between the days) and from the جرامر button:
+// the written explanation, the video that goes with it, then the practice.
+function GrammarRuleBlock({ rule, onExam }: { rule: GrammarRule; onExam: () => void }) {
+    return <div className="rts-gr-rule">
+        <div className="rts-exam-head">
+            <span className="rts-exam-title">{rule.title}</span>
+            <span className="rts-exam-count">{rule.level}</span>
+        </div>
+        {rule.intro && <p className="rts-hint">{rule.intro}</p>}
+        {rule.video && <GrammarVideoBox v={rule.video} />}
+        {rule.sections?.map(sec => <div key={sec.head} className="rts-gr-sec">
+            <p className="rts-gr-head">{sec.head}</p>
+            <p className="rts-hint">{sec.body}</p>
+            {sec.examples && <div className="rts-gr-ex">
+                {sec.examples.map(ex => <div key={ex.en} className="rts-gr-exrow">
+                    <bdi className="rts-en" dir="ltr">{ex.en}</bdi>
+                    <span className="rts-ox-ar">{ex.ar}</span>
+                </div>)}
+            </div>}
+        </div>)}
+        {rule.quiz && <div className="rts-rev-actions">
+            <FileButton variant="primary" compact onClick={onExam}>خش الامتحان</FileButton>
+        </div>}
+    </div>;
+}
+
+// The exam for one rule on its own screen: same marking as everywhere else, a reason after every
+// answer, and a score with a restart at the end.
+function GrammarExamBody({ rule, onBack }: { rule: GrammarRule; onBack: () => void }) {
+    return <div className="rts-gr-rule">
+        <div className="rts-backrow"><BackButton onClick={onBack} /></div>
+        <div className="rts-exam-head">
+            <span className="rts-exam-title">امتحان: {rule.title}</span>
+            <span className="rts-exam-count">{rule.level}</span>
+        </div>
+        <p className="rts-hint">أسئلة على القاعدة لوحدها. كل إجابة بتظهر صح ولا غلط مع سببها، وفي الآخر درجتك.</p>
+        {rule.quiz && <GrammarQuiz qs={rule.quiz} />}
+    </div>;
+}
+
+// "أخرى": eight reviews on every level card, four over each text's words and four over each text's
+// grammar. Each one shows exactly the material its name says, then an exam whose questions come in
+// a fresh order every time. Nothing here reads or writes the saved progress.
+type OtherPick = { part: 1 | 2; what: 'words' | 'grammar'; quick: boolean };
+type OtherQ = { head: string; ask: string; opts: string[]; right: string; why?: string };
+
+function otherWords(level: Level, part: 1 | 2): QuizWord[] {
+    const s = midDay(level);
+    const out: QuizWord[] = [];
+    const seen = new Set<string>();
+    TRACKS[level].filter(d => (part === 1 ? d.n < s : d.n >= s)).forEach(d => d.passages.forEach(p => p.targets.forEach(t => {
+        const k = t.toLowerCase();
+        if (seen.has(k)) return;
+        seen.add(k);
+        out.push({ en: t, ar: meaningOf(p, t) });
+    })));
+    return out;
+}
+
+function otherRules(level: Level, part: 1 | 2): GrammarRule[] {
+    const s = midDay(level);
+    return rulesOf(level).filter(r => (part === 1 ? r.afterDay < s : r.afterDay >= s));
+}
+
+function buildOtherExam(level: Level, pick: OtherPick): OtherQ[] {
+    if (pick.what === 'words') {
+        const pool = otherWords(level, pick.part);
+        const n = Math.min(pick.quick ? 10 : 25, pool.length);
+        return shuffle(pool).slice(0, n).map(w => {
+            const others = shuffle(pool.filter(x => x.ar && x.ar !== w.ar)).slice(0, 3).map(x => x.ar);
+            return { head: w.en, ask: 'اختار معنى الكلمة.', opts: shuffle([w.ar, ...others].filter(Boolean)), right: w.ar };
+        });
+    }
+    const all = otherRules(level, pick.part).flatMap(r => (r.quiz ?? []).map(x => ({ ...x, rule: r.title })));
+    const n = Math.min(pick.quick ? 8 : all.length, all.length);
+    return shuffle(all).slice(0, n).map(x => ({ head: x.rule, ask: x.ask, opts: shuffle(x.opts), right: x.right, why: x.why }));
+}
+
+const OTHER_LABELS = (part: 1 | 2, what: 'words' | 'grammar', quick: boolean) =>
+    `مراجعه ${quick ? 'سريعه' : 'شامله'} على ${what === 'words' ? 'كلمات' : 'جرامر'} النص ${part === 1 ? 'الأول' : 'التاني'}`;
+
+function OtherScreen({ level, onBack }: { level: Level; onBack: () => void }) {
+    const [pick, setPick] = useState<OtherPick | null>(null);
+    const [stage, setStage] = useState<'review' | 'exam'>('review');
+    const [qs, setQs] = useState<OtherQ[]>([]);
+    const [step, setStep] = useState(0);
+    const [choice, setChoice] = useState<string | null>(null);
+    const [right, setRight] = useState(0);
+    const start = (p: OtherPick) => { setPick(p); setStage('review'); setQs(buildOtherExam(level, p)); setStep(0); setChoice(null); setRight(0); };
+    const back = () => { setPick(null); setStage('review'); setStep(0); setChoice(null); };
+    if (!pick) return <FileCard lang="ar" dir="rtl">
+        <div className="rts-backrow"><BackButton onClick={onBack} /></div>
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title={`مراجعة على مستوى ${lvlName(level)}`} intro="اختار اللي عايز تراجعه. كل مراجعة على نص واحد بس: كلماته أو جرامره، مش خليط بين النصين. كل واحدة بتبدأ بمراجعة قصيرة على المادة نفسها، وبعدها امتحان." />
+        <Group label="المستوى" heading="اختار نوع المراجعة">
+            {([1, 2] as const).map(part => <div key={part} className="rts-level-actions">
+                <FileButton variant="primary" compact onClick={() => start({ part, what: 'words', quick: true })}>{OTHER_LABELS(part, 'words', true)}</FileButton>
+                <FileButton variant="secondary" compact onClick={() => start({ part, what: 'words', quick: false })}>{OTHER_LABELS(part, 'words', false)}</FileButton>
+            </div>)}
+            {([1, 2] as const).map(part => <div key={'g' + part} className="rts-level-actions">
+                <FileButton variant="primary" compact onClick={() => start({ part, what: 'grammar', quick: true })}>{OTHER_LABELS(part, 'grammar', true)}</FileButton>
+                <FileButton variant="secondary" compact onClick={() => start({ part, what: 'grammar', quick: false })}>{OTHER_LABELS(part, 'grammar', false)}</FileButton>
+            </div>)}
+        </Group>
+    </FileCard>;
+    const title = OTHER_LABELS(pick.part, pick.what, pick.quick);
+    const words = pick.what === 'words' ? otherWords(level, pick.part) : [];
+    const rules = pick.what === 'grammar' ? otherRules(level, pick.part) : [];
+    const shown = pick.what === 'words' ? (pick.quick ? words.slice(0, 20) : words) : rules;
+    if (stage === 'review') return <FileCard lang="ar" dir="rtl">
+        <div className="rts-backrow"><BackButton onClick={back} /></div>
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title={title} intro={pick.what === 'words'
+            ? `كلمات النص ${pick.part === 1 ? 'الأول' : 'التاني'} من ${lvlName(level)}، من غير أي كلمة من النص ${pick.part === 1 ? 'التاني' : 'الأول'}. اقراها مرة، وبعدين امتحان عليها.`
+            : `قواعد النص ${pick.part === 1 ? 'الأول' : 'التاني'} من ${lvlName(level)} بس، من غير قواعد النص ${pick.part === 1 ? 'التاني' : 'الأول'}. اقراها مرة، وبعدين امتحان عليها.`} />
+        <Group label="المراجعة" heading={pick.what === 'words' ? `${shown.length} كلمة` : `${rules.length} قاعدة`}>
+            {pick.what === 'words'
+                ? <ul className="rts-other-list">{shown.map(w => <li key={w.en}><bdi className="rts-en" dir="ltr">{w.en}</bdi><span className="rts-ox-ar">{w.ar}</span></li>)}</ul>
+                : <div className="rts-gr-list">{rules.map(r => <div key={r.id}>
+                    <p className="rts-gr-head">{r.title}</p>
+                    {r.intro && <p className="rts-hint">{r.intro}</p>}
+                    {!pick.quick && (r.sections ?? []).map((s, i) => <div key={i}>
+                        <p className="rts-gr-sec-head">{s.head}</p>
+                        <p className="rts-gr-sec-body">{s.body}</p>
+                        {(s.examples ?? []).map((x, j) => <p key={j} className="rts-gr-ex"><bdi dir="ltr">{x.en}</bdi> <span>{x.ar}</span></p>)}
+                    </div>)}
+                </div>)}</div>}
+            <div className="rts-rev-actions"><FileButton variant="primary" compact onClick={() => setStage('exam')}>يلا نمتحن</FileButton></div>
+        </Group>
+    </FileCard>;
+    if (qs.length === 0) return <FileCard lang="ar" dir="rtl">
+        <div className="rts-backrow"><BackButton onClick={back} /></div>
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title={title} intro="مفيش أسئلة جاهزة على الجزء ده لسه." />
+        <Group label="الامتحان" heading="مفيش أسئلة"><p className="rts-hint">الجزء ده لسه من غير أسئلة. جرّب نوع تاني من المراجعة.</p></Group>
+    </FileCard>;
+    const q = qs[step];
+    const done = step >= qs.length;
+    if (done) {
+        const pct = Math.round((right / qs.length) * 100);
+        return <FileCard lang="ar" dir="rtl">
+            <div className="rts-backrow"><BackButton onClick={back} /></div>
+            <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+            <Header title={title} intro="النتيجة، ومفيش حاجة منها اتحفظت في تقدمك." />
+            <Group label="النتيجة" heading={`${pct}%`}>
+                <p className="rts-hint">جبت {right} من {qs.length}. المراجعة دي مش بتتحسب في تقدم المستوى.</p>
+                <div className="rts-rev-actions">
+                    <FileButton variant="primary" compact onClick={() => start(pick)}>جرّب تاني</FileButton>
+                    <FileButton variant="secondary" compact onClick={back}>مراجعة تانية</FileButton>
+                </div>
+            </Group>
+        </FileCard>;
+    }
+    return <FileCard lang="ar" dir="rtl">
+        <div className="rts-backrow"><BackButton onClick={back} /></div>
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <div className="rts-exam">
+            <div className="rts-exam-head">
+                <span className="rts-exam-title">{title}</span>
+                <span className="rts-exam-count">سؤال {step + 1} من {qs.length}</span>
+            </div>
+            <p className="rts-hint">{q.head}</p>
+            <div className="rts-exam-q">
+                <bdi className="rts-exam-word" dir="ltr">{q.ask}</bdi>
+                <div className="rts-exam-opts">
+                    {q.opts.map(opt => {
+                        const cls = !choice ? 'rts-opt' : opt === q.right ? 'rts-opt is-right' : choice === opt ? 'rts-opt is-wrong' : 'rts-opt is-off';
+                        return <button key={opt} type="button" className={cls} disabled={!!choice} onClick={() => {
+                            if (choice) return;
+                            setChoice(opt);
+                            if (opt === q.right) setRight(v => v + 1);
+                        }}>{opt}</button>;
+                    })}
+                </div>
+            </div>
+            {choice && q.why && <p className="rts-hint">{q.why}</p>}
+            {choice && <div className="rts-rev-actions"><FileButton variant="primary" compact onClick={() => { setChoice(null); setStep(v => v + 1); }}>{step + 1 === qs.length ? 'شوف النتيجة' : 'السؤال اللي بعده'}</FileButton></div>}
+        </div>
+    </FileCard>;
+}
+
+// The screen behind a level's جرامر button: every rule of that level, each one a button with its
+// name. The rules are the same ones that sit between the days, so nothing is listed twice.
+function GrammarListCard({ level, onBack }: { level: Level; onBack: () => void }) {
+    const [openId, setOpenId] = useState<string | null>(null);
+    const [exam, setExam] = useState(false);
+    const rules = rulesOf(level);
+    const open = openId ? ruleById(openId) : null;
+    if (open && exam) return <FileCard lang="ar" dir="rtl">
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Group label={level} heading="امتحان القاعدة">
+            <GrammarExamBody rule={open} onBack={() => setExam(false)} />
+        </Group>
+    </FileCard>;
+    if (open) return <FileCard lang="ar" dir="rtl">
+        <div className="rts-backrow"><BackButton onClick={() => setOpenId(null)} /></div>
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title={open.title} intro={open.intro} />
+        <Group label={level} heading="الشرح والفيديو">
+            <GrammarRuleBlock rule={open} onExam={() => setExam(true)} />
+        </Group>
+    </FileCard>;
+    return <FileCard lang="ar" dir="rtl">
+        <div className="rts-backrow"><BackButton onClick={onBack} /></div>
+        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
+        <Header title={'جرامر ' + lvlName(level)} intro="كل قواعد المستوى ده في مكان واحد، بنفس ترتيب الأيام. القاعدة بتظهر كمان بين الأيام في مكانها جوه المستوى." />
+        <Group label="القواعد" heading="اختار القاعدة">
+            <div className="rts-gr-topics">
+                {rules.map(r => <div key={r.id} className={`rts-gr-topic${r.ready ? ' is-ready' : ''}`}>
+                    <span className="rts-gr-name">{r.title}</span>
+                    <span className="rts-gr-after">بعد يوم {r.afterDay}</span>
+                    {r.ready
+                        ? <FileButton variant="primary" compact onClick={() => setOpenId(r.id)}>افتح</FileButton>
+                        : <span className="rts-gr-soon">قريب</span>}
+                </div>)}
+            </div>
+        </Group>
+    </FileCard>;
+}
+
+function LevelPicker({ onPick, audioOff, onAudioToggle, startAtIntro = true, lastDay, cloud, wrong, onAddWord }: { onPick: (l: Level, startDay?: number) => void; audioOff: boolean; onAudioToggle: () => void; startAtIntro?: boolean; lastDay?: Record<Level, number>; cloud: Cloud; wrong: Record<string, number>; onAddWord: (en: string, ar: string) => void }) {
     const [testing, setTesting] = useState(false);
     const [intro, setIntro] = useState(startAtIntro);
-    if (intro) return <LevelIntro onNext={() => setIntro(false)} audioOff={audioOff} onAudioToggle={onAudioToggle} />;
+    const [gate, setGate] = useState(false);
+    const [grammarLevel, setGrammarLevel] = useState<Level | null>(null);
+    const [otherLevel, setOtherLevel] = useState<Level | null>(null);
+    const [offer, setOffer] = useState<{ l: Level; startDay?: number; seg: Seg; words: QuizWord[]; count: number } | null>(null);
+    const [reviewing, setReviewing] = useState(false);
+    // A fresh start asks first whether he wants the warm-up; anything else goes straight in.
+    const pick = (l: Level, startDay?: number) => {
+        const seg = prevSegment(l, startDay);
+        if (seg) {
+            const words = rankWords(segWords(seg), wrong || {});
+            // The number in the question is what the review really carries: the words of the
+            // stretch that the passages actually use, so the promise matches what he gets.
+            const count = reviewCount(seg, words);
+            if (count >= 4) { setOffer({ l, startDay, seg, words, count }); setReviewing(false); return; }
+        }
+        onPick(l, startDay);
+    };
+    if (intro) return <LevelIntro onNext={() => { setIntro(false); if (CAN_SIGN_IN && !cloud.uid && !cloud.skipped) setGate(true); }} audioOff={audioOff} onAudioToggle={onAudioToggle} />;
+    if (gate && CAN_SIGN_IN) return <SignInGate cloud={cloud} onDone={() => setGate(false)} />;
+    if (grammarLevel) return <GrammarListCard level={grammarLevel} onBack={() => setGrammarLevel(null)} />;
+    if (otherLevel) return <OtherScreen level={otherLevel} onBack={() => setOtherLevel(null)} />;
+    if (offer && reviewing) return <ReviewScreen seg={offer.seg} words={offer.words} onAddWord={onAddWord}
+        onDone={() => { const o = offer; setOffer(null); setReviewing(false); onPick(o.l, o.startDay); }} />;
+    if (offer) return <ReviewOfferCard seg={offer.seg} count={offer.count}
+        onReview={() => setReviewing(true)}
+        onSkip={() => { const o = offer; setOffer(null); onPick(o.l, o.startDay); }} />;
     if (testing) return <FileCard lang="ar" dir="rtl">
         <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title="اختبار المستوى" intro={`${TEST_Q.length} سؤال معنى، من كل المستويات، حوالي 3 دقايق. النتيجة تقترح مستوى وتقدر تغيّرها.`} />
         <Group label="الاختبار" heading="اختار معنى الكلمة">
-            <LevelTest onBack={() => setTesting(false)} onDone={(l, mid) => onPick(l, mid ? midDay(l) : 1)} />
+            <LevelTest onBack={() => setTesting(false)} onDone={(l, mid) => pick(l, mid ? midDay(l) : 1)} />
         </Group>
     </FileCard>;
     return <FileCard lang="ar" dir="rtl">
@@ -1025,17 +2130,37 @@ function LevelPicker({ onPick, audioOff, onAudioToggle, startAtIntro = true, las
                     const info = LEVEL_INFO[l];
                     const open = info.ready;
                     return <div className="rts-level-card" key={l}>
-                        <div className="rts-level-top"><b className="rts-level-name">{l}</b><span className="rts-level-meta">{info.words} كلمة · {info.days} يوم</span></div>
+                        <div className="rts-level-top"><b className="rts-level-name">{lvlName(l)}</b><span className="rts-level-meta">{info.words} كلمة · {info.days} يوم</span></div>
                         <p className="rts-level-desc">{info.desc}</p>
                         {open
-                            ? <div className="rts-level-actions">
-                                <FileButton variant="primary" compact onClick={() => onPick(l)}>{(lastDay?.[l] ?? 1) > 1 ? `كمّل من يوم ${lastDay?.[l]}` : 'من الأول'}</FileButton>
-                                {info.built >= midDay(l) && <FileButton variant="secondary" compact onClick={() => onPick(l, midDay(l))}>من النص (يوم {midDay(l)})</FileButton>}
+                            ? <div className="rts-level-halves">
+                                <div className="rts-level-actions">
+                                    <FileButton variant="primary" compact onClick={() => { if ((lastDay?.[l] ?? 1) > 1) onPick(l); else pick(l); }}>{(lastDay?.[l] ?? 1) > 1 ? `كمّل من يوم ${lastDay?.[l]}` : 'من الأول'}</FileButton>
+                                    <FileButton variant="secondary" compact onClick={() => setGrammarLevel(l)}>جرامر النص الأول</FileButton>
+                                </div>
+                                {info.built >= midDay(l) && <div className="rts-level-actions">
+                                    <FileButton variant="secondary" compact onClick={() => pick(l, midDay(l))}>من النص (يوم {midDay(l)})</FileButton>
+                                    <FileButton variant="secondary" compact onClick={() => setGrammarLevel(l)}>جرامر النص التاني</FileButton>
+                                </div>}
+                                <div className="rts-level-actions">
+                                    <FileButton variant="secondary" compact onClick={() => setOtherLevel(l)}>أخرى</FileButton>
+                                </div>
                             </div>
                             : <p className="rts-level-soon">قريب</p>}
                     </div>;
                 })}
             </div>
+        </Group>
+        <Group label="حسابك" heading="تزامن التقدم">
+            {!CAN_SIGN_IN
+                ? <p className="rts-hint">تسجيل الدخول بيتفعّل على لينك الصفحة الأساسي، وهناك تقدمك بيتحفظ في حسابك كمان. من هنا كل حاجة شغالة وتقدمك محفوظ على الجهاز ده.</p>
+                : cloud.uid
+                    ? <p className="rts-hint">مسجل دخول: <bdi dir="ltr">{cloud.email}</bdi>. تقدمك بيتزامن مع حسابك.</p>
+                    : <p className="rts-hint">من غير حساب، تقدمك محفوظ على الجهاز ده بس. لو سجلت دخول، بيتحفظ في حسابك كمان.</p>}
+            {CAN_SIGN_IN && cloud.error && <p className="rts-note" role="status">{cloud.error}</p>}
+            {CAN_SIGN_IN && cloud.uid && <div className="rts-level-actions">
+                <FileButton variant="secondary" compact onClick={cloud.signOut}>تسجيل الخروج</FileButton>
+            </div>}
         </Group>
     </FileCard>;
 }
@@ -1044,12 +2169,14 @@ function AppInner({ store }: { store: Store }) {
     const { data, setData, setLevel, saved } = store;
     const level = data.level ?? null;
     const days = level ? (TRACKS[level] ?? []) : [];
+    // The rule's own exam opens over the rule, and closes back onto it.
+    const [grExam, setGrExam] = useState(false);
     const [audioPref, setAudioPref] = useLocalState<{ off?: boolean }>('rts.v2.audio', {});
     const audioOff = !!audioPref.off;
     // Read during render so the clips that mount with this screen already know the choice.
     setWarmEnabled(!audioOff);
     const toggleAudio = () => setAudioPref({ off: !audioOff });
-    const NAV = useMemo(() => buildNav(days), [days]);
+    const NAV = useMemo(() => buildNav(days, level as Level), [days, level]);
     const [sel, setSel] = useState('d1');
     const [leftLevel, setLeftLevel] = useState(false);
     const [revMsg, setRevMsg] = useState('');
@@ -1110,6 +2237,19 @@ function AppInner({ store }: { store: Store }) {
     // saved list.
     material.forEach(m => { if (carriedBy[m.level]) partsPool([m]).forEach(w => knownSet.add(w.en.toLowerCase())); });
     const markKnown = (w: string) => edit(d => ({ ...d, known: Array.from(new Set([...(d.known || []), w.toLowerCase()])) }));
+    // "عارفها" keeps the word where it is and files the sentence written for it into his own
+    // words, which is the sub-words counter. A word he already has just becomes his own and
+    // keeps the sentence; nothing about the passage, its audio or the quizzes changes.
+    const saveSub = (w: string, ar: string, s: string) => {
+        markKnown(w);
+        edit(d => {
+            const key = w.toLowerCase();
+            const at = d.words.findIndex(x => x.en.toLowerCase() === key);
+            if (at >= 0) return { ...d, words: d.words.map((x, i) => i === at ? { ...x, own: true, ar: x.ar || ar, s: s || x.s } : x) };
+            if (d.words.length >= MAX_WORDS) return d;
+            return { ...d, words: [{ id: d.next, en: w, ar, uses: 0, own: true, s }, ...d.words], next: d.next + 1 };
+        });
+    };
     const addDayWords = (dayNo: number) => setData(prev => {
         const done = prev.autoDays || [];
         if (done.includes(dayNo)) return prev;
@@ -1208,7 +2348,7 @@ function AppInner({ store }: { store: Store }) {
         });
         if (!already) addDayWords(n);
     };
-    const pickNav = (key: string) => { setSel(key); setOxTap(null); setRevMsg(''); edit(d => ({ ...d, sel: key })); };
+    const pickNav = (key: string) => { setSel(key); setOxTap(null); setRevMsg(''); setGrExam(false); edit(d => ({ ...d, sel: key })); };
     const markReview = (w: string, kind: 'known' | 'unknown') => edit(d => {
         const cur = d.review[sel] ?? { known: [], unknown: [] };
         const known = cur.known.filter(x => x !== w);
@@ -1264,18 +2404,55 @@ function AppInner({ store }: { store: Store }) {
     const lastDay: Record<Level, number> = {
         A1: lastDayOf(store.all.A1), A2: lastDayOf(store.all.A2),
         B1: lastDayOf(store.all.B1), B2: lastDayOf(store.all.B2),
+        C1: lastDayOf(store.all.C1),
     };
     const goBack = () => { setLeftLevel(true); setLevel(null); };
-    if (!level || !days.length) return <LevelPicker onPick={(l, startDay) => setLevel(l, startDay)} startAtIntro={!leftLevel} lastDay={lastDay} audioOff={audioOff} onAudioToggle={toggleAudio} />;
+    // Words he marked as not known, across every level, so the warm-up can put his own mistakes first.
+    const wrongCounts: Record<string, number> = {};
+    (['A1', 'A2', 'B1', 'B2', 'C1'] as Level[]).forEach(lv => {
+        const rev = (store.all[lv] && store.all[lv].review) || {};
+        Object.keys(rev).forEach(k => (rev[k] && rev[k].unknown ? rev[k].unknown : []).forEach(w => { wrongCounts[w] = (wrongCounts[w] || 0) + 1; }));
+    });
+    // The review of the stretch he is standing on, offered again from inside the level so tapping لا
+    // once does not close the door on it.
+    const [rev, setRev] = useState<{ seg: Seg; words: QuizWord[]; count: number } | null>(null);
+    const [revStage, setRevStage] = useState<'offer' | 'review'>('offer');
+    const prevSeg = level ? prevSegment(level, data.mid ? midDay(level) : 1) : null;
+    // The warm-up only exists where there is a passage to carry it, so the button stays out of the
+    // bar when there is nothing to open instead of sitting there doing nothing.
+    const prevWords = useMemo(() => (prevSeg ? rankWords(segWords(prevSeg), wrongCounts) : []), [prevSeg?.level, prevSeg?.label]);
+    const prevCount = prevSeg ? reviewCount(prevSeg, prevWords) : 0;
+    const openPrevReview = () => {
+        if (!prevSeg || prevCount < 4) return;
+        setRev({ seg: prevSeg, words: prevWords, count: prevCount });
+        setRevStage('offer');
+    };
+    if (!level || !days.length) return <LevelPicker onPick={(l, startDay) => setLevel(l, startDay)} startAtIntro={!leftLevel} lastDay={lastDay} audioOff={audioOff} onAudioToggle={toggleAudio} cloud={store.cloud} wrong={wrongCounts} onAddWord={(en, ar) => addWord(en, ar)} />;
+    if (rev && revStage === 'review') return <ReviewScreen seg={rev.seg} words={rev.words} onAddWord={(en, ar) => addWord(en, ar)}
+        onDone={() => { setRev(null); setRevStage('offer'); }} />;
+    if (rev) return <ReviewOfferCard seg={rev.seg} count={rev.count}
+        onReview={() => setRevStage('review')}
+        onSkip={() => { setRev(null); setRevStage('offer'); }} />;
+    // No account, no studying: a browser that still holds a chosen level from before is stopped
+    // here rather than walking straight past the sign-in step.
+    if (CAN_SIGN_IN && !store.cloud.uid && !store.cloud.skipped) return store.cloud.checking ? <CheckingCard /> : <SignInGate cloud={store.cloud} onDone={() => {}} />;
 
     const active = NAV.find(x => x.key === sel) ?? NAV[0];
     const day = days.find(d => d.n === active.from) ?? days[0];
     const dayWords = day.passages.reduce((s, p) => s + p.targets.length, 0);
+    // The review passage for this day: words he met 3, 7 and 14 days back, inside the day he is
+    // already on. It adds no day and none of its words count towards the day's new words.
+    // B2 was merged from two parts: its second half keeps the passages written for part two, which
+    // still sit under the old key, shifted by the 20 days that came before them.
+    const spaced = level
+        ? (SPACED[level]?.[String(day.n)] ?? (level === 'B2' && day.n > 20 ? SPACED['B2B']?.[String(day.n - 20)] : undefined))
+        : undefined;
     const daySizes = days.map(d => d.passages.reduce((n, p) => n + p.targets.length, 0));
     const dayMin = Math.min(...daySizes), dayMax = Math.max(...daySizes);
     const dayRange = dayMin === dayMax ? String(dayMax) : `${dayMin} لـ ${dayMax}`;
     const isMonth = active.type === 'month';
     const isReview = active.type === 'review';
+    const grammarRule = active.type === 'grammar' && active.rule ? ruleById(active.rule) : null;
     const revState = data.review[active.key] ?? { known: [], unknown: [] };
     const revGroups = isReview
         ? days.filter(d => d.n >= active.from && d.n <= active.to).map(d => ({
@@ -1284,11 +2461,13 @@ function AppInner({ store }: { store: Store }) {
         }))
         : [];
     const revWords = revGroups.flatMap(g => g.words);
-    const consolBlock = isReview ? CONSOL.find(c => c.after === active.to && (!c.level || c.level === level)) : undefined;
+    // A merged level can carry two consolidation blocks on the same day boundary, one for each
+    // half's words, so every matching block is used instead of only the first.
+    const consolBlocks = isReview ? CONSOL.filter(c => c.after === active.to && (!c.level || c.level === level)) : [];
     const consolQs: Record<string, ConsolQ[]> = {};
-    consolBlock?.passages.forEach(cp => { if (cp.qs && cp.qs.length) consolQs[cp.id] = cp.qs; });
+    consolBlocks.forEach(b => b.passages.forEach(cp => { if (cp.qs && cp.qs.length) consolQs[cp.id] = cp.qs; }));
     const consolPassages: OxPassage[] = isReview
-        ? (consolBlock?.passages ?? []).map(cp => {
+        ? consolBlocks.flatMap(b => b.passages).map(cp => {
             const ar: Record<string, string> = {};
             revGroups.forEach(g => g.words.forEach(w => { ar[w.en.toLowerCase()] = w.ar; }));
             const present = (cp.text.toLowerCase().match(/[a-z']+/g) ?? []).filter(t => ar[t]);
@@ -1337,10 +2516,6 @@ function AppInner({ store }: { store: Store }) {
     const carriedLevels = LEVEL_ORDER.filter(l => carriedBy[l]);
     const carriedWords = Math.max(0, taken - studiedWords);
     const dayDone = doneDays.includes(day.n);
-    const nextLevel = PATH.find(p => p.from > mastered);
-    const pathText = nextLevel
-        ? `${mastered} كلمة خلصتها. باقي ${nextLevel.from - mastered} على علامة ${nextLevel.level}.`
-        : `${mastered} كلمة خلصتها. وصلت آخر علامة.`;
     const sorted = [...data.words].sort((a, b) => Number(a.uses >= TARGET) - Number(b.uses >= TARGET));
 
     const pastedWord = tapped ? pastedMeaning(tapped) : null;
@@ -1353,11 +2528,12 @@ function AppInner({ store }: { store: Store }) {
             title={`مذاكرتي: ${dayRange} كلمة كل يوم`}
             fact={off ? 'السبت: يوم راحة' : `${DAY_NAMES[today.wd]}: ${FOCUS[today.wd]}`}
             factKnown={!off}
-            intro={`كل يوم ${dayRange} كلمة في 3 قطع قصيرة. الكلمات اللي عليها خلفية هي كلمات اليوم، واضغط على أي كلمة تشوف معناها بالمصري. عدّاد الخمس استخدامات هو اللي بيثبّت الكلمة.`}
+            intro={`كل يوم ${dayRange} كلمة في 3 لـ 4 قطع قصيرة. الكلمات اللي عليها خلفية هي كلمات اليوم، واضغط على أي كلمة تشوف معناها بالمصري، والمعنى بيفضل على الشاشة وانت بتنزل في القطعة لحد ما تدوس خلاص. عدّاد الخمس استخدامات هو اللي بيثبّت الكلمة.`}
         />
 
         <div className="rts-levelbar">
-            <span className="rts-levelchip">مستوى {level}</span>
+            <span className="rts-levelchip">مستوى {lvlName(level)}</span>
+            {prevSeg && prevCount >= 4 && <button type="button" className="rts-levelswitch" onClick={openPrevReview}>مراجعة النص اللي فات</button>}
             <button type="button" className="rts-levelswitch" onClick={() => setLevel(null)}>تغيير المستوى</button>
         </div>
         {gate && <div className="rts-done-card">
@@ -1378,15 +2554,15 @@ function AppInner({ store }: { store: Store }) {
             onLater={() => setData(d => ({ ...d, carryLater: true }))}
         />}
         {allDone && !tests.half2 && <div className="rts-done-card">
-            <p className="rts-done-hero">خلصت أيام {level} كلها. قبل ما المستوى يتحسب خلص، اختبار على كلمات النص التاني.</p>
+            <p className="rts-done-hero">خلصت أيام {lvlName(level)} كلها. قبل ما المستوى يتحسب خلص، اختبار على كلمات النص التاني.</p>
             <TestGate key={'half2-' + level} title={'اختبار النص التاني من ' + level} words={half2Pool} count={HALF_QUESTIONS} onPass={() => passTest('half2')} />
         </div>}
         {allDone && tests.half2 && !tests.level && <div className="rts-done-card">
-            <p className="rts-done-hero">دور اختبار المستوى كله: {levelPool.length} كلمة من أيام {level} كلها.</p>
-            <TestGate key={'level-' + level} title={'اختبار مستوى ' + level} words={levelPool} count={LEVEL_QUESTIONS} onPass={() => passTest('level')} />
+            <p className="rts-done-hero">دور اختبار المستوى كله: {levelPool.length} كلمة من أيام {lvlName(level)} كلها.</p>
+            <TestGate key={'level-' + level} title={'اختبار مستوى ' + lvlName(level)} words={levelPool} count={LEVEL_QUESTIONS} onPass={() => passTest('level')} />
         </div>}
         {allDone && tests.half2 && tests.level && !tests.cum && hasCum && <div className="rts-done-card">
-            <p className="rts-done-hero">آخر اختبار: تراكمي من {LEVEL_ORDER.slice(0, levelIdx + 1).join(' و ')} مع بعض.</p>
+            <p className="rts-done-hero">آخر اختبار: تراكمي من {LEVEL_ORDER.slice(0, levelIdx + 1).map(lvlName).join(' و ')} مع بعض.</p>
             <TestGate key={'cum-' + level} title={'اختبار تراكمي'} words={cumPool} count={CUM_QUESTIONS} onPass={() => passTest('cum')} />
         </div>}
         {allDone && tests.half2 && tests.level && (tests.cum || !hasCum) && <LevelDone level={level} days={days.length} ownWords={ownWords} words={days.reduce((n, d) => n + d.passages.reduce((m, p) => m + p.targets.length, 0), 0)} startedAt={data.startedAt} finishedAt={data.finishedAt} onNext={l => setLevel(l, 1)} />}
@@ -1439,7 +2615,7 @@ function AppInner({ store }: { store: Store }) {
                 <span className="rts-own-num" dir="ltr">{ownWords}</span>
                 <span className="rts-own-unit">برّه الـ{PAGE_WORDS}</span>
             </div>
-            <p className="rts-taken-note">بيتحسب من الأيام اللي علّمتها خلصت، في المستويات الأربعة كلها. الأيام فيها {TRACK_WORDS} كلمة، و{EXTRA_WORDS} كلمة زيادة في قسم الكلمات الإضافية في آخر كل مستوى.</p>
+            <p className="rts-taken-note">بيتحسب من الأيام اللي علّمتها خلصت، في المستويات كلها. الأيام فيها {TRACK_WORDS} كلمة.</p>
             <p className="rts-taken-extra">دول القايمة الأساسية. كلماتك من عندك بتتحسب لوحدها، ومش جوه الـ{PAGE_WORDS}.</p>
             <p className="rts-taken-point">لو عايز امتحان شامل يحدد مستواك بدقة انزل في <span className="rts-nw">آخر الصفحة 👇</span></p>
             {carriedWords > 0 && <div className="rts-taken-tags">
@@ -1483,7 +2659,7 @@ function AppInner({ store }: { store: Store }) {
         </Group>
 
         <Group label="أيام أكسفورد" heading={`${dayRange} كلمة في اليوم`}>
-            <p className="rts-hint">{days.length} يوم، كل يوم {dayRange} كلمة مختلفة على 3 قطع قصيرة، ومفيش قطعة بتتكرر في يوم تاني. الأيام مرتبة من الأسهل للأصعب، والكلمات اللي عليها خلفية هي كلمات اليوم. وبعد كل 5 أيام في مراجعة: قطع كبيرة من كلمات الخمس أيام + امتحان. ولما نكمل {days.length} يوم هيبقى في مراجعة شاملة وامتحان على المستوى كله.</p>
+            <p className="rts-hint">{days.length} يوم، كل يوم {dayRange} كلمة مختلفة على 3 لـ 4 قطع قصيرة، ومفيش قطعة بتتكرر في يوم تاني. الأيام مرتبة من الأسهل للأصعب، والكلمات اللي عليها خلفية هي كلمات اليوم. وبعد كل 5 أيام في مراجعة: قطع كبيرة من كلمات الخمس أيام + امتحان. ولما نكمل {days.length} يوم هيبقى في مراجعة شاملة وامتحان على المستوى كله.</p>
             <div className="rts-days" role="group" aria-label="أيام القطع">
                 {NAV.map(it => {
                     const locked = gate && it.from > half;
@@ -1491,13 +2667,17 @@ function AppInner({ store }: { store: Store }) {
                         key={it.key}
                         type="button"
                         disabled={locked}
-                        className={['rts-day', it.type === 'review' ? 'is-rev' : '', it.key === active.key ? 'is-on' : '', locked ? 'is-locked' : ''].filter(Boolean).join(' ')}
+                        className={['rts-day', it.type === 'review' ? 'is-rev' : '', it.type === 'grammar' ? 'is-gr' : '', it.key === active.key ? 'is-on' : '', locked ? 'is-locked' : ''].filter(Boolean).join(' ')}
                         aria-pressed={it.key === active.key}
                         onClick={() => pickNav(it.key)}
                     >{it.label}{it.type === 'day' && doneDays.includes(it.from) ? ' ✓' : ''}</button>;
                 })}
             </div>
-            {isMonth
+            {grammarRule
+                ? (grExam
+                    ? <GrammarExamBody rule={grammarRule} onBack={() => setGrExam(false)} />
+                    : <GrammarRuleBlock rule={grammarRule} onExam={() => setGrExam(true)} />)
+                : isMonth
                 ? <Callout title="مراجعة الشهر لسه" tone="note">المراجعة الشاملة والامتحان على المستوى كله هيتفتحوا لما نكمل {days.length} يوم. لحد ساعتها خليك على الأيام والمراجعات اللي بعد كل 5 أيام: قطع كبيرة من كلماتك + امتحان.</Callout>
                 : isReview
                 ? <ReviewBlock
@@ -1525,17 +2705,32 @@ function AppInner({ store }: { store: Store }) {
                             <li>٣. بعد كده اختبر نفسك.</li>
                         </ul>
                     </div>}
-                    {day.passages.map(p => { const eff = applyKnown(p, knownSet); return <OxCard
+                    {spaced && <div className="rts-spaced">
+                        <div className="rts-spaced-head">
+                            <span className="rts-spaced-title">مراجعة كلمات من أيام فاتت</span>
+                            <span className="rts-spaced-note">قطعة زيادة، مش من كلمات النهاردة</span>
+                        </div>
+                        <p className="rts-hint">الكلمات اللي فيها كلها من أيام فاتت (3 و7 و14 يوم لورا)، عشان ترجعلك تاني. مش محسوبة في كلمات اليوم.</p>
+                        <OxCard
+                            key={spaced.id}
+                            p={spaced}
+                            onKnow={saveSub}
+                            inlineAr={level === 'A1'}
+                            tapped={oxTap && oxTap.pid === spaced.id ? oxTap.word : null}
+                            onTap={w => setOxTap(w ? { pid: spaced.id, word: w } : null)}
+                            onAdd={(w, a) => addWord(w, a)}
+                        />
+                    </div>}
+                    {day.passages.map(p => <OxCard
                         key={p.id}
-                        p={eff.p}
-                        p0={p}
-                        changed={eff.changed}
-                        onKnow={markKnown}
+                        p={p}
+                        qs={PASSAGE_QS[p.id]}
+                        onKnow={saveSub}
                         inlineAr={level === 'A1'}
                         tapped={oxTap && oxTap.pid === p.id ? oxTap.word : null}
                         onTap={w => setOxTap(w ? { pid: p.id, word: w } : null)}
                         onAdd={(w, a) => addWord(w, a)}
-                    />; })}
+                    />)}
                     <div className="rts-done">
                         <span className="rts-done-q">خلصت اليوم ده؟</span>
                         <FileButton variant={dayDone ? 'secondary' : 'primary'} compact onClick={() => toggleDone(day.n)}>{dayDone ? 'شيل علامة اليوم' : 'علّم اليوم كخلص'}</FileButton>
@@ -1609,6 +2804,7 @@ function AppInner({ store }: { store: Store }) {
                                 {w.ar && <span className="rts-ar">{w.ar}</span>}
                                 {done && <span className="rts-badge">خلصت</span>}
                             </div>
+                            {w.s && <p className="rts-word-sentence" dir="ltr" lang="en">{w.s}</p>}
                             <div className="rts-word-meter">
                                 <Meter n={w.uses} total={TARGET} />
                                 <span className="rts-count">{done ? '5 من 5' : `${w.uses} من ${TARGET}`}</span>
@@ -1622,22 +2818,6 @@ function AppInner({ store }: { store: Store }) {
                     })}
                 </div>}
             <Callout title="اضغط بأمانة" tone="note">الصفحة مش بتسمعك. اضغط "استخدمتها بصوتي" بس لما تقول الكلمة فعلاً في جملة من عندك.</Callout>
-        </Group>
-
-        <Group label="المسار" heading="مسارك في الكلمات">
-            <Paragraph>{pathText}</Paragraph>
-            <ol className="rts-path">
-                {PATH.map(p => {
-                    const reached = mastered >= p.from;
-                    const current = reached && (!PATH.find(q => q.from > p.from && mastered >= q.from));
-                    return <li key={p.level} className={current ? 'rts-node is-current' : reached ? 'rts-node is-reached' : 'rts-node'}>
-                        <span className="rts-level-tag" dir="ltr">{p.level}</span>
-                        <span className="rts-node-text">{p.from === 0 ? 'البداية' : `${p.from} كلمة خلصتها`}</span>
-                        {current && <span className="rts-here">انت هنا</span>}
-                    </li>;
-                })}
-            </ol>
-            <Callout title="مهم تعرفه" tone="warning">العلامات دي أرقام حطيتها أنا للتحفيز. مش درجة رسمية ولا اختبار مستوى. مستواك الحقيقي بيتقاس باختبار EF SET.</Callout>
         </Group>
 
         <AudioToggle off={audioOff} onToggle={toggleAudio} />

@@ -148,3 +148,55 @@ export function play(key: string, onStart: () => void, onEnd: () => void, onFail
         },
     };
 }
+
+/**
+ * Play one stretch of a clip: the sentence-by-sentence player for shadowing. The clip is the
+ * same recorded passage the page already ships, so nothing here uses the device voice. The
+ * speed is the clip's own playback rate, and a loop repeats the same stretch until it is stopped.
+ */
+export function playRange(key: string, from: number, to: number, rate: number, loop: boolean, onStart: () => void, onEnd: () => void, onFail: () => void): Player {
+    let stopped = false;
+    let started = false;
+    let audio: HTMLAudioElement | null = null;
+    let tick = 0;
+    const stall = window.setTimeout(() => {
+        if (stopped || started) return;
+        stopped = true;
+        try { audio?.pause(); } catch { /* ignore */ }
+        onFail();
+    }, 12000);
+    const clear = () => { window.clearTimeout(stall); if (tick) { window.clearInterval(tick); tick = 0; } };
+    const start = async () => {
+        const url = await load(key);
+        if (stopped) return;
+        if (!url) { clear(); onFail(); return; }
+        const a = new Audio(url);
+        audio = a;
+        a.playbackRate = rate;
+        try { (a as HTMLAudioElement & { preservesPitch?: boolean }).preservesPitch = true; } catch { /* older browsers */ }
+        const seek = () => { try { a.currentTime = from; } catch { /* the clip is not seekable yet */ } };
+        if (a.readyState >= 1) seek(); else a.addEventListener('loadedmetadata', seek, { once: true });
+        tick = window.setInterval(() => {
+            if (stopped) return;
+            if (a.currentTime >= to - 0.03) {
+                if (loop) seek();
+                else { a.pause(); clear(); onEnd(); }
+            }
+        }, 60);
+        a.addEventListener('playing', () => { if (!stopped) { started = true; window.clearTimeout(stall); onStart(); } }, { once: true });
+        a.addEventListener('error', () => { if (!stopped) { clear(); onFail(); } }, { once: true });
+        try {
+            await a.play();
+        } catch {
+            if (!stopped) { clear(); onFail(); }
+        }
+    };
+    void start();
+    return {
+        stop: () => {
+            stopped = true;
+            clear();
+            try { audio?.pause(); } catch { /* ignore */ }
+        },
+    };
+}

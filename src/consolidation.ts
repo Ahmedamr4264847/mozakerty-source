@@ -2270,5 +2270,1420 @@ export const CONSOL: ConsolBlock[] = [
         ]
       }
     ]
-  }
+  },
+  {
+    "after": 25,
+    "from": 21,
+    "to": 25,
+    "level": "B2",
+    "passages": [
+      {
+        "id": "b2bc5p1",
+        "title": "التقديم على الشغل + الشركة والأرقام",
+        "text": "The company opened its hiring in March and every applicant sent a short letter before the deadline. They wanted a skilled worker, not a famous one, because a good recruit learns the language of the office in a month. The workforce is young, and the workplace has a small kitchen and a garden. A new badge is printed for every person, and the placement of the desk follows the membership of the team. The investor looked at the asset list before he signed. The revenue of the last year was good, but inflation made every cost higher, and the mortgage on the building took the rest. Trading stopped for a week in March. The margin is small, and any bill that can exceed it is an excessive risk, so the board checks the equivalent of one month of sales before it decides.",
+        "qs": [
+          {
+            "q": "What did every applicant send?",
+            "opts": [
+              "A short letter",
+              "A photo",
+              "A form only",
+              "A phone call"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What did the investor look at first?",
+            "opts": [
+              "The asset list",
+              "The building",
+              "The staff",
+              "The tax"
+            ],
+            "a": 0
+          },
+          {
+            "q": "How long does a good recruit need to learn the language of the office?",
+            "opts": [
+              "A week",
+              "A year",
+              "Two days",
+              "A month"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc5p2",
+        "title": "المدينة والبناء + ورق واتهامات",
+        "text": "The plan will restore the old harbor and rebuild the terminal before the summer. The infrastructure of the lane behind the market is older than the framework of the new buildings, and the installation of new pipes will take a month. A monument near the shore will stay where it is, and the stone wall along the water will be repaired with the same material. The contract needs a signature on every page to be valid, and one exception is written in the terms: a verbal promise does not count. The lawyer says the case is not a conspiracy; it is a bias that nobody wrote down. A racist comment in the office is not a crime, but it can exclude a person from the team, and a racial joke in a meeting is still a racial joke.",
+        "qs": [
+          {
+            "q": "What will be rebuilt before the summer?",
+            "opts": [
+              "The terminal",
+              "The market",
+              "The school",
+              "The monument"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Where does the contract need a signature?",
+            "opts": [
+              "On every page",
+              "On the last page only",
+              "In the terms",
+              "Nowhere"
+            ],
+            "a": 0
+          },
+          {
+            "q": "How long will the installation of new pipes take?",
+            "opts": [
+              "A week",
+              "A year",
+              "Two days",
+              "A month"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc5p3",
+        "title": "الجدل + التقديم على الشغل",
+        "text": "The forum on the website became a place of disagreement, and an observer wrote that the whole controversy was about a hidden number. A controversial claim needs more than a rumour. A genuine answer is worth more than a visible one, and a fake smile is easy to spot on camera. The company opened its hiring in March and every applicant sent a short letter before the deadline. They wanted a skilled worker, not a famous one, because a good recruit learns the language of the office in a month. The workforce is young, and the workplace has a small kitchen and a garden. A new badge is printed for every person, and the placement of the desk follows the membership of the team.",
+        "qs": [
+          {
+            "q": "What did the forum become?",
+            "opts": [
+              "A place of disagreement",
+              "A news page",
+              "A shop",
+              "A library"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What did every applicant send?",
+            "opts": [
+              "A short letter",
+              "A photo",
+              "A form only",
+              "A phone call"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What was the controversy about?",
+            "opts": [
+              "A photo",
+              "A film",
+              "A slogan",
+              "A hidden number"
+            ],
+            "a": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "after": 30,
+    "from": 26,
+    "to": 30,
+    "level": "B2",
+    "passages": [
+      {
+        "id": "b2bc10p1",
+        "title": "على المكتب + الأرقام والدراسة",
+        "text": "Every morning I open the same program and click the same icon. The input comes from a phone, and the format of the file has to be right before I insert it into the database. One bug in the old version could delete a whole index, so I keep an attachment of every report in a second folder. The safe mode of the program saves a copy before anything changes. An analyst who measures accurately will tell you that accuracy is not the same as truth. We chose a random group, and the variation between the two halves was small. From these numbers we can derive one conclusion and infer another, but the probability of error stays the same, and the results were consistently the same in three cities.",
+        "qs": [
+          {
+            "q": "Where does the input come from?",
+            "opts": [
+              "A phone",
+              "A printer",
+              "The database",
+              "An index"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What is not the same as truth?",
+            "opts": [
+              "Accuracy",
+              "Variation",
+              "Probability",
+              "The group"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What could one bug do?",
+            "opts": [
+              "Change the format",
+              "Stop the phone",
+              "Open a folder",
+              "Delete a whole index"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc10p2",
+        "title": "الأمراض المزمنة + في الجنينة",
+        "text": "Obesity is not a question of will. Good nutrition with enough protein is cheaper than any treatment, but the immune system answers a bad diet with a disorder nobody expects. Anxiety and addiction often arrive together, and depression and diabetes follow. The body keeps the bill. A palm tree in the garden, a rose by the door, and a jar of honey from the village: that is the whole list of what my grandmother kept. A wolf was seen near the hill last winter, a rat lives under the sink, and a worm in the soil is a good sign. She grows every herb she cooks with, and the spice she buys once a year.",
+        "qs": [
+          {
+            "q": "What is cheaper than any treatment?",
+            "opts": [
+              "Good nutrition",
+              "A pill",
+              "A therapist",
+              "The clinic"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Where is the rose?",
+            "opts": [
+              "By the door",
+              "In the garden",
+              "Under the sink",
+              "Near the hill"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Which two things often arrive together?",
+            "opts": [
+              "Obesity and protein",
+              "Diabetes and nutrition",
+              "Depression and the immune system",
+              "Anxiety and addiction"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc10p3",
+        "title": "في الورشة + على المكتب",
+        "text": "To classify a word you have to clarify what it means first, and to distinguish two ideas you need an example of each. A comprehensive answer is not always a long one. The workshop on Friday gives every student a kit and a prompt, and a peer reads the first draft. Every morning I open the same program and click the same icon. The input comes from a phone, and the format of the file has to be right before I insert it into the database. One bug in the old version could delete a whole index, so I keep an attachment of every report in a second folder. The safe mode of the program saves a copy before anything changes.",
+        "qs": [
+          {
+            "q": "What do you need to distinguish two ideas?",
+            "opts": [
+              "An example of each",
+              "A dictionary",
+              "A long answer",
+              "A peer"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Where does the input come from?",
+            "opts": [
+              "A phone",
+              "A printer",
+              "The database",
+              "An index"
+            ],
+            "a": 0
+          },
+          {
+            "q": "When is the workshop?",
+            "opts": [
+              "On Sunday",
+              "In December",
+              "Every day",
+              "On Friday"
+            ],
+            "a": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "after": 35,
+    "from": 31,
+    "to": 35,
+    "level": "B2",
+    "passages": [
+      {
+        "id": "b2bc15p1",
+        "title": "الهجرة واللجوء + كلمة وحشة",
+        "text": "Immigration from the south doubled in ten years, and every refugee in the camp waits for a hearing. A settler who came in 1948 lives beside an inhabitant whose family never left, and the old colony became a country with a flag. The school is the first place where the two groups integrate, and the diversity of the class is the most normal thing in it: an ethnic name changes nothing in the register. The participation of the parents in the first meeting was the only sign that anything had changed. The comment was nasty, and the joke after it was hilarious, which made it worse. She was furious, and he was eager to explain, desperately trying to be kind. The disappointment in her face was worse than the news, and the silence discouraged him more than any argument. It is easy to disappoint a person who trusts you, and a report like that can terrify a young team.",
+        "qs": [
+          {
+            "q": "What doubled in ten years?",
+            "opts": [
+              "Immigration from the south",
+              "The number of schools",
+              "The camp",
+              "The register"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What made the comment worse?",
+            "opts": [
+              "The joke after it",
+              "The silence",
+              "The report",
+              "The argument"
+            ],
+            "a": 0
+          },
+          {
+            "q": "When did the settler come?",
+            "opts": [
+              "In 1998",
+              "In 2004",
+              "In 1974",
+              "In 1948"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc15p2",
+        "title": "حكاية الجد + الكتاب والمسرح",
+        "text": "Her ancestor came from a village that no longer exists, and the word alien in his papers meant something else then. The whole story is altogether amusing now: a man who could not read an arrow on a sign, and an artwork of his own that hung in a shop for forty years. What is astonishing is that he was athletic at seventy. The book about the bombing was written by a commander who could not name the civilization he destroyed. A comedian and a comic writer made a show of it, and the composer of the music said the piece would comprise three parts. To chop the story into scenes is easy; to live with the certainty of what happened is not.",
+        "qs": [
+          {
+            "q": "Where did her ancestor come from?",
+            "opts": [
+              "A village that no longer exists",
+              "The city",
+              "The coast",
+              "A farm"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Who wrote the book about the bombing?",
+            "opts": [
+              "A commander",
+              "A comedian",
+              "A composer",
+              "A writer"
+            ],
+            "a": 0
+          },
+          {
+            "q": "How long did his artwork hang in a shop?",
+            "opts": [
+              "Ten years",
+              "A year",
+              "Four years",
+              "Forty years"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc15p3",
+        "title": "قبل القطر + الهجرة واللجوء",
+        "text": "The train will depart at six, and the plan is dependent on one bus. The destruction of the old market was the beginning of a long argument. He will devote two years to it with a determination that is distinct from stubbornness. Two people can differ and still be friends; a distant cousin is not a stranger, and noise should not distract you from either. Immigration from the south doubled in ten years, and every refugee in the camp waits for a hearing. A settler who came in 1948 lives beside an inhabitant whose family never left, and the old colony became a country with a flag. The school is the first place where the two groups integrate, and the diversity of the class is the most normal thing in it: an ethnic name changes nothing in the register. The participation of the parents in the first meeting was the only sign that anything had changed.",
+        "qs": [
+          {
+            "q": "When will the train depart?",
+            "opts": [
+              "At six",
+              "At five",
+              "At nine",
+              "At noon"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What doubled in ten years?",
+            "opts": [
+              "Immigration from the south",
+              "The number of schools",
+              "The camp",
+              "The register"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What was the beginning of a long argument?",
+            "opts": [
+              "The bus",
+              "The train",
+              "The plan",
+              "The destruction of the old market"
+            ],
+            "a": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "after": 40,
+    "from": 36,
+    "to": 40,
+    "level": "B2",
+    "passages": [
+      {
+        "id": "b2bc20p1",
+        "title": "قبل الاختبار + توقعات السوق",
+        "text": "Please do not disturb the class during the test. The duration of the dive was forty seconds, and the water was so dull that a dot of colour on the surface was easy to see. A diverse team is more dynamic than a dominant one, and the economics of the project changed dramatically in a year. He firmly believes the forecast, and a follower of his channel believes it twice. A fool with a loud voice is not a leader. The foundation of the house was formerly a shop, and only a fraction of it is fortunate enough to have a garden. The flavor of the bread is the only thing that has not changed.",
+        "qs": [
+          {
+            "q": "How long was the dive?",
+            "opts": [
+              "Forty seconds",
+              "Four minutes",
+              "A minute",
+              "Ten seconds"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Who believes the forecast twice?",
+            "opts": [
+              "A follower of his channel",
+              "He himself",
+              "The fool",
+              "The leader"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Which team is more dynamic?",
+            "opts": [
+              "A dominant one",
+              "A small one",
+              "An old one",
+              "A diverse one"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc20p2",
+        "title": "قصة المدينة + المصنع والماراثون",
+        "text": "The historian stood on his hip, hung the map on a hook, and said the goodness of a city is greatly overrated. Hence the argument about the old market, and hopefully a better plan. The illusion of agreement was the real problem, and the implication was clear to everyone in the room. The factory began to manufacture parts for a marathon in the spring, and the manufacturing line was old. His mate, a mechanic, said the mechanical problem was a small mechanism that nobody could see. They had to invade the storeroom to find it, and the invasion took ten minutes.",
+        "qs": [
+          {
+            "q": "What did the historian hook on the wall?",
+            "opts": [
+              "The map",
+              "His hip",
+              "The plan",
+              "A photo"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What did the factory begin to manufacture?",
+            "opts": [
+              "Parts for a marathon",
+              "Cars",
+              "Mechanisms",
+              "Storerooms"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What is greatly overrated?",
+            "opts": [
+              "The map",
+              "The market",
+              "The agreement",
+              "The goodness of a city"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc20p3",
+        "title": "الكاتب + قبل الاختبار",
+        "text": "A nickel is worth nothing until you have none. The novelist says the obstacle is not the plot but the occupation: he worked nights for years. Nowadays the old opera house is occupied by a market, and the ongoing repairs are the only sign of change. He stays optimistic. Please do not disturb the class during the test. The duration of the dive was forty seconds, and the water was so dull that a dot of colour on the surface was easy to see. A diverse team is more dynamic than a dominant one, and the economics of the project changed dramatically in a year.",
+        "qs": [
+          {
+            "q": "What is the obstacle, according to the novelist?",
+            "opts": [
+              "The occupation",
+              "The plot",
+              "The market",
+              "The repairs"
+            ],
+            "a": 0
+          },
+          {
+            "q": "How long was the dive?",
+            "opts": [
+              "Forty seconds",
+              "Four minutes",
+              "A minute",
+              "Ten seconds"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What occupies the old opera house nowadays?",
+            "opts": [
+              "A theatre",
+              "A school",
+              "Nothing",
+              "A market"
+            ],
+            "a": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "after": 45,
+    "from": 41,
+    "to": 45,
+    "level": "B2",
+    "passages": [
+      {
+        "id": "b2bc25p1",
+        "title": "الاستعراض + ورق النادي",
+        "text": "The orchestra played in the parade in a black outfit, and the packet of tickets was sold overnight. An outstanding player had to overcome a parallel problem: his part-time job at the same hour. Patience is the only skill a conductor cannot teach. The referee signed the registration form and felt relieved. A remarkable resolution followed: the club would reinforce the fence and hold the games. He sent a résumé of two pages for the part-time job there, which was ridiculous and risky at the same time.",
+        "qs": [
+          {
+            "q": "What colour was the outfit?",
+            "opts": [
+              "Black",
+              "White",
+              "Red",
+              "Blue"
+            ],
+            "a": 0
+          },
+          {
+            "q": "Who signed the registration form?",
+            "opts": [
+              "The referee",
+              "The coach",
+              "The player",
+              "The club"
+            ],
+            "a": 0
+          },
+          {
+            "q": "When was the packet of tickets sold?",
+            "opts": [
+              "In a week",
+              "In a month",
+              "At the door",
+              "Overnight"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc25p2",
+        "title": "مباراة الجمهور + الدورة",
+        "text": "The club began to specialize in one position and to specify every move, which was spectacular for the spectator but not for the coach. He could only speculate, and the speculation filled the stands. One bad pass and the water would spill, in spite of the plan, and spoil the evening. He checked the timeline thoroughly, thumb on the phone, because the timing of the tournament mattered. You could trace the old tragedy in the tragic story of the club, and that trait was hard to lose.",
+        "qs": [
+          {
+            "q": "What did the club begin to specialize in?",
+            "opts": [
+              "One position",
+              "Two positions",
+              "Defence",
+              "Attack"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What did he check thoroughly?",
+            "opts": [
+              "The timeline",
+              "The phone",
+              "The club",
+              "The story"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What filled the stands?",
+            "opts": [
+              "Water",
+              "Passes",
+              "Plans",
+              "Speculation"
+            ],
+            "a": 3
+          }
+        ]
+      },
+      {
+        "id": "b2bc25p3",
+        "title": "السفر + الاستعراض",
+        "text": "His visa was refused, and the voting on the appeal was weekly, so he could only wander the airport and whisper to whoever would listen. The wisdom of waiting was the only thing left, and he had to withdraw before the season, with a wrist full of papers. The orchestra played in the parade in a black outfit, and the packet of tickets was sold overnight. An outstanding player had to overcome a parallel problem: his part-time job at the same hour. Patience is the only skill a conductor cannot teach.",
+        "qs": [
+          {
+            "q": "What was refused?",
+            "opts": [
+              "His visa",
+              "His appeal",
+              "His papers",
+              "His season"
+            ],
+            "a": 0
+          },
+          {
+            "q": "What colour was the outfit?",
+            "opts": [
+              "Black",
+              "White",
+              "Red",
+              "Blue"
+            ],
+            "a": 0
+          },
+          {
+            "q": "How often was the voting on the appeal?",
+            "opts": [
+              "Daily",
+              "Monthly",
+              "Once",
+              "Weekly"
+            ],
+            "a": 3
+          }
+        ]
+      }
+    ]
+  },
+{
+  "after": 5,
+  "from": 1,
+  "to": 5,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c5p1",
+      "title": "قضية قديمة وقرار جديد",
+      "text": "The council voted to abolish the old fine, and the amendment passed after a long audit of the courts. The attorney had to authorize the payment, but the accused man on bail refused to amend his statement. The allegation against the officer was an abuse of power, and the paper chose to allege that the academy had covered it up. An adolescent student gave a statement at the assembly, and the advocate for the family asserted that the attendance record was false. The ambassador promised asylum and an assurance of safety, and the administrator was held accountable for the adoption of the new rule.",
+      "qs": [
+        {
+          "q": "What did the amendment pass after?",
+          "opts": [
+            "A long audit of the courts",
+            "A vote in the academy",
+            "A speech by the ambassador",
+            "An adoption"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who refused to amend his statement?",
+          "opts": [
+            "The attorney",
+            "The accused man on bail",
+            "The adolescent student",
+            "The administrator"
+          ],
+          "a": 1
+        },
+        {
+          "q": "What did the advocate for the family assert?",
+          "opts": [
+            "That the attendance record was false",
+            "That the fine was legal",
+            "That the ambassador lied",
+            "That the academy was closed"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c5p2",
+      "title": "مستشفى ومصنع وأرقام",
+      "text": "The hospital had a chronic problem in the ward, and the clinical team had to diagnose a syndrome that looked like an epidemic. A single dose of the injection gave immunity, and the surgical team treated a tumor in the liver before it could infect the blood. The toll was fatal in two cases, and the viral outbreak spread through the intensive care unit. At the same time the factory reported a fiscal loss: earnings fell, a levy hit every commodity, and the auction of its equity brought in a premium. The deficit was substantial, and the taxpayer paid for it.",
+      "qs": [
+        {
+          "q": "What did the clinical team have to diagnose?",
+          "opts": [
+            "A syndrome that looked like an epidemic",
+            "A broken processor",
+            "A fiscal loss",
+            "A tumor in the kidney"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where did the tumor need treatment?",
+          "opts": [
+            "In the liver",
+            "In the kidney",
+            "In the ward",
+            "In the lung"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the auction of the equity bring in?",
+          "opts": [
+            "A premium",
+            "A levy",
+            "A subsidy",
+            "A dividend"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 10,
+  "from": 6,
+  "to": 10,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c10p1",
+      "title": "الخبر والكاميرا",
+      "text": "The columnist wrote a commentary that the commentator had already recorded, and the correspondent sent footage from the border. The ministry refused to disclose the file, but a leak disclosed the figures anyway. A rumor about the debut spread online, and the streaming service reported a denial from the subscriber who had paid for a newsletter subscription. The nominee for the trophy said the lineup of the trio was a comeback, not a solo gig. Reportedly, the credibility of the whole story rested on one document.",
+      "qs": [
+        {
+          "q": "What did the correspondent send?",
+          "opts": [
+            "Footage from the border",
+            "A newsletter",
+            "A trophy",
+            "A denial"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the ministry refuse to do?",
+          "opts": [
+            "Disclose the file",
+            "Record footage",
+            "Send a correspondent",
+            "Buy a subscription"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was the comeback about?",
+          "opts": [
+            "The lineup of the trio",
+            "The border",
+            "The newsletter",
+            "The trophy"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c10p2",
+      "title": "قرار ومحاكمة",
+      "text": "The coalition demanded a referendum before the legislation could take effect, and the mandate from the ballot was narrow. A councilor called the rule unconstitutional, and the legislature argued that the constitution allowed it. The diplomat met the regime to discuss the treaty and the sovereignty of the embassy, and the case fell under the jurisdiction of a judicial body. The ruling came after the testimony of a witness who had to testify twice. The prosecutor asked for a conviction, and the defense answered with an indictment of its own.",
+      "qs": [
+        {
+          "q": "What did the coalition demand before the legislation could take effect?",
+          "opts": [
+            "A referendum",
+            "A treaty",
+            "A verdict",
+            "A testimony"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who called the rule unconstitutional?",
+          "opts": [
+            "A councilor",
+            "The diplomat",
+            "The prosecutor",
+            "A witness"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Why did the witness have to testify twice?",
+          "opts": [
+            "The question does not say why",
+            "Because the judge asked",
+            "Because of the treaty",
+            "Because of the referendum"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 15,
+  "from": 11,
+  "to": 15,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c15p1",
+      "title": "شغل ودراسة وبيت",
+      "text": "The recruitment of personnel went to a delegate who could supervise the roster, and the supervisor had to appoint a contractor for the tenure of the new post. A freshman and a sophomore both needed tuition and guidance, so the educator assigned a mentor and a counselor. The excellence of the program was exceptional, and the mature student enrolled without a spouse or parental support. In the nursery an infant was beloved by a widow who worked as a companion, and her loyalty was mutual. The landlord asked the tenant for a deposit on the residence in the suburban street.",
+      "qs": [
+        {
+          "q": "Who had to appoint a contractor?",
+          "opts": [
+            "The supervisor",
+            "The freshman",
+            "The mentor",
+            "The tenant"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the freshman and the sophomore both need?",
+          "opts": [
+            "Tuition and guidance",
+            "A contractor",
+            "A deposit",
+            "A roster"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who asked the tenant for a deposit?",
+          "opts": [
+            "The landlord",
+            "The widow",
+            "The educator",
+            "The delegate"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c15p2",
+      "title": "حافلة ومخزن وشعور",
+      "text": "The municipal plan put an intersection beside the transit stop, where a carriage waited to carry cargo from the warehouse to the fleet. A vessel at the dock unloaded a catalog that listed every item in the inventory, and the booking was handled with care. The coordination of the whole setup was operational and timely, and the reliability of the processing was checked twice. Grief and guilt turned to rage, then to hatred, but mercy and compassion kept some dignity. Resilience carried them through the misery, and the frustration of the wait was real.",
+      "qs": [
+        {
+          "q": "Where did the carriage carry cargo from?",
+          "opts": [
+            "The warehouse",
+            "The intersection",
+            "The dock",
+            "The catalog"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the vessel unload?",
+          "opts": [
+            "A catalog",
+            "A carriage",
+            "A booking",
+            "A fleet"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What kept some dignity?",
+          "opts": [
+            "Mercy and compassion",
+            "Grief and guilt",
+            "The rage",
+            "The hatred"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 20,
+  "from": 16,
+  "to": 20,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c20p1",
+      "title": "كلام وخطاب",
+      "text": "The speaker was articulate and vocal, and his rhetoric filled the discourse with irony. A transcript of the interview showed that he had chosen to exaggerate, and the claim was misleading rather than transparent. A verse of the declaration was read aloud and pronounced clearly, and a notification was sent to notify every member. The memo and the memoir were both anonymous, and the biography had to correspond with the archive. The formula was formulated to be applicable to each case, and the results were listed respectively.",
+      "qs": [
+        {
+          "q": "What showed that he had chosen to exaggerate?",
+          "opts": [
+            "A transcript of the interview",
+            "The memoir",
+            "The verse",
+            "The notification"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was sent to notify every member?",
+          "opts": [
+            "A notification",
+            "A memo",
+            "A verse",
+            "An archive"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the biography have to correspond with?",
+          "opts": [
+            "The archive",
+            "The formula",
+            "The transcript",
+            "The declaration"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c20p2",
+      "title": "مظاهرة وسوق",
+      "text": "An activist spoke about aggression and the acute problem of abortion, and an amateur reporter drew an analogy with the acid spill near the aluminum plant. The alliance aligned with a new ally, and an anonymous angel of a donor paid for the apparel that was so appealing to the appetite of the crowd. The applause showed real appreciation for the accomplishment, and the accessory came from the archive of the arena. An assassination attempt made the array of banners shake, and the assembly began to aspire to something authentic.",
+      "qs": [
+        {
+          "q": "What did the amateur reporter draw?",
+          "opts": [
+            "An analogy with the acid spill",
+            "A banner",
+            "An array of tables",
+            "A donation"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who paid for the apparel?",
+          "opts": [
+            "An anonymous donor",
+            "The activist",
+            "The amateur reporter",
+            "The alliance"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the applause show?",
+          "opts": [
+            "Real appreciation for the accomplishment",
+            "Aggression",
+            "An appetite",
+            "An analogy"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 25,
+  "from": 21,
+  "to": 25,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c25p1",
+      "title": "لجنة وقرار",
+      "text": "The commissioner asked the collective to collaborate on a plan that could compel every member to comply with the new rules. Compliance was not optional, and the compensation offered had to compensate for the loss. The competence of the team was never in doubt, and a competent engineer was chosen to compile the report and complement the data. The complexity of the composition was a complication, but a compromise was reached before the closure. One member chose to conceal a concession, and the confession came later.",
+      "qs": [
+        {
+          "q": "Who asked the collective to collaborate?",
+          "opts": [
+            "The commissioner",
+            "The engineer",
+            "The member",
+            "The team"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was chosen to compile the report?",
+          "opts": [
+            "A competent engineer",
+            "The commissioner",
+            "A collective",
+            "A compromise"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did one member choose to conceal?",
+          "opts": [
+            "A concession",
+            "A confession",
+            "The closure",
+            "The compensation"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c25p2",
+      "title": "حملة ومعركة",
+      "text": "The campaign was costly, and the creator had to contend with a corrupt network that would corrupt every official it touched. The correction came from a credible source, and the countless volunteers were decisive. The crown of the old building was covered in copper, and the debris after the collapse had to be cleared. A cult of personality began to dawn on the crowd, and the default position was defensive. The deficiency was obvious, and the decision-making process had to defy it. The delegation was delicate, and a demon of a rumour spread fast.",
+      "qs": [
+        {
+          "q": "What did the creator have to contend with?",
+          "opts": [
+            "A corrupt network",
+            "The crown",
+            "The debris",
+            "A cult"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Where did the correction come from?",
+          "opts": [
+            "A credible source",
+            "The delegation",
+            "The crowd",
+            "The volunteers"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was the default position?",
+          "opts": [
+            "Defensive",
+            "Decisive",
+            "Costly",
+            "Delicate"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 30,
+  "from": 26,
+  "to": 30,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c30p1",
+      "title": "منصة ومشروع",
+      "text": "The report was disturbing, and the domain of the drone was the sky above the coast, where the footage seemed to drown in noise. A duo of engineers chose to embark on a dual system that could elevate the drone and embed a sensor in the frame. The emergence of a rival did not empower anyone, and the endless endeavor had to encompass every test. The company began to endorse the product, and the endorsement helped it endure. Enforcement of the new rule was an encouraging sign, and the enterprise began to enrich the whole market.",
+      "qs": [
+        {
+          "q": "Where was the domain of the drone?",
+          "opts": [
+            "The sky above the coast",
+            "The market",
+            "The lab",
+            "The coast road"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the duo of engineers choose to do?",
+          "opts": [
+            "Embark on a dual system",
+            "Endorse the product",
+            "Enrich the market",
+            "Enforce the rule"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the endorsement help the product do?",
+          "opts": [
+            "Endure",
+            "Elevate",
+            "Embed",
+            "Expire"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c30p2",
+      "title": "حملة وجمعية",
+      "text": "The feminist filmmaker used a filter to show the fiber of daily life, and the fire was fierce near the firearm of a guard. A flaw in the plan was obvious to anyone who could grasp it, and the flawed design began to flee from the market. The fit was poor, and flexibility was needed before the whole effort could flourish. A fundraising evening had a glorious result, and the glory of the evening was the funeral of the old rule. The governance of the fund had grace and gravity, and a hack of the hardware was a hazard nobody expected.",
+      "qs": [
+        {
+          "q": "What did the filmmaker use a filter to show?",
+          "opts": [
+            "The fiber of daily life",
+            "The firearm",
+            "The funeral",
+            "The hardware"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was needed before the effort could flourish?",
+          "opts": [
+            "Flexibility",
+            "A filter",
+            "A fundraiser",
+            "A guard"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was a hazard nobody expected?",
+          "opts": [
+            "A hack of the hardware",
+            "The funeral",
+            "The glory",
+            "The fit"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 35,
+  "from": 31,
+  "to": 35,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c35p1",
+      "title": "مدينة ومؤسسة",
+      "text": "The hospitality sector became a hub for a hybrid workforce, and identification was required at the gate of every building. The implementation of the plan was inadequate, and an inappropriate remark caused immense damage. The inability to include everyone was an inequality of its own, and the inclusive policy had to incur a cost. An indigenous leader began to induce the ministry to act, and an influential report was enough to inhibit the worst options. The inspection was intact, and the intake of new staff was insufficient for the institutional load.",
+      "qs": [
+        {
+          "q": "What was required at the gate of every building?",
+          "opts": [
+            "Identification",
+            "Hospitality",
+            "An inspection",
+            "An intake"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Who began to induce the ministry to act?",
+          "opts": [
+            "An indigenous leader",
+            "An influential inspector",
+            "The ministry itself",
+            "The new staff"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was insufficient for the institutional load?",
+          "opts": [
+            "The intake of new staff",
+            "The identification",
+            "The hospitality",
+            "The inspection"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c35p2",
+      "title": "بحث ومظاهرة",
+      "text": "The research was integral to the integrated plan, and the intellectual intensity began to intensify. The intent was clear, and an interactive map made the interference easy to see. The interim report covered the interior of the site, and an intriguing detail was the joint work of two teams. The isolation of the landmark was a justification for the laser survey. A large-scale lobby invoked the legacy of the kingdom, and the latter leap was the legendary part. The lengthy debate was liable to linger, and the likelihood of a merger was marginal.",
+      "qs": [
+        {
+          "q": "What made the interference easy to see?",
+          "opts": [
+            "An interactive map",
+            "The interim report",
+            "The laser survey",
+            "The lobby"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was a justification for the laser survey?",
+          "opts": [
+            "The isolation of the landmark",
+            "The merger",
+            "The lobby",
+            "The legacy"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What was marginal?",
+          "opts": [
+            "The likelihood of a merger",
+            "The intensity",
+            "The interior",
+            "The debate"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 40,
+  "from": 36,
+  "to": 40,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c40p1",
+      "title": "جمعية وحملة",
+      "text": "The nonprofit ran a nationwide campaign, and the niche it found was neglect that nobody wanted to nod at. Nonetheless, the objections were notable, and a novel approach was offered as an alternative. The organization had to oblige its partners, and an occasional occurrence could offset the cost. A few chose to opt for an optical reader instead of an oral report, and the orientation of the whole program had to originate from the outlet itself. The outlook was bright, but the outrage of outsiders was overwhelming.",
+      "qs": [
+        {
+          "q": "What was the niche the nonprofit found?",
+          "opts": [
+            "Neglect that nobody wanted to nod at",
+            "An optical reader",
+            "A nationwide outlet",
+            "An oral report"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What could offset the cost?",
+          "opts": [
+            "An occasional occurrence",
+            "The outrage",
+            "The objection",
+            "The orientation"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Whose outrage was overwhelming?",
+          "opts": [
+            "Outsiders",
+            "Partners",
+            "Volunteers",
+            "Readers"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c40p2",
+      "title": "براءة وطلب",
+      "text": "The pastor oversaw the petition, and a practitioner with a patent began to portray the pathway as a pioneer route. The pledge to persist was persistent, and a pharmaceutical company had to prescribe a prescription that would postpone the pickup. The poll showed a peak of support, and the pirate of the pond was a predator of the local prey. A precedent had to prevail, and the prevalence of prejudice made the preliminary report problematic. The privilege of the probe was that it could prioritize the prevention of a protective order.",
+      "qs": [
+        {
+          "q": "Who oversaw the petition?",
+          "opts": [
+            "The pastor",
+            "The practitioner",
+            "The pirate",
+            "The predator"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the pharmaceutical company have to prescribe?",
+          "opts": [
+            "A prescription",
+            "A pledge",
+            "A patent",
+            "A poll"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What made the preliminary report problematic?",
+          "opts": [
+            "The prevalence of prejudice",
+            "The peak of support",
+            "The pathway",
+            "The probe"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 45,
+  "from": 41,
+  "to": 45,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c45p1",
+      "title": "إصلاح ومظاهرة",
+      "text": "The government promised a remedy and a reminder of its pledge, and the removal of the old rule was a render of good faith. The renewal of the program had to reproduce what worked, and a renowned replacement was hard to resemble. Resistance to the restoration was real, and the retreat began before anyone could retrieve the file. The revelation brought revenge, and the reverse of the policy was a revival nobody expected. The revolutionary rifle appeared at the riot, and the ritual that followed was a robust sign of solidarity.",
+      "qs": [
+        {
+          "q": "What did the removal of the old rule show?",
+          "opts": [
+            "A render of good faith",
+            "A revival",
+            "A retreat",
+            "A remedy"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What happened before anyone could retrieve the file?",
+          "opts": [
+            "The retreat began",
+            "The renewal started",
+            "The riot ended",
+            "The ritual began"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What appeared at the riot?",
+          "opts": [
+            "The revolutionary rifle",
+            "The replacement",
+            "The reminder",
+            "The revelation"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c45p2",
+      "title": "تحقيق وسوق",
+      "text": "A scam had to be investigated with scrutiny, and the scope of the probe was a seasonal segment of the market. The settlement was sealed after a selective review, and the sensation of the sequel was a matter of sensitivity and sentiment. The separation of the two sides was a shatter of sheer hope, and a sigh came from the crowd at the same time. The sketch was a sin against the truth, and some chose to skip the slot where the smash happened. The shares began to soar, and a socialist argued that the sole benefit went solely to one fund.",
+      "qs": [
+        {
+          "q": "What was the scope of the probe?",
+          "opts": [
+            "A seasonal segment of the market",
+            "The settlement",
+            "The sequel",
+            "The sketch"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What came from the crowd at the same time?",
+          "opts": [
+            "A sigh",
+            "A smash",
+            "A shatter",
+            "A sketch"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What began to soar?",
+          "opts": [
+            "The shares",
+            "The scope",
+            "The settlement",
+            "The sensation"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+},
+{
+  "after": 48,
+  "from": 46,
+  "to": 48,
+  "level": "C1",
+  "passages": [
+    {
+      "id": "c1c48p1",
+      "title": "آخر مراجعة: مدينة بتتغير",
+      "text": "The transformation of the port was a tremendous change, and the tribute to the old workers was a symbolic one. A trigger for the whole plan was a report that had to tackle the traffic, and the triumph came with a turnout nobody predicted. A twist in the story was that a trustee resigned, and the underlying reason had to undermine nothing. Undoubtedly the plan will unify the two districts, and an unprecedented loan made it possible to unveil the new terminal. The upcoming vote will uphold the promise, and an urgent review had to utilize every tool.",
+      "qs": [
+        {
+          "q": "What was a trigger for the whole plan?",
+          "opts": [
+            "A report that had to tackle the traffic",
+            "The tribute",
+            "The turnout",
+            "The loan"
+          ],
+          "a": 0
+        },
+        {
+          "q": "Why did a trustee resign?",
+          "opts": [
+            "The text does not say",
+            "Because of the loan",
+            "Because of the vote",
+            "Because of the traffic"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What made the new terminal possible?",
+          "opts": [
+            "An unprecedented loan",
+            "The turnout",
+            "The tribute",
+            "The vote"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "c1c48p2",
+      "title": "آخر مراجعة: ناس وأرقام",
+      "text": "The veteran worker said the plant was still viable, and the vibrant market outside was a different world. A vice nobody talked about was the vicious circle of low pay, and a company that would violate the safety rules had already been fined. The violation was recorded, and the workers made a vow to report the next one. A whip of the party was wholly behind the law, and the leader promised to widen the program. The width of the road could not change, and the willingness of the farmers was another question. A worthwhile reform takes years, and the harvest will yield less.",
+      "qs": [
+        {
+          "q": "What did the veteran worker say about the plant?",
+          "opts": [
+            "That it was still viable",
+            "That it would close",
+            "That it was new",
+            "That it was sold"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What did the workers make a vow to do?",
+          "opts": [
+            "Report the next violation",
+            "Widen the road",
+            "Change the law",
+            "Leave the plant"
+          ],
+          "a": 0
+        },
+        {
+          "q": "What will yield less?",
+          "opts": [
+            "The harvest",
+            "The market",
+            "The program",
+            "The road"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}
 ];
