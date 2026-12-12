@@ -1304,19 +1304,10 @@ class StoreBoundary extends React.Component<{ fallback: () => React.ReactElement
     render() { return this.state.failed ? this.props.fallback() : this.props.children; }
 }
 
-// One small line at the foot of every screen: his developer contact, with the address as a
-// mailto link so a tap opens the mail app. The wording is his own, kept as he wrote it.
-function DevFooter() {
-    return <p className="rts-dev-footer" dir="rtl">
-        <span>لو عندك مشكله او استفسار بخصوص الصفحه تواصل مع المطور </span>
-        <a href="mailto:ahmedamrhassan38@gmail.com" dir="ltr">ahmedamrhassan38@gmail.com</a>
-    </p>;
-}
-
 export function App() {
     return (
-        <StoreBoundary fallback={() => <MemoryStore render={s => <><AppInner store={s} /><DevFooter /></>} />}>
-            <HostStore render={s => <><AppInner store={s} /><DevFooter /></>} />
+        <StoreBoundary fallback={() => <MemoryStore render={s => <AppInner store={s} />} />}>
+            <HostStore render={s => <AppInner store={s} />} />
         </StoreBoundary>
     );
 }
@@ -1531,7 +1522,6 @@ function SegmentReview({ seg, words, onDone, onAddWord }: { seg: Seg; words: Qui
 // picker and again from inside a level.
 function ReviewOfferCard({ seg, count, onReview, onSkip }: { seg: Seg; count: number; onReview: () => void; onSkip: () => void }) {
     return <FileCard lang="ar" dir="rtl">
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title="مراجعة سريعة قبل ما تبدأ؟" intro={`تحب تراجع ${count} كلمة من ${seg.label} في قطعة قصيرة وأسئلة عليها؟`} />
         <Group label="قبل ما تبدأ" heading={seg.label}>
             <p className="rts-hint">قطعة قصيرة من كلمات الجزء اللي فات، وأسئلة على كلماتها. الكلمات اللي علّمت إنك مش عارفها بتيجي الأول. تقدر تدخل المستوى في أي وقت.</p>
@@ -1545,7 +1535,6 @@ function ReviewOfferCard({ seg, count, onReview, onSkip }: { seg: Seg; count: nu
 
 function ReviewScreen({ seg, words, onDone, onAddWord }: { seg: Seg; words: QuizWord[]; onDone: () => void; onAddWord: (en: string, ar: string) => void }) {
     return <FileCard lang="ar" dir="rtl">
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title="مراجعة سريعة" intro={`قطعة من كلمات ${seg.label} وأسئلة عليها. خلصها وهتدخل المستوى على طول.`} />
         <Group label="قبل ما تبدأ" heading={seg.label}>
             <SegmentReview seg={seg} words={words} onAddWord={onAddWord} onDone={onDone} />
@@ -1620,7 +1609,6 @@ function BackButton({ onClick }: { onClick: () => void }) {
 
 function LevelIntro({ onNext, audioOff, onAudioToggle }: { onNext: () => void; audioOff: boolean; onAudioToggle: () => void }) {
     return <FileCard lang="ar" dir="rtl">
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <div className="rts-intro">
             <h1 className="rts-intro-title">كلمات أكسفورد</h1>
             <p className="rts-intro-lead">قايمة أكسفورد 3000 هي الكلمات الأساسية في الإنجليزي، وزوّدنا عليها باقي قسم B2 وقسم C1 من قايمة أكسفورد 5000، فالصفحة دي فيها <bdi dir="ltr">{PAGE_WORDS}</bdi> كلمة. أكسفورد عملتها بعد ما فحصت أكتر من مليارين كلمة من الكلام والكتابة الحقيقية، وطلعت منها الكلمات اللي بتتكرر أكتر وبتغطي الاستخدام اليومي.</p>
@@ -1716,7 +1704,6 @@ function SignInGate({ cloud, onDone }: { cloud: Cloud; onDone: () => void }) {
     };
     const heading = mode === 'choice' ? 'اختار طريقة الدخول' : mode === 'email' ? 'الدخول بالإيميل' : mode === 'phone' ? 'الدخول برقم الموبايل' : 'اكتب الكود';
     return <FileCard lang="ar" dir="rtl">
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title="تقدّمك في حسابك" intro="كل كلمة تخلصها بتتحفظ في حسابك، وتلاقي تقدمك زي ما هو لو فتحت الصفحة من أي جهاز تاني." />
         <Group label="حسابك" heading={heading}>
             {mode === 'choice' && <>
@@ -1784,7 +1771,6 @@ function SignInGate({ cloud, onDone }: { cloud: Cloud; onDone: () => void }) {
 // sign-in screen flash before their own progress opens.
 function CheckingCard() {
     return <FileCard lang="ar" dir="rtl">
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Group label="حسابك" heading="بنجهّز حسابك">
             <p className="rts-hint" role="status">لحظة واحدة وبنفتح تقدمك...</p>
         </Group>
@@ -1953,7 +1939,6 @@ function OtherScreen({ level, onBack }: { level: Level; onBack: () => void }) {
     const back = () => { setPick(null); setStage('review'); setStep(0); setChoice(null); };
     if (!pick) return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={onBack} /></div>
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title={`مراجعة على مستوى ${lvlName(level)}`} intro="اختار اللي عايز تراجعه. كل مراجعة على نص واحد بس: كلماته أو جرامره، مش خليط بين النصين. كل واحدة بتبدأ بمراجعة قصيرة على المادة نفسها، وبعدها امتحان." />
         <Group label="المستوى" heading="اختار نوع المراجعة">
             {([1, 2] as const).map(part => <div key={part} className="rts-level-actions">
@@ -1972,7 +1957,6 @@ function OtherScreen({ level, onBack }: { level: Level; onBack: () => void }) {
     const shown = pick.what === 'words' ? (pick.quick ? words.slice(0, 20) : words) : rules;
     if (stage === 'review') return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={back} /></div>
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title={title} intro={pick.what === 'words'
             ? `كلمات النص ${pick.part === 1 ? 'الأول' : 'التاني'} من ${lvlName(level)}، من غير أي كلمة من النص ${pick.part === 1 ? 'التاني' : 'الأول'}. اقراها مرة، وبعدين امتحان عليها.`
             : `قواعد النص ${pick.part === 1 ? 'الأول' : 'التاني'} من ${lvlName(level)} بس، من غير قواعد النص ${pick.part === 1 ? 'التاني' : 'الأول'}. اقراها مرة، وبعدين امتحان عليها.`} />
@@ -1993,7 +1977,6 @@ function OtherScreen({ level, onBack }: { level: Level; onBack: () => void }) {
     </FileCard>;
     if (qs.length === 0) return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={back} /></div>
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title={title} intro="مفيش أسئلة جاهزة على الجزء ده لسه." />
         <Group label="الامتحان" heading="مفيش أسئلة"><p className="rts-hint">الجزء ده لسه من غير أسئلة. جرّب نوع تاني من المراجعة.</p></Group>
     </FileCard>;
@@ -2003,7 +1986,6 @@ function OtherScreen({ level, onBack }: { level: Level; onBack: () => void }) {
         const pct = Math.round((right / qs.length) * 100);
         return <FileCard lang="ar" dir="rtl">
             <div className="rts-backrow"><BackButton onClick={back} /></div>
-            <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
             <Header title={title} intro="النتيجة، ومفيش حاجة منها اتحفظت في تقدمك." />
             <Group label="النتيجة" heading={`${pct}%`}>
                 <p className="rts-hint">جبت {right} من {qs.length}. المراجعة دي مش بتتحسب في تقدم المستوى.</p>
@@ -2016,7 +1998,6 @@ function OtherScreen({ level, onBack }: { level: Level; onBack: () => void }) {
     }
     return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={back} /></div>
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <div className="rts-exam">
             <div className="rts-exam-head">
                 <span className="rts-exam-title">{title}</span>
@@ -2050,14 +2031,12 @@ function GrammarListCard({ level, onBack }: { level: Level; onBack: () => void }
     const rules = rulesOf(level);
     const open = openId ? ruleById(openId) : null;
     if (open && exam) return <FileCard lang="ar" dir="rtl">
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Group label={level} heading="امتحان القاعدة">
             <GrammarExamBody rule={open} onBack={() => setExam(false)} />
         </Group>
     </FileCard>;
     if (open) return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={() => setOpenId(null)} /></div>
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title={open.title} intro={open.intro} />
         <Group label={level} heading="الشرح والفيديو">
             <GrammarRuleBlock rule={open} onExam={() => setExam(true)} />
@@ -2065,7 +2044,6 @@ function GrammarListCard({ level, onBack }: { level: Level; onBack: () => void }
     </FileCard>;
     return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={onBack} /></div>
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title={'جرامر ' + lvlName(level)} intro="كل قواعد المستوى ده في مكان واحد، بنفس ترتيب الأيام. القاعدة بتظهر كمان بين الأيام في مكانها جوه المستوى." />
         <Group label="القواعد" heading="اختار القاعدة">
             <div className="rts-gr-topics">
@@ -2111,7 +2089,6 @@ function LevelPicker({ onPick, audioOff, onAudioToggle, startAtIntro = true, las
         onReview={() => setReviewing(true)}
         onSkip={() => { const o = offer; setOffer(null); onPick(o.l, o.startDay); }} />;
     if (testing) return <FileCard lang="ar" dir="rtl">
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title="اختبار المستوى" intro={`${TEST_Q.length} سؤال معنى، من كل المستويات، حوالي 3 دقايق. النتيجة تقترح مستوى وتقدر تغيّرها.`} />
         <Group label="الاختبار" heading="اختار معنى الكلمة">
             <LevelTest onBack={() => setTesting(false)} onDone={(l, mid) => pick(l, mid ? midDay(l) : 1)} />
@@ -2120,7 +2097,6 @@ function LevelPicker({ onPick, audioOff, onAudioToggle, startAtIntro = true, las
     return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={() => setIntro(true)} /></div>
         <div className="rts-backspace" aria-hidden="true" />
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header title="مذاكرتي: كلمات أكسفورد على مستواك" intro="كل مستوى لوحده: كلماته من قائمته بس، وأيامه وخطته. اختار مستواك أو اختبر نفسك الأول." />
         <Group label="أول خطوة" heading="اختار مستواك">
             <p className="rts-hint">كل مستوى له أيامه وكلماته لوحده، وتقدمك محفوظ لكل مستوى على حدة. لو مش متأكد، الاختبار بيديك اقتراح في 3 دقايق.</p>
@@ -2523,7 +2499,6 @@ function AppInner({ store }: { store: Store }) {
     return <FileCard lang="ar" dir="rtl">
         <div className="rts-backrow"><BackButton onClick={goBack} /></div>
         <div className="rts-backspace" aria-hidden="true" />
-        <p className="rts-credit" dir="ltr">Made by Ahmed Amr</p>
         <Header
             title={`مذاكرتي: ${dayRange} كلمة كل يوم`}
             fact={off ? 'السبت: يوم راحة' : `${DAY_NAMES[today.wd]}: ${FOCUS[today.wd]}`}
