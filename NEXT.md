@@ -518,3 +518,20 @@ that level is marked done; the free Netlify badge floats bottom right over the l
 Harness gotchas that produced false failures until fixed: the first tap on اسمع القطعة needs up to ~10 s for the
 pack download (poll for a resolved play, do not assume 2.5 s is enough), and the reload memory test must compare
 against the screen that was last open, which is the review page, not day 1.
+
+## 2026-12-12 — credit and contact line removed, page moved to the nileweb org
+- His instruction: remove the "Made by Ahmed Amr" line from every card and the developer contact
+  line with his email at the foot of the page. This replaces the earlier instruction to keep the email.
+- Source change: the 16 `.rts-credit` lines, the `DevFooter` component and its two mount points are
+  gone from `src/App.tsx`, and the `.rts-credit` / `.rts-dev-footer` rules and the `--rts-credit`
+  variable are gone from `src/style.css`. Nothing else was touched.
+- Deployed page: the same removals were applied to the built bundle, and the standalone rebuilt from
+  it, because the build-service artifact host needs a lease that `tools file build` does not hand back.
+  If the page is rebuilt from this source later, the result matches.
+- New home: https://nileweb.github.io/mozakerty/ (folder `mozakerty/` in nileweb/nileweb.github.io,
+  81 assets beside it, `.nojekyll` at that repo's root). The old address
+  https://ahmedamr4264847.github.io/mozakerty/ still serves the same page from
+  Ahmedamr4264847/mozakerty commit b11de08; decide whether to retire it.
+- Note: the site repo had moved past the state recorded in the old rollback notes (an About page and
+  the cafe sample landed after generation 95), so the removal was applied to the current live page,
+  not to generation 95.
